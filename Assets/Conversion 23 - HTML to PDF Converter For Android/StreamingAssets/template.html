@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* body {
+        font-family: "Microsoft Sans Serif", serif;
+      } */
+      body{
+        margin:0px;
+        padding:0px;
+      }
+      table {
+        border-collapse: collapse;
+      }
+
+      th,
+      td {
+        border: 1px solid black;
+      }
+
+      .bold-text {
+        font-weight: bold;
+      }
+
+      .main {
+        width: 80%;
+        margin: auto;
+      }
+
+      .info {
+        margin-bottom: 40px;
+      }
+
+      .cost-calculation h5 {
+        width: 20%;
+        font-size: 25px;
+        margin: auto;
+        text-decoration: underline;
+      }
+
+      .cost-table table {
+        width: 60%;
+        text-align: center;
+      }
+
+      .product-details {
+        margin-top: 80px;
+      }
+
+      .product-details table {
+        width: 100%;
+        margin-bottom: 100px;
+        text-align: center;
+      }
+
+      .product-details table tr th {
+        background-color: #cbcbcb;
+      }
+
+      .border-none {
+        border: none;
+      }
+
+      .table-label {
+        text-decoration: underline;
+        text-underline-offset: 2px;
+        margin-top: 30px;
+        margin-bottom: 20px;
+        display: block;
+      }
+
+      .signature {
+        margin-top: 100px;
+        text-align: right;
+      }
+
+      .signature label {
+        border-top: 2px dotted black;
+        padding-top: 8px;
+      }
+
+      .disclaimer p {
+        color: red;
+        margin-bottom: 20px;
+      }
+
+      .disclaimer span {
+        color: black;
+        text-decoration: underline;
+        font-weight: bold;
+      }
+
+      @page {
+        size: auto;
+        margin: 0mm;
+        -webkit-print-color-adjust: exact;
+      }
+      img{
+        width: 80%;
+      }
+      .header{
+        width:100%;
+        text-align:center;
+      }
+      .footer {
+        width: 100%;
+        text-align:center;
+      }
+
+      @media print {
+
+        * {
+          font-size: 19pt;
+        }
+        img{
+          width: unset;
+          height:unset;
+        }
+        
+        body {
+          -webkit-print-color-adjust: exact;
+        }
+
+        .cost-calculation h5 {
+          font-size: 35px;
+          font-weight: normal;
+          width: 28%;
+          text-underline-offset: 1px;
+        }
+
+        .cost-table table {
+          width: 70%;
+        }
+
+        .disclaimer p,
+        .disclaimer span {
+          font-size: 17pt;
+        }
+        .header{
+          width:100%;
+        }
+        .footer {
+          position: fixed;
+          bottom: 0;
+          width: 100%;
+        }
+        
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <img src="[[HEADERIMAGE]]" alt="" />
+        <!-- <hr /> -->
+      </div>
+
+      <div class="main">
+        <div class="info">
+          <p class="bold-text">[[DATE]]</p>
+          <div>
+            <p>
+              To, <br />
+              <span class="bold-text">[[NAME]]</span> <br />
+              [[ADDRESS]] <br />
+              [[MOBILE]] <br />
+            </p>
+          </div>
+        </div>
+
+        <div class="cost-calculation">
+          <span
+            >Dear Sir/Madam,<br />
+            Please see the below cost calculation.
+          </span>
+
+          <h5>Cost Calculation</h5>
+
+          <div class="cost-table">
+            <label class="table-label">Summary:</label>
+            <table>
+              <tr>
+                <th>SI</th>
+                <th>Title</th>
+                <th>Required Quantity (Approx.)</th>
+                <th>Cost (Approx.)</th>
+              </tr>
+
+              <tr>
+                <td>1</td>
+                <td>Top Coat</td>
+                <td>[[TOP COAT QUANTITY]]</td>
+                <td>[[TOP COAT COST]]</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Putty</td>
+                <td>[[PUTTY QUANTITY]]</td>
+                <td>[[PUTTY COST]]</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Sealer</td>
+               <td>[[SEALER QUANTITY]]</td>
+                <td>[[SEALER COST]]</td>
+              </tr>
+              <tr>
+                <td class="border-none"></td>
+                <td class="border-none"></td>
+                <td>Product Cost -</td>
+                <td>[[PRODUCT COST]]</td>
+              </tr>
+              <tr>
+                <td class="border-none"></td>
+                <td class="border-none"></td>
+                <td>Application Charge -</td>
+                <td>[[APPLICATION CHARGE]]</td>
+              </tr>
+              <tr>
+                <td class="border-none"></td>
+                <td class="border-none"></td>
+                <td>Total Amount-</td>
+                <td>[[TOTAL AMOUNT]]</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="product-details">
+          <label class="table-label">Product Details:</label>
+          <table>
+            <tr>
+              <th>SI</th>
+              <th>Product Category</th>
+              <th>Product Name</th>
+              <th>Quantity</th>
+              <th>MRP</th>
+              <th>Amount</th>
+            </tr>
+            [[ROWS]]
+            <tr>
+              <td class="border-none"></td>
+              <td class="border-none"></td>
+              <td class="border-none"></td>
+              <td class="border-none"></td>
+              <td>Total-</td>
+              <td>[[TOTAL]]</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="signature">
+          <label>(Authorized Signature)</label>
+        </div>
+
+        <div class="disclaimer">
+          <p>
+            <span>Disclaimer:</span> The figures shown are approximate figures
+            which may vary based on surface condition,
+          </p>
+        </div>
+      </div>
+      <div class="footer">
+        <img  src="[[FOOTERIMAGE]]" alt="" />
+      </div>
+    </div>
+  </body>
+</html>

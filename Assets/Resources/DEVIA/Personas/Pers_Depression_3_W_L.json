@@ -1,0 +1,171 @@
+{
+    "name": "LisaTest1",
+    "categories": [
+		{
+            "name": "Anfang",
+			"imageName": "Feelings",
+            "questions": [
+				{
+                    "intention": "saying_hello",
+                    "soundName": "begrüßung0"
+                },
+				{
+                    "intention": "how_are_you_feeling",
+                    "soundName": "gefühl0"
+                },
+				{
+                    "intention": "how_long_feeling",
+                    "soundName": "Zeit0"
+                },
+				{
+                    "intention": "feeling_irritated",
+                    "soundName": "Gereizt0"
+                }
+            ]
+        },
+		{
+            "name": "Freizeit",
+			"imageName": "Friends4",
+            "questions": [
+				{
+                    "intention": "interests",
+                    "soundName": "Interessen0"
+                },
+				{
+                    "intention": "friends_circle",
+                    "soundName": "Freundeskreis0"
+                },
+				{
+                    "intention": "on_freetime",
+                    "soundName": "Freizeit0"
+                },
+				{
+                    "intention": "two_weeks_depression_confirmation",
+                    "soundName": "ZweiWochen0"
+                }
+            ]
+        },
+		{
+            "name": "Körperliche Symptome",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "eating_situation",
+                    "soundName": "gewicht0"
+                },
+				{
+                    "intention": "difficult_to_sleep",
+                    "soundName": "Schlaf0"
+                },
+				{
+                    "intention": "restless",
+                    "soundName": "Unruhig0"
+                },
+				{
+                    "intention": "hard_to_concentrate",
+                    "soundName": "Konzentration0"
+                },
+				{
+                    "intention": "feeling_good",
+                    "soundName": "gutgelaunt0"
+                },
+				{
+                    "intention": "hallucinate",
+                    "soundName": "halluzination0"
+                },
+				{
+                    "intention": "feeling_sick",
+                    "soundName": "krank0"
+                },
+				{
+                    "intention": "taking_drugs",
+                    "soundName": "medikament0"
+                }
+            ]
+        },
+		{
+            "name": "Ursache",
+			"imageName": "Death",
+            "questions": [
+				{
+                    "intention": "feeling_not_worth_it",
+                    "soundName": "Wert0"
+                },
+				{
+                    "intention": "feeling_guilty",
+                    "soundName": "Schuld0"
+                },
+				{
+                    "intention": "losing_someone_important",
+                    "soundName": "todesfall0"
+                },
+				{
+                    "intention": "special_event",
+                    "soundName": "ereignis0"
+                }
+            ]
+        },
+		{
+            "name": "Hilfsbedarf",
+			"imageName": "Sleep",
+            "questions": [
+				{
+                    "intention": "mood_influence",
+                    "soundName": "einschraenkung0"
+                },
+				{
+                    "intention": "mood_impact",
+                    "soundName": "leiden0"
+                },
+				{
+                    "intention": "need_help",
+                    "soundName": "hilfe0"
+                }
+            ]
+        },
+		{
+            "name": "Suizidalität",
+			"imageName": "Suicide",
+            "questions": [
+				{
+                    "intention": "suicidal_thought",
+                    "soundName": "tod0"
+                },
+				{
+                    "intention": "urge_to_suicide",
+                    "soundName": "Suizid0"
+                },
+				{
+                    "intention": "doing_suicide",
+                    "soundName": "VersuchterSuizid0"
+                },
+				{
+                    "intention": "family_suicide_history",
+                    "soundName": "familieSuizid0"
+                }
+            ]
+        },
+		{
+            "name": "Zusatz4",
+			"imageName": "Food",
+            "questions": [
+				{
+                    "intention": "saying_hello",
+                    "soundName": "begrüßung0"
+                },
+				{
+                    "intention": "interests",
+                    "soundName": "Interessen0"
+                },
+				{
+                    "intention": "difficult_to_sleep",
+                    "soundName": "Schlaf0"
+                },
+				{
+                    "intention": "friends_circle",
+                    "soundName": "Freundeskreis0"
+                }
+            ]
+        }
+    ]
+}

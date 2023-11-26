@@ -1,0 +1,2521 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae5a46bda3295124c99b0e6537ac7252, type: 3}
+  m_Name: WitAi
+  m_EditorClassIdentifier: 
+  _clientAccessToken: UCKCY2AUX3LYYTVUMY6BIPJALP36TEBF
+  _appInfo:
+    name: medical_communication_training
+    id: ee0ec386-89d8-46ff-b0d8-219fa34b1627
+    lang: de
+    isPrivate: 1
+    createdAt: 2023-05-04T03:04:39-0700
+    trainingStatus: 1
+    lastTrainDuration: 118
+    lastTrainedAt: 2023-05-04T03:08:39-0700
+    nextTrainAt: 2023-05-04T03:06:41-0700
+    intents:
+    - id: 194606462977219
+      name: activity_when_alone
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Konjunktion:Konjunktion
+        id: 909658146986136
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+    - id: 180318931182130
+      name: difficult_to_sleep
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+    - id: 543045177984223
+      name: doing_suicide
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+    - id: 249131774313976
+      name: eating_situation
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 656890812933819
+      name: elaborate_about_feeling
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 136867499301562
+      name: family_suicide_history
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 267475612375849
+      name: feeling_good
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 746480817149962
+      name: feeling_guilty
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Konjunktion:Konjunktion
+        id: 909658146986136
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 562152582727420
+      name: feeling_irritated
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 734321905056463
+      name: feeling_moody
+      entities: []
+    - id: 1077621179863815
+      name: feeling_not_worth_it
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Konjunktion:Konjunktion
+        id: 909658146986136
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+    - id: 733276965154517
+      name: feeling_sick
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Konjunktion:Konjunktion
+        id: 909658146986136
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 693937009172503
+      name: feeling_tired
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 623329496368105
+      name: friends_circle
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 265346772590119
+      name: hallucinate
+      entities:
+      - name: Abkurzung:Abkurzung
+        id: 600548942136398
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Konjunktion:Konjunktion
+        id: 909658146986136
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 756322176026216
+      name: hard_to_concentrate
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 155900720738453
+      name: have_you_ever_feel_this
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Konjunktion:Konjunktion
+        id: 909658146986136
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 914577643142587
+      name: how_are_you_feeling
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Konjunktion:Konjunktion
+        id: 909658146986136
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Phrase:Phrase
+        id: 196746759875367
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 619371249803689
+      name: how_is_school
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+    - id: 953177246037837
+      name: how_long_feeling
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 1187596295255680
+      name: interests
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+    - id: 709843390892896
+      name: losing_someone_important
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+    - id: 255975413464949
+      name: meet_bestfriend
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 3031243403672849
+      name: mood_impact
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 217280434353054
+      name: mood_influence
+      entities:
+      - name: Abkurzung:Abkurzung
+        id: 600548942136398
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Phrase:Phrase
+        id: 196746759875367
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 1383081445876209
+      name: need_help
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjunktion:Konjunktion
+        id: 909658146986136
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+    - id: 190993273809483
+      name: on_freetime
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+    - id: 194774966743870
+      name: restless
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Konjunktion:Konjunktion
+        id: 909658146986136
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 1341797813044269
+      name: saying_hello
+      entities:
+      - name: Phrase:Phrase
+        id: 196746759875367
+    - id: 200268089534802
+      name: special_event
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Konjunktion:Konjunktion
+        id: 909658146986136
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 230214222958154
+      name: spend_in_bed
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+    - id: 1376979616206717
+      name: suicidal_thought
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 993109808787042
+      name: taking_drugs
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+    - id: 241601898545564
+      name: two_weeks_depression_confirmation
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Konjunktion:Konjunktion
+        id: 909658146986136
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 1071007433763431
+      name: urge_to_suicide
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+      - name: reflexive:reflexive
+        id: 612491764131457
+    - id: 892515148479251
+      name: what_negative_thoughts
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Konjugation:Konjugation
+        id: 199919262843861
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+      - name: personalpronomen:personalpronomen
+        id: 933458297899425
+    - id: 787466342580232
+      name: when_does_it_begin
+      entities:
+      - name: Adjektiv:Adjektiv
+        id: 1038903880407116
+      - name: Nomen:Nomen
+        id: 831677011801984
+      - name: Phrase:Phrase
+        id: 196746759875367
+      - name: Preposition:Preposition
+        id: 552345787059791
+      - name: Subjekt:Subjekt
+        id: 924025902226855
+      - name: Verben:Verben
+        id: 224329783625615
+      - name: WQuestion:WQuestion
+        id: 615422630612814
+      - name: artikel:artikel
+        id: 905466484082855
+    entities:
+    - name: Abkurzung
+      id: 1671600429956786
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Abkurzung
+        id: 600548942136398
+      keywords:
+      - keyword: z.B.
+        synonyms:
+        - z.b.
+    - name: Adjektiv
+      id: 242260161800877
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Adjektiv
+        id: 1038903880407116
+      keywords:
+      - keyword: Besonderes
+        synonyms:
+        - besonderes
+      - keyword: Inwiefern
+        synonyms:
+        - inwiefern
+      - keyword: "W\xFCnschst"
+        synonyms:
+        - "w\xFCnschst"
+      - keyword: aktuelle
+        synonyms:
+        - aktuelle
+      - keyword: aktuellen
+        synonyms:
+        - aktuelle
+        - aktuellen
+      - keyword: aktueller
+        synonyms:
+        - aktueller
+      - keyword: allein
+        synonyms:
+        - allein
+      - keyword: alleine
+        synonyms:
+        - alleine
+      - keyword: "allt\xE4gliche"
+        synonyms:
+        - "allt\xE4gliche"
+      - keyword: andere
+        synonyms:
+        - andere
+      - keyword: anders
+        synonyms:
+        - anders
+      - keyword: bereits
+        synonyms:
+        - bereits
+      - keyword: besondere
+        synonyms:
+        - besondere
+      - keyword: besonders
+        synonyms:
+        - besondere
+        - besonderes
+        - besonders
+      - keyword: besten
+        synonyms:
+        - besten
+      - keyword: bestimmte
+        synonyms:
+        - bestimmte
+      - keyword: bitte
+        synonyms:
+        - bitte
+      - keyword: da
+        synonyms:
+        - da
+      - keyword: damit
+        synonyms:
+        - damit
+      - keyword: daran
+        synonyms:
+        - daran
+      - keyword: "dar\xFCber"
+        synonyms:
+        - "dar\xFCber"
+      - keyword: dazu
+        synonyms:
+        - dazu
+      - keyword: derzeitige
+        synonyms:
+        - derzeitige
+      - keyword: derzeitigen
+        synonyms:
+        - derzeitigen
+      - keyword: deswegen
+        synonyms:
+        - deswegen
+      - keyword: diese
+        synonyms:
+        - diese
+      - keyword: dieses
+        synonyms:
+        - dieses
+      - keyword: eigenen
+        synonyms:
+        - eigenen
+      - keyword: einmal
+        synonyms:
+        - einmal
+      - keyword: emotionaler
+        synonyms:
+        - emotionaler
+      - keyword: eng
+        synonyms:
+        - eng
+      - keyword: enge
+        synonyms:
+        - enge
+      - keyword: etwas
+        synonyms:
+        - etwas
+      - keyword: extrem
+        synonyms:
+        - extrem
+      - keyword: falsch
+        synonyms:
+        - falsch
+      - keyword: "fr\xFCher"
+        synonyms:
+        - "fr\xFCher"
+      - keyword: ganz
+        synonyms:
+        - ganz
+      - keyword: gar
+        synonyms:
+        - gar
+      - keyword: genau
+        synonyms:
+        - genau
+      - keyword: genug
+        synonyms:
+        - genug
+      - keyword: gereizt
+        synonyms:
+        - gereizt
+      - keyword: gern
+        synonyms:
+        - gern
+      - keyword: gerne
+        synonyms:
+        - gerne
+      - keyword: gesund
+        synonyms:
+        - gesund
+      - keyword: gut
+        synonyms:
+        - gut
+      - keyword: gute
+        synonyms:
+        - gute
+      - keyword: heute
+        synonyms:
+        - heute
+      - keyword: hier
+        synonyms:
+        - hier
+      - keyword: hierher
+        synonyms:
+        - hierher
+      - keyword: hoch
+        synonyms:
+        - hoch
+      - keyword: "h\xE4ufig"
+        synonyms:
+        - "h\xE4ufig"
+      - keyword: immer
+        synonyms:
+        - immer
+      - keyword: irgendein
+        synonyms:
+        - irgendein
+      - keyword: irgendwelche
+        synonyms:
+        - irgendwelche
+      - keyword: jeden
+        synonyms:
+        - jeden
+      - keyword: jemals
+        synonyms:
+        - jemals
+      - keyword: jemand
+        synonyms:
+        - jemand
+      - keyword: jemanden
+        synonyms:
+        - jemanden
+      - keyword: jetzt
+        synonyms:
+        - jetzt
+      - keyword: keine
+        synonyms:
+        - keine
+      - keyword: konkrete
+        synonyms:
+        - konkrete
+      - keyword: krank
+        synonyms:
+        - krank
+      - keyword: kurzem
+        synonyms:
+        - kurzem
+      - keyword: "k\xF6rperlich"
+        synonyms:
+        - "k\xF6rperlich"
+      - keyword: "k\xFCrzlich"
+        synonyms:
+        - "k\xFCrzlich"
+      - keyword: lange
+        synonyms:
+        - lange
+      - keyword: leicht
+        synonyms:
+        - leicht
+      - keyword: letzter
+        synonyms:
+        - letzter
+      - keyword: "l\xE4nger"
+        synonyms:
+        - "l\xE4nger"
+      - keyword: "l\xE4ngere"
+        synonyms:
+        - "l\xE4ngere"
+      - keyword: mal
+        synonyms:
+        - mal
+      - keyword: manchmal
+        synonyms:
+        - manchmal
+      - keyword: mehr
+        synonyms:
+        - mehr
+      - keyword: mehrmals
+        synonyms:
+        - mehrmals
+      - keyword: meisten
+        synonyms:
+        - meisten
+      - keyword: mindestens
+        synonyms:
+        - mindestens
+      - keyword: "m\xF6glicherweise"
+        synonyms:
+        - "m\xF6glicherweise"
+      - keyword: nachgedacht
+        synonyms:
+        - nachgedacht
+      - keyword: nahe
+        synonyms:
+        - nahe
+      - keyword: negativ
+        synonyms:
+        - negativ
+      - keyword: negative
+        synonyms:
+        - negative
+      - keyword: negativen
+        synonyms:
+        - negative
+        - negativen
+      - keyword: nicht
+        synonyms:
+        - nicht
+      - keyword: nichts
+        synonyms:
+        - nichts
+      - keyword: noch
+        synonyms:
+        - noch
+      - keyword: normalerweise
+        synonyms:
+        - normalerweise
+      - keyword: "n\xE4her"
+        synonyms:
+        - "n\xE4her"
+      - keyword: oft
+        synonyms:
+        - oft
+      - keyword: positiven
+        synonyms:
+        - positiven
+      - keyword: real
+        synonyms:
+        - real
+      - keyword: "regelm\xE4\xDFig"
+        synonyms:
+        - "regelm\xE4\xDFig"
+      - keyword: "regelm\xE4\xDFige"
+        synonyms:
+        - "regelm\xE4\xDFige"
+      - keyword: richtig
+        synonyms:
+        - richtig
+      - keyword: schlecht
+        synonyms:
+        - schlecht
+      - keyword: schlechtes
+        synonyms:
+        - schlechtes
+      - keyword: schnell
+        synonyms:
+        - schnell
+      - keyword: schon
+        synonyms:
+        - schon
+      - keyword: schonmal
+        synonyms:
+        - schonmal
+      - keyword: schuldig
+        synonyms:
+        - schuldig
+      - keyword: schwer
+        synonyms:
+        - schwer
+      - keyword: schwierig
+        synonyms:
+        - schwierig
+      - keyword: sehr
+        synonyms:
+        - sehr
+      - keyword: selbst
+        synonyms:
+        - selbst
+      - keyword: so
+        synonyms:
+        - so
+      - keyword: sonst
+        synonyms:
+        - sonst
+      - keyword: sozialen
+        synonyms:
+        - sozialen
+      - keyword: stark
+        synonyms:
+        - stark
+      - keyword: traurig
+        synonyms:
+        - traurig
+      - keyword: "t\xE4glichen"
+        synonyms:
+        - "t\xE4glichen"
+      - keyword: "t\xE4gliches"
+        synonyms:
+        - "t\xE4gliches"
+      - keyword: "unerkl\xE4rliche"
+        synonyms:
+        - "unerkl\xE4rliche"
+      - keyword: "ungew\xF6hnliche"
+        synonyms:
+        - "ungew\xF6hnliche"
+      - keyword: "ungl\xFCcklich"
+        synonyms:
+        - "ungl\xFCcklich"
+      - keyword: unruhig
+        synonyms:
+        - unruhig
+      - keyword: unruhiger
+        synonyms:
+        - unruhiger
+      - keyword: verantwortlich
+        synonyms:
+        - verantwortlich
+      - keyword: vertraut
+        synonyms:
+        - vertraut
+      - keyword: viel
+        synonyms:
+        - viel
+      - keyword: viele
+        synonyms:
+        - viele
+      - keyword: visuelle
+        synonyms:
+        - visuelle
+      - keyword: weniger
+        synonyms:
+        - weniger
+      - keyword: wert
+        synonyms:
+        - wert
+      - keyword: wichtige
+        synonyms:
+        - wichtige
+      - keyword: wichtigen
+        synonyms:
+        - wichtigen
+      - keyword: wichtiges
+        synonyms:
+        - wichtige
+        - wichtiges
+      - keyword: wirklich
+        synonyms:
+        - wirklich
+      - keyword: "w\xFCttend"
+        synonyms:
+        - "w\xFCttend"
+      - keyword: zwei
+        synonyms:
+        - zwei
+      - keyword: "\xF6fter"
+        synonyms:
+        - "\xF6fter"
+    - name: Konjugation
+      id: 7358175090876538
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Konjugation
+        id: 199919262843861
+      keywords:
+      - keyword: Isst
+        synonyms:
+        - isst
+      - keyword: Ist
+        synonyms:
+        - ist
+      - keyword: bist
+        synonyms:
+        - bist
+      - keyword: sind
+        synonyms:
+        - sind
+    - name: Konjunktion
+      id: 623498076010887
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Konjunktion
+        id: 909658146986136
+      keywords:
+      - keyword: bevor
+        synonyms:
+        - bevor
+      - keyword: dass
+        synonyms:
+        - dass
+      - keyword: wenn
+        synonyms:
+        - wenn
+      - keyword: weshalb
+        synonyms:
+        - weshalb
+    - name: Nomen
+      id: 198903115819145
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Nomen
+        id: 831677011801984
+      keywords:
+      - keyword: 2
+        synonyms:
+        - 2
+      - keyword: "Aktivit\xE4ten"
+        synonyms:
+        - "aktivit\xE4ten"
+      - keyword: Alkohol
+        synonyms:
+        - alkohol
+      - keyword: Als
+        synonyms:
+        - als
+      - keyword: Anderen
+        synonyms:
+        - anderen
+      - keyword: Appetit
+        synonyms:
+        - appetit
+      - keyword: Arbeit
+        synonyms:
+        - arbeit
+      - keyword: Aufgabe
+        synonyms:
+        - aufgabe
+      - keyword: Beispiel
+        synonyms:
+        - beispiel
+      - keyword: Besonderes
+        synonyms:
+        - besonderes
+      - keyword: Bett
+        synonyms:
+        - bett
+      - keyword: Beziehungen
+        synonyms:
+        - beziehungen
+      - keyword: Dinge
+        synonyms:
+        - dinge
+      - keyword: Dingen
+        synonyms:
+        - dingen
+      - keyword: "Di\xE4t"
+        synonyms:
+        - "di\xE4t"
+      - keyword: Drang
+        synonyms:
+        - drang
+      - keyword: Drogen
+        synonyms:
+        - drogen
+      - keyword: Eigenartiges
+        synonyms:
+        - eigenartiges
+      - keyword: Eigenschaften
+        synonyms:
+        - eigenschaften
+      - keyword: Einschlafen
+        synonyms:
+        - einschlafen
+      - keyword: Ereignis
+        synonyms:
+        - ereignis
+      - keyword: Ereignisse
+        synonyms:
+        - ereignisse
+      - keyword: Erfahrungen
+        synonyms:
+        - erfahrungen
+      - keyword: Erkrankungen
+        synonyms:
+        - erkrankungen
+      - keyword: Erscheinungen
+        synonyms:
+        - erscheinungen
+      - keyword: Essgewohnheiten
+        synonyms:
+        - essgewohnheiten
+      - keyword: Familie
+        synonyms:
+        - familie
+      - keyword: Freizeit
+        synonyms:
+        - freizeit
+      - keyword: Freizeitgestaltung
+        synonyms:
+        - freizeitgestaltung
+      - keyword: Freund
+        synonyms:
+        - freund
+      - keyword: Freunde
+        synonyms:
+        - freunde
+      - keyword: Freunden
+        synonyms:
+        - freunden
+      - keyword: Freundeskreis
+        synonyms:
+        - freundeskreis
+      - keyword: Freundin
+        synonyms:
+        - freundin
+      - keyword: "F\xE4higkeit"
+        synonyms:
+        - "f\xE4higkeit"
+      - keyword: Gedanken
+        synonyms:
+        - gedanken
+      - keyword: "Gef\xFChl"
+        synonyms:
+        - "gef\xFChl"
+      - keyword: "Gef\xFChle"
+        synonyms:
+        - "gef\xFChle"
+      - keyword: "Ger\xE4usche"
+        synonyms:
+        - "ger\xE4usche"
+      - keyword: Gewissen
+        synonyms:
+        - gewissen
+      - keyword: Grund
+        synonyms:
+        - grund
+      - keyword: Halluzinationen
+        synonyms:
+        - halluzinationen
+      - keyword: Hause
+        synonyms:
+        - hause
+      - keyword: Hilfe
+        synonyms:
+        - hilfe
+      - keyword: Hobby
+        synonyms:
+        - hobby
+      - keyword: Hobbys
+        synonyms:
+        - hobbys
+      - keyword: Impuls
+        synonyms:
+        - impuls
+      - keyword: Interessen
+        synonyms:
+        - interessen
+      - keyword: Klassenkameraden
+        synonyms:
+        - klassenkameraden
+      - keyword: Kommen
+        synonyms:
+        - kommen
+      - keyword: Konzentration
+        synonyms:
+        - konzentration
+      - keyword: Konzentrations
+        synonyms:
+        - konzentrations
+      - keyword: Konzentrationsschwierigkeiten
+        synonyms:
+        - konzentrationsschwierigkeiten
+      - keyword: Laune
+        synonyms:
+        - laune
+      - keyword: Leben
+        synonyms:
+        - leben
+      - keyword: Leidensdruck
+        synonyms:
+        - leidensdruck
+      - keyword: Medikamente
+        synonyms:
+        - medikamente
+      - keyword: Menschen
+        synonyms:
+        - menschen
+      - keyword: "Mitsch\xFCler"
+        synonyms:
+        - "mitsch\xFCler"
+      - keyword: Moment
+        synonyms:
+        - moment
+      - keyword: Motivation
+        synonyms:
+        - motivation
+      - keyword: Person
+        synonyms:
+        - person
+      - keyword: Phasen
+        synonyms:
+        - phasen
+      - keyword: "Pl\xE4ne"
+        synonyms:
+        - "pl\xE4ne"
+      - keyword: Probleme
+        synonyms:
+        - probleme
+      - keyword: Sachen
+        synonyms:
+        - sachen
+      - keyword: Schlaf
+        synonyms:
+        - schlaf
+      - keyword: Schlafprobleme
+        synonyms:
+        - schlafprobleme
+      - keyword: Schlafschwierigkeiten
+        synonyms:
+        - schlafschwierigkeiten
+      - keyword: "Schuldgef\xFChle"
+        synonyms:
+        - "schuldgef\xFChle"
+      - keyword: Schule
+        synonyms:
+        - schule
+      - keyword: Schwierigkeiten
+        synonyms:
+        - schwierigkeiten
+      - keyword: Selbst
+        synonyms:
+        - selbst
+      - keyword: Selbstmord
+        synonyms:
+        - selbstmord
+      - keyword: Selbstmordgedanken
+        synonyms:
+        - selbstmordgedanken
+      - keyword: Selbstmordversuch
+        synonyms:
+        - selbstmordversuch
+      - keyword: Selbstwert
+        synonyms:
+        - selbstwert
+      - keyword: Situation
+        synonyms:
+        - situation
+      - keyword: Stimmen
+        synonyms:
+        - stimmen
+      - keyword: Stimmung
+        synonyms:
+        - stimmung
+      - keyword: Suizid
+        synonyms:
+        - suizid
+      - keyword: Suizidversuch
+        synonyms:
+        - suizidversuch
+      - keyword: Symptome
+        synonyms:
+        - symptome
+      - keyword: Tag
+        synonyms:
+        - tag
+      - keyword: Tage
+        synonyms:
+        - tage
+      - keyword: Tat
+        synonyms:
+        - tat
+      - keyword: Tod
+        synonyms:
+        - tod
+      - keyword: Todesfall
+        synonyms:
+        - todesfall
+      - keyword: Umfeld
+        synonyms:
+        - umfeld
+      - keyword: "Umst\xE4nde"
+        synonyms:
+        - "umst\xE4nde"
+      - keyword: Unterricht
+        synonyms:
+        - unterricht
+      - keyword: Unterrichtsstoff
+        synonyms:
+        - unterrichtsstoff
+      - keyword: Unterrichtsthemen
+        synonyms:
+        - unterrichtsthemen
+      - keyword: Vergangenheit
+        synonyms:
+        - vergangenheit
+      - keyword: Vergleich
+        synonyms:
+        - vergleich
+      - keyword: Verlust
+        synonyms:
+        - verlust
+      - keyword: Versuch
+        synonyms:
+        - versuch
+      - keyword: "Ver\xE4nderungen"
+        synonyms:
+        - "ver\xE4nderungen"
+      - keyword: Wochen
+        synonyms:
+        - wochen
+      - keyword: Wohlbefinden
+        synonyms:
+        - wohlbefinden
+      - keyword: Zeit
+        synonyms:
+        - zeit
+      - keyword: Zustand
+        synonyms:
+        - zustand
+      - keyword: "angeh\xF6riger"
+        synonyms:
+        - "angeh\xF6riger"
+      - keyword: meinung
+        synonyms:
+        - meinung
+      - keyword: "st\xF6rungen"
+        synonyms:
+        - "st\xF6rungen"
+      - keyword: "tags\xFCber"
+        synonyms:
+        - "tags\xFCber"
+      - keyword: verwandter
+        synonyms:
+        - verwandter
+      - keyword: zwei
+        synonyms:
+        - zwei
+    - name: Phrase
+      id: 1623452014838771
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Phrase
+        id: 196746759875367
+      keywords:
+      - keyword: Also
+        synonyms:
+        - also
+      - keyword: Hallo
+        synonyms:
+        - hallo
+      - keyword: Hei
+        synonyms:
+        - hei
+      - keyword: denn
+        synonyms:
+        - denn
+    - name: Preposition
+      id: 132926956436583
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Preposition
+        id: 552345787059791
+      keywords:
+      - keyword: Bevor
+        synonyms:
+        - bevor
+      - keyword: Seit
+        synonyms:
+        - seit
+      - keyword: ab
+        synonyms:
+        - ab
+      - keyword: als
+        synonyms:
+        - als
+      - keyword: am
+        synonyms:
+        - am
+      - keyword: an
+        synonyms:
+        - an
+      - keyword: anvertrauen
+        synonyms:
+        - anvertrauen
+      - keyword: anzu
+        synonyms:
+        - anzu
+      - keyword: auch
+        synonyms:
+        - auch
+      - keyword: auf
+        synonyms:
+        - auf
+      - keyword: aus
+        synonyms:
+        - aus
+      - keyword: "au\xDFerhalb"
+        synonyms:
+        - "au\xDFerhalb"
+      - keyword: bei
+        synonyms:
+        - bei
+      - keyword: dagegen
+        synonyms:
+        - dagegen
+      - keyword: durch
+        synonyms:
+        - durch
+      - keyword: egal
+        synonyms:
+        - egal
+      - keyword: ein
+        synonyms:
+        - ein
+      - keyword: "f\xFCr"
+        synonyms:
+        - "f\xFCr"
+      - keyword: herum
+        synonyms:
+        - herum
+      - keyword: hinter
+        synonyms:
+        - hinter
+      - keyword: im
+        synonyms:
+        - im
+      - keyword: in
+        synonyms:
+        - in
+      - keyword: irgendetwas
+        synonyms:
+        - irgendetwas
+      - keyword: irgendwelche
+        synonyms:
+        - irgendwelche
+      - keyword: irritiert
+        synonyms:
+        - irritiert
+      - keyword: mit
+        synonyms:
+        - mit
+      - keyword: nach
+        synonyms:
+        - nach
+      - keyword: nachgedacht
+        synonyms:
+        - nachgedacht
+      - keyword: neben
+        synonyms:
+        - neben
+      - keyword: nicht
+        synonyms:
+        - nicht
+      - keyword: oder
+        synonyms:
+        - oder
+      - keyword: um
+        synonyms:
+        - um
+      - keyword: umzu
+        synonyms:
+        - umzu
+      - keyword: und
+        synonyms:
+        - und
+      - keyword: unruhig
+        synonyms:
+        - unruhig
+      - keyword: unter
+        synonyms:
+        - unter
+      - keyword: von
+        synonyms:
+        - von
+      - keyword: vor
+        synonyms:
+        - vor
+      - keyword: wegen
+        synonyms:
+        - wegen
+      - keyword: wie
+        synonyms:
+        - wie
+      - keyword: zu
+        synonyms:
+        - zu
+      - keyword: zum
+        synonyms:
+        - zum
+      - keyword: zurzeit
+        synonyms:
+        - zurzeit
+      - keyword: zwischen
+        synonyms:
+        - zwischen
+      - keyword: "\xFCber"
+        synonyms:
+        - "\xFCber"
+    - name: Subjekt
+      id: 474001854881927
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Subjekt
+        id: 924025902226855
+      keywords:
+      - keyword: Sie
+        synonyms:
+        - sie
+      - keyword: du
+        synonyms:
+        - du
+      - keyword: es
+        synonyms:
+        - es
+    - name: Verben
+      id: 6104356646321676
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Verben
+        id: 224329783625615
+      keywords:
+      - keyword: Beschreibe
+        synonyms:
+        - beschreibe
+      - keyword: Brauchst
+        synonyms:
+        - brauchst
+      - keyword: Denkst
+        synonyms:
+        - denkst
+      - keyword: Fand
+        synonyms:
+        - fand
+      - keyword: "F\xE4llt"
+        synonyms:
+        - "f\xE4llt"
+      - keyword: Gab
+        synonyms:
+        - gab
+      - keyword: Gedanken
+        synonyms:
+        - gedanken
+      - keyword: Gibt
+        synonyms:
+        - gibt
+      - keyword: Glaubst
+        synonyms:
+        - glaubst
+      - keyword: Haben
+        synonyms:
+        - haben
+      - keyword: Halten
+        synonyms:
+        - halten
+      - keyword: Hast
+        synonyms:
+        - hast
+      - keyword: Hat
+        synonyms:
+        - hat
+      - keyword: Hattest
+        synonyms:
+        - hattest
+      - keyword: "H\xE4lt"
+        synonyms:
+        - "h\xE4lt"
+      - keyword: Isst
+        synonyms:
+        - isst
+      - keyword: Kam
+        synonyms:
+        - kam
+      - keyword: Kannst
+        synonyms:
+        - kannst
+      - keyword: Kanst
+        synonyms:
+        - kanst
+      - keyword: "K\xF6nnen"
+        synonyms:
+        - "k\xF6nnen"
+      - keyword: "M\xF6chtest"
+        synonyms:
+        - "m\xF6chtest"
+      - keyword: Nahmst
+        synonyms:
+        - nahmst
+      - keyword: Nimmst
+        synonyms:
+        - nimmst
+      - keyword: Schlafen
+        synonyms:
+        - schlafen
+      - keyword: "Schl\xE4fst"
+        synonyms:
+        - "schl\xE4fst"
+      - keyword: Siehst
+        synonyms:
+        - siehst
+      - keyword: "Sp\xFCrst"
+        synonyms:
+        - "sp\xFCrst"
+      - keyword: Triffst
+        synonyms:
+        - triffst
+      - keyword: Unternimmst
+        synonyms:
+        - unternimmst
+      - keyword: Verbringen
+        synonyms:
+        - verbringen
+      - keyword: Verbringst
+        synonyms:
+        - verbringst
+      - keyword: War
+        synonyms:
+        - war
+      - keyword: Warst
+        synonyms:
+        - warst
+      - keyword: Wirst
+        synonyms:
+        - wirst
+      - keyword: Wolltest
+        synonyms:
+        - wolltest
+      - keyword: "W\xFCnschst"
+        synonyms:
+        - "w\xFCnschst"
+      - keyword: abgelenkt
+        synonyms:
+        - abgelenkt
+      - keyword: abschneidest
+        synonyms:
+        - abschneidest
+      - keyword: anfing
+        synonyms:
+        - anfing
+      - keyword: angefangen
+        synonyms:
+        - angefangen
+      - keyword: angetan
+        synonyms:
+        - angetan
+      - keyword: bedeuten
+        synonyms:
+        - bedeuten
+      - keyword: bedeutet
+        synonyms:
+        - bedeutet
+      - keyword: "bedr\xFCckt"
+        synonyms:
+        - "bedr\xFCckt"
+      - keyword: beeinflussen
+        synonyms:
+        - beeinflussen
+      - keyword: beeinflusst
+        synonyms:
+        - beeinflusst
+      - keyword: "beeintr\xE4chtigt"
+        synonyms:
+        - "beeintr\xE4chtigt"
+      - keyword: befragen
+        synonyms:
+        - befragen
+      - keyword: begangen
+        synonyms:
+        - begangen
+      - keyword: begann
+        synonyms:
+        - begann
+      - keyword: begannen
+        synonyms:
+        - begannen
+      - keyword: begehen
+        synonyms:
+        - begehen
+      - keyword: beginnt
+        synonyms:
+        - beginnt
+      - keyword: begonnen
+        synonyms:
+        - begonnen
+      - keyword: beherrschst
+        synonyms:
+        - beherrschst
+      - keyword: belastet
+        synonyms:
+        - belastet
+      - keyword: beobachtet
+        synonyms:
+        - beobachtet
+      - keyword: beschreiben
+        synonyms:
+        - beschreibe
+        - beschreiben
+      - keyword: "besch\xE4ftigt"
+        synonyms:
+        - "besch\xE4ftigt"
+      - keyword: bringen
+        synonyms:
+        - bringen
+      - keyword: dauert
+        synonyms:
+        - dauert
+      - keyword: "eingeschr\xE4nkt"
+        synonyms:
+        - "eingeschr\xE4nkt"
+      - keyword: einschlafen
+        synonyms:
+        - einschlafen
+      - keyword: "erkl\xE4ren"
+        synonyms:
+        - "erkl\xE4ren"
+      - keyword: erlebt
+        synonyms:
+        - erlebt
+      - keyword: erledigen
+        synonyms:
+        - erledigen
+      - keyword: "ern\xE4hrst"
+        synonyms:
+        - "ern\xE4hrst"
+      - keyword: "ersch\xF6pft"
+        synonyms:
+        - "ersch\xF6pft"
+      - keyword: "erz\xE4hlen"
+        synonyms:
+        - "erz\xE4hlen"
+      - keyword: fing
+        synonyms:
+        - fing
+      - keyword: folgen
+        synonyms:
+        - folgen
+      - keyword: "f\xE4ngt"
+        synonyms:
+        - "f\xE4ngt"
+      - keyword: "f\xFChlen"
+        synonyms:
+        - "f\xFChlen"
+      - keyword: "f\xFChlst"
+        synonyms:
+        - "f\xFChlst"
+      - keyword: "f\xFChrt"
+        synonyms:
+        - "f\xFChrt"
+      - keyword: gedacht
+        synonyms:
+        - gedacht
+      - keyword: "gef\xFChlt"
+        synonyms:
+        - "gef\xFChlt"
+      - keyword: gehabt
+        synonyms:
+        - gehabt
+      - keyword: gehandelt
+        synonyms:
+        - gehandelt
+      - keyword: geht
+        synonyms:
+        - geht
+      - keyword: "geh\xF6rt"
+        synonyms:
+        - "geh\xF6rt"
+      - keyword: gelaunt
+        synonyms:
+        - gelaunt
+      - keyword: gemacht
+        synonyms:
+        - gemacht
+      - keyword: genervt
+        synonyms:
+        - genervt
+      - keyword: genommen
+        synonyms:
+        - genommen
+      - keyword: gereizt
+        synonyms:
+        - gereizt
+      - keyword: geschieht
+        synonyms:
+        - geschieht
+      - keyword: gesehen
+        synonyms:
+        - gesehen
+      - keyword: gestorben
+        synonyms:
+        - gestorben
+      - keyword: getan
+        synonyms:
+        - getan
+      - keyword: geworden
+        synonyms:
+        - geworden
+      - keyword: ging
+        synonyms:
+        - ging
+      - keyword: "h\xE4ttest"
+        synonyms:
+        - "h\xE4ttest"
+      - keyword: "h\xF6ren"
+        synonyms:
+        - "h\xF6ren"
+      - keyword: kommst
+        synonyms:
+        - kommst
+      - keyword: konzentrieren
+        synonyms:
+        - konzentrieren
+      - keyword: "k\xF6nnte"
+        synonyms:
+        - "k\xF6nnte"
+      - keyword: "k\xF6nnten"
+        synonyms:
+        - "k\xF6nnten"
+      - keyword: leidest
+        synonyms:
+        - leidest
+      - keyword: loszulassen
+        synonyms:
+        - loszulassen
+      - keyword: "l\xE4uft"
+        synonyms:
+        - "l\xE4uft"
+      - keyword: machen
+        synonyms:
+        - machen
+      - keyword: machst
+        synonyms:
+        - machst
+      - keyword: meinst
+        synonyms:
+        - meinst
+      - keyword: "m\xFCde"
+        synonyms:
+        - "m\xFCde"
+      - keyword: nachgedacht
+        synonyms:
+        - nachgedacht
+      - keyword: nehmen
+        synonyms:
+        - nehmen
+      - keyword: passiert
+        synonyms:
+        - passiert
+      - keyword: sagen
+        synonyms:
+        - sagen
+      - keyword: sehen
+        synonyms:
+        - sehen
+      - keyword: sein
+        synonyms:
+        - sein
+      - keyword: setzen
+        synonyms:
+        - setzen
+      - keyword: setzt
+        synonyms:
+        - setzt
+      - keyword: sieht
+        synonyms:
+        - sieht
+      - keyword: stand
+        synonyms:
+        - stand
+      - keyword: statt
+        synonyms:
+        - statt
+      - keyword: treffen
+        synonyms:
+        - treffen
+      - keyword: trinkst
+        synonyms:
+        - trinkst
+      - keyword: tun
+        synonyms:
+        - tun
+      - keyword: tust
+        synonyms:
+        - tust
+      - keyword: "t\xF6ten"
+        synonyms:
+        - "t\xF6ten"
+      - keyword: unternehmen
+        synonyms:
+        - unternehmen
+      - keyword: unternommen
+        synonyms:
+        - unternommen
+      - keyword: verloren
+        synonyms:
+        - verloren
+      - keyword: versagst
+        synonyms:
+        - versagst
+      - keyword: "versp\xFCrt"
+        synonyms:
+        - "versp\xFCrt"
+      - keyword: "verst\xF6rben"
+        synonyms:
+        - "verst\xF6rben"
+      - keyword: versucht
+        synonyms:
+        - versucht
+      - keyword: vertraut
+        synonyms:
+        - vertraut
+      - keyword: "ver\xE4ndert"
+        synonyms:
+        - "ver\xE4ndert"
+      - keyword: "ver\xE4rgert"
+        synonyms:
+        - "ver\xE4rgert"
+      - keyword: waren
+        synonyms:
+        - waren
+      - keyword: "wei\xDFt"
+        synonyms:
+        - "wei\xDFt"
+      - keyword: werden
+        synonyms:
+        - werden
+      - keyword: wert
+        synonyms:
+        - wert
+      - keyword: wirkt
+        synonyms:
+        - wirkt
+      - keyword: "w\xFCrdest"
+        synonyms:
+        - "w\xFCrdest"
+      - keyword: "\xC4nderst"
+        synonyms:
+        - "\xC4nderst"
+      - keyword: "\xE4rgerst"
+        synonyms:
+        - "\xE4rgerst"
+    - name: WQuestion
+      id: 106254832466376
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: WQuestion
+        id: 615422630612814
+      keywords:
+      - keyword: Und
+        synonyms:
+        - und
+      - keyword: Warum
+        synonyms:
+        - warum
+      - keyword: Was
+        synonyms:
+        - was
+      - keyword: Welches
+        synonyms:
+        - welches
+      - keyword: Wer
+        synonyms:
+        - wer
+      - keyword: Wie
+        synonyms:
+        - wie
+      - keyword: wann
+        synonyms:
+        - wann
+      - keyword: welche
+        synonyms:
+        - welche
+      - keyword: wieso
+        synonyms:
+        - wieso
+    - name: artikel
+      id: 554977856791886
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: artikel
+        id: 905466484082855
+      keywords:
+      - keyword: am
+        synonyms:
+        - am
+      - keyword: beim
+        synonyms:
+        - beim
+      - keyword: das
+        synonyms:
+        - das
+      - keyword: dem
+        synonyms:
+        - dem
+      - keyword: den
+        synonyms:
+        - den
+      - keyword: denen
+        synonyms:
+        - denen
+      - keyword: der
+        synonyms:
+        - der
+      - keyword: des
+        synonyms:
+        - des
+      - keyword: die
+        synonyms:
+        - die
+      - keyword: "die merkw\xFCrdig"
+        synonyms:
+        - "die merkw\xFCrdig"
+      - keyword: diese
+        synonyms:
+        - diese
+      - keyword: dieser
+        synonyms:
+        - dieser
+      - keyword: ein
+        synonyms:
+        - ein
+      - keyword: eine
+        synonyms:
+        - eine
+      - keyword: einen
+        synonyms:
+        - einen
+      - keyword: einer
+        synonyms:
+        - einer
+      - keyword: im
+        synonyms:
+        - im
+    - name: personalpronomen
+      id: 967328744304985
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: personalpronomen
+        id: 933458297899425
+      keywords:
+      - keyword: Ihnen
+        synonyms:
+        - ihnen
+      - keyword: Ihrer
+        synonyms:
+        - ihrer
+      - keyword: besten
+        synonyms:
+        - besten
+      - keyword: dein
+        synonyms:
+        - dein
+      - keyword: deine
+        synonyms:
+        - deine
+      - keyword: deinem
+        synonyms:
+        - deinem
+      - keyword: deinen
+        synonyms:
+        - deinen
+      - keyword: deiner
+        synonyms:
+        - deiner
+      - keyword: dir
+        synonyms:
+        - dir
+      - keyword: gern
+        synonyms:
+        - gern
+      - keyword: mir
+        synonyms:
+        - mir
+      - keyword: uns
+        synonyms:
+        - uns
+    - name: reflexive
+      id: 1234765863910974
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: reflexive
+        id: 612491764131457
+      keywords:
+      - keyword: dich
+        synonyms:
+        - dich
+      - keyword: sich
+        synonyms:
+        - sich
+    traits: []
+    versionTags: []
+    voices:
+    - name: Rebecca
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Charlie
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - fast
+      - projected
+    - name: Cooper
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Vampire
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Prospector
+      locale: en_US
+      gender: male
+      styles:
+      - default
+    - name: Cody
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Remi
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Cam
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Connor
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Railey
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Cael
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Carl
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Rubie
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Overconfident
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Disaffected
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Hollywood
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Trendy
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Cartoon Baby
+      locale: en_US
+      gender: nonbinary
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Rosie
+      locale: en_CA
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Colin
+      locale: en_CA
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: Pirate
+      locale: en_GB
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: British Butler
+      locale: en_GB
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+  _configData: []
+  _configurationId: 6ce3ed00-bb48-455b-944c-6624a43b9c1a
+  timeoutMS: 10000
+  endpointConfiguration:
+    _uriScheme: 
+    _authority: 
+    _port: 0
+    _witApiVersion: 
+    _message: 
+    _speech: 
+    _dictation: 
+    _synthesize: 
+    _event: 
+    _converse: 
+  isDemoOnly: 0
+  useConduit: 0
+  _manifestLocalPath: ConduitManifest-9ce62f1f-b213-4d3e-ab1e-abfc4639a798.json
+  excludedAssemblies:
+  - Oculus.Voice.Demo, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - Meta.WitAi.Samples, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  relaxedResolution: 0

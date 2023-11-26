@@ -1,0 +1,147 @@
+[
+    {
+        "emoji": "Bisher: Hand",
+        "intention": "saying_hello",
+        "question": "Hallo"
+    },
+    {
+        "emoji": "Bisher: Hand",
+        "intention": "how_are_you_feeling",
+        "question": "Warum bist du heute hier?"
+    },
+    {
+        "emoji": "Feelings",
+        "intention": "elaborate_about_feeling",
+        "question": "Kannst du mir dieses Gefühl näher beschreiben?"
+    },
+    {
+        "emoji": "Bisher: Emotionales Gesicht + Kalender",
+        "intention": "how_long_feeling",
+        "question": "Wie lange geht es Dir schon so?"
+    },
+    {
+        "emoji": "Bisher: Gereiztes Gesicht",
+        "intention": "feeling_irritated",
+        "question": "Bist du manchmal gereizt?"
+    },
+    {
+        "emoji": "Hobbies1",
+        "intention": "interest",
+        "question": "Was sind deine Interessen?"
+    },
+    {
+        "emoji": "Friends4",
+        "intention": "friends_circle",
+        "question": "Beschreibe mir bitte deinen Freundeskreis. Wer gehört dazu?"
+    },
+    {
+        "emoji": "Hobbies1",
+        "intention": "activity_when_alone",
+        "question": "Was machst du wenn du alleine bist?"
+    },
+    {
+        "emoji": "Hobbies1",
+        "intention": "on_freetime",
+        "question": "Was machst du gerne in deiner Freizeit?"
+    },
+    {
+        "emoji": "Food",
+        "intention": "eating_situation",
+        "question": "Hast du regelmäßige Essgewohnheiten?"
+    },
+    {
+        "emoji": "Sleep",
+        "intention": "difficult_to_sleep",
+        "question": "Hast du Probleme, nachts zu schlafen?"
+    },
+    {
+        "emoji": "Bisher: Wirbelwind",
+        "intention": "restless",
+        "question": "Fühlst du dich unruhiger im Unterricht als deine Mitschüler?"
+    },
+    {
+        "emoji": "Bisher: Gehirn",
+        "intention": "hard_to_concentrate",
+        "question": "Fällt es dir schwer dich in der Schule zu konzentrieren?"
+    },
+    {
+        "emoji": "Wie besprochen",
+        "intention": "feeling_good",
+        "question": "Fühlst du dich manchmal auch besonders gut gelaunt?"
+    },
+    {
+        "emoji": "Bisher: Geist",
+        "intention": "hallucinate",
+        "question": "Glaubst du manchmal, dass du Dinge siehst, die andere nicht sehen können?"
+    },
+    {
+        "emoji": "Ill1_red",
+        "intention": "feeling_sick",
+        "question": "Bist du krank gewesen, bevor diese Stimmung begonnen hat?"
+    },
+    {
+        "emoji": "GoodDrugs",
+        "intention": "existiert noch nicht",
+        "question": "Nimmst du aktuell Medikamente?"
+    },
+    {
+        "emoji": "BadDrugs",
+        "intention": "taking_drugs",
+        "question": "Nimmst du aktuell Drogen?"
+    },
+    {
+        "emoji": "ja…gute Frage",
+        "intention": "feeling_not_worth_it",
+        "question": "Hast du das Gefühl, dass du keine positiven Eigenschaften hast?"
+    },
+    {
+        "emoji": "Bisher: Gesicht und Richterhammer in Sprechblase",
+        "intention": "feeling_guilty",
+        "question": "Hast du manchmal Schuldgefühle, wegen Dingen, die in der Vergangenheit passiert sind?"
+    },
+    {
+        "emoji": "Vielleicht ein Grabstein?",
+        "intention": "losing_someone_important",
+        "question": "Hast du in letzter Zeit jemanden verloren, der dir sehr nahe stand?"
+    },
+    {
+        "emoji": "Bisher: Kalender und ein Knall",
+        "intention": "special_event",
+        "question": "Ist  in letzter Zeit etwas passiert, das dazu geführt hat, dass du dich jetzt so fühlst?"
+    },
+    {
+        "emoji": "Bisher: Verkehrssymbol",
+        "intention": "mood_influence",
+        "question": "Wie stark fühlst du dich durch deine Stimmung in deinem Leben eingeschränkt?"
+    },
+    {
+        "emoji": "Bisher: Gesicht, dass weint/leidet",
+        "intention": "mood_impact",
+        "question": "Wie sehr leidest du unter dieser Stimmung?"
+    },
+    {
+        "emoji": "Bisher: SOS Symbol",
+        "intention": "need_help",
+        "question": "Möchtest du, dass dir in deiner aktuellen Situation jemand hilft?"
+    },
+    {
+        "emoji": "Death",
+        "intention": "suicidal_thought",
+        "question": "Denkst du an den Tod?"
+    },
+    {
+        "emoji": "Idee: Strick in einer Denkblase?",
+        "intention": "urge_to_suicide",
+        "question": "Denkst du daran dir etwas anzutun?"
+    },
+    {
+        "emoji": "Suicide",
+        "intention": "doing_suicide",
+        "question": "Hast du schonmal versucht dir etwas anzutun?"
+    },
+    {
+        "emoji": "Idee: Strick um eine andere Person herum?",
+        "intention": "family_suicide_history",
+        "question": "Gab es in deiner Familie Menschen, die einen Suizid begangen haben oder es versucht haben?"
+    }
+]
