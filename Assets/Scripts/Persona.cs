@@ -42,6 +42,7 @@ public class Persona
     {
         public string intention;
         public string soundName;
+        public string severity;
         public Reaction[] reactions;
         private bool answered = false;
 

@@ -45,6 +45,14 @@ public class ConversationDecider : MonoBehaviour
             {
                 int categroyIndex = System.Array.IndexOf(_persona.categories, category);
 
+                if (question.severity.Equals("NH")){
+                    Debug.Log("Asked a Non-Heavy Question");
+                }
+
+                if (question.severity.Equals("H")) {
+                    Debug.Log("Asked a Heavy Question");
+                }
+
                 if (question.Answered)
                 {
                     Debug.Log("Question already answered");
