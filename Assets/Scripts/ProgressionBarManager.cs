@@ -20,6 +20,21 @@ public class ProgressionBarManager : MonoBehaviour
             } 
         }
   }
+  //Subscribed to Event OnQuestionAsked if invoked should addProgress
+  void Start() {
+
+      ConversationDecider.OnQuestionAsked += testFunction;
+  }
+
+ /* public void onEnable()
+  {
+      Actions.OnQuestionAsked += addProgress;
+  }
+
+  public void onDisable()
+  {
+      Actions.OnQuestionAsked -= addProgress;
+  }*/
 
   private void Awake() => progressionBar.maxValue = maxProgress;
 
@@ -33,5 +48,13 @@ public class ProgressionBarManager : MonoBehaviour
         }
     }
     public void addProgress(float amount) => currentProgress += amount;
+    /*public void addProgress(float amount) {
+        currentProgress += amount;
+        Debug.Log("Current Progress: " + currentProgress);
+    }*/
+
+    public void testFunction(){
+        Debug.Log("testfunktion für event");
+    }
 }
 	

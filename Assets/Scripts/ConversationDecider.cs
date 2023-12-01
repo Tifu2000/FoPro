@@ -4,6 +4,7 @@ using Oculus.Voice;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using System;
 using static Persona;
 
 [RequireComponent(typeof(CharacterManager), typeof(AudioPlayer))]
@@ -17,6 +18,9 @@ public class ConversationDecider : MonoBehaviour
 
     private Persona _persona;
     [SerializeField] private int _currentCategory = 0;
+
+    //Event erstellen
+    public static event Action OnQuestionAsked;
 
     void Awake()
     {
@@ -60,8 +64,11 @@ public class ConversationDecider : MonoBehaviour
                 else
                 {
                     _tabletProgress.AddQuestionComplete(categroyIndex);
-                }
+                    //Event soll aufgerufen werden im else Fall
+                    //OnQuestionAsked?.Invoke();
 
+                }
+                
                 question.SetAnswered();
                 PlayAnswer(question);
             }
@@ -87,6 +94,12 @@ public class ConversationDecider : MonoBehaviour
         {
             _currentCategory++;
             _tabletProgress.StartNextProgressAnimation();
+        }
+    }
+
+    private void Update(){
+        if(Input.GetKeyDown(KeyCode.P)){
+            OnQuestionAsked?.Invoke();
         }
     }
 }

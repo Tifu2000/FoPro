@@ -2381,6 +2381,10 @@ PrefabInstance:
       propertyPath: m_MinValue
       value: -30
       objectReference: {fileID: 0}
+    - target: {fileID: 3242638044898034009, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: m_Value
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3563804628374493199, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
       propertyPath: _cahracterManager
       value: 
@@ -2448,6 +2452,10 @@ PrefabInstance:
     - target: {fileID: 7664255585881638279, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
       propertyPath: m_Color.r
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7872851414735581726, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7872851414735581726, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
       propertyPath: m_AnchorMax.y
