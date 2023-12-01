@@ -1308,6 +1308,7 @@ GameObject:
   - component: {fileID: 451502140}
   - component: {fileID: 451502142}
   - component: {fileID: 451502143}
+  - component: {fileID: 451502144}
   m_Layer: 0
   m_Name: '- Scripts -'
   m_TagString: Untagged
@@ -1540,6 +1541,20 @@ MonoBehaviour:
   trustBar: {fileID: 163959766}
   maxTrust: 600
   heavyThreshhold: 70
+--- !u!114 &451502144
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 451502134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26cda5499a44c9e42adf6e0c2f26faca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  progressionBar: {fileID: 767212674}
+  maxProgress: 100
 --- !u!1001 &483834036
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2434,6 +2449,10 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7872851414735581726, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7983684695129990763, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
       propertyPath: m_AnchorMax.x
       value: 1
@@ -2463,7 +2482,8 @@ PrefabInstance:
       value: -0.000015258789
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 3739761280942419813, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
@@ -3651,6 +3671,17 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 761986117}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &767212674 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3242638044898034009, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+  m_PrefabInstance: {fileID: 577177013}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &780977736
 GameObject:
   m_ObjectHideFlags: 0
