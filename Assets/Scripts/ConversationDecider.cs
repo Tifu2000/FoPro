@@ -64,8 +64,7 @@ public class ConversationDecider : MonoBehaviour
                 else
                 {
                     _tabletProgress.AddQuestionComplete(categroyIndex);
-                    //Event soll aufgerufen werden im else Fall
-                    //OnQuestionAsked?.Invoke();
+                    OnQuestionAsked?.Invoke();
 
                 }
                 

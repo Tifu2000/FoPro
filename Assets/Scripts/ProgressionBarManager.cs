@@ -23,38 +23,16 @@ public class ProgressionBarManager : MonoBehaviour
   //Subscribed to Event OnQuestionAsked if invoked should addProgress
   void Start() {
 
-      ConversationDecider.OnQuestionAsked += testFunction;
+      ConversationDecider.OnQuestionAsked += addProgress;
   }
 
- /* public void onEnable()
-  {
-      Actions.OnQuestionAsked += addProgress;
-  }
-
-  public void onDisable()
-  {
-      Actions.OnQuestionAsked -= addProgress;
-  }*/
 
   private void Awake() => progressionBar.maxValue = maxProgress;
 
-    public void Update()
+    public void addProgress()
     {
-        //To Test from Home
-
-        if (Input.GetKeyDown(KeyCode.J)) {
-            addProgress(10f);
-            Debug.Log("Current Progress: " + currentProgress);
-        }
+        currentProgress += 10f;
     }
-    public void addProgress(float amount) => currentProgress += amount;
-    /*public void addProgress(float amount) {
-        currentProgress += amount;
-        Debug.Log("Current Progress: " + currentProgress);
-    }*/
 
-    public void testFunction(){
-        Debug.Log("testfunktion für event");
-    }
 }
 	
