@@ -17,6 +17,7 @@ public class ConversationDecider : MonoBehaviour
     public Question NextQuestion => _persona.categories[_currentCategory].questions.FirstOrDefault(x => !x.Answered);
 
     private Persona _persona;
+    private TrustBarManager _trustBar;
     [SerializeField] private int _currentCategory = 0;
 
     //Event erstellen
@@ -28,6 +29,7 @@ public class ConversationDecider : MonoBehaviour
         _voiceDetection.VoiceEvents.OnResponse.AddListener(OnWitResponse);
         _audioPlayer = GetComponent<AudioPlayer>();
         _audioPlayer.OnAudioEnded.AddListener(OnStoppedTalking);
+        _trustBar = GetComponent<TrustBarManager>();
     }
 
     public void StartSession()
@@ -48,28 +50,29 @@ public class ConversationDecider : MonoBehaviour
             if (_persona.GetQuestion(intent, out Category category, out Question question))
             {
                 int categroyIndex = System.Array.IndexOf(_persona.categories, category);
+                int severity = prepareSeverity(question);
 
-                if (question.severity.Equals("NH")){
-                    Debug.Log("Asked a Non-Heavy Question");
-                }
-
-                if (question.severity.Equals("H")) {
-                    Debug.Log("Asked a Heavy Question");
-                }
-
-                if (question.Answered)
+                if (severity == 1 && !_trustBar.isinHeavy())
                 {
-                    Debug.Log("Question already answered");
+                    Debug.Log("Play Response for H-Question in NH Area");
+                    _trustBar.reduceTrust(10);
                 }
-                else
-                {
-                    _tabletProgress.AddQuestionComplete(categroyIndex);
-                    OnQuestionAsked?.Invoke();
-
+                else {
+                    if (question.Answered)
+                    {
+                        Debug.Log("Play Answer for Duplicates");
+                        if (severity == 0) {_trustBar.reduceTrust(5f);} else {_trustBar.reduceTrust(10f);}
+                    }
+                    else
+                    {
+                        //TODO:Insert detection for Eyecontact and Facial Expression
+                        _trustBar.addTrust(10);
+                        _tabletProgress.AddQuestionComplete(categroyIndex);
+                        OnQuestionAsked?.Invoke();
+                        question.SetAnswered();
+                        PlayAnswer(question);
+                    }
                 }
-                
-                question.SetAnswered();
-                PlayAnswer(question);
             }
         }
         else
@@ -77,6 +80,19 @@ public class ConversationDecider : MonoBehaviour
             Debug.LogError("No intent found. Transcription:" + response.GetTranscription());
             _audioPlayer.PlayAudio("Unknown");
         }
+    }
+
+    private int prepareSeverity(Question question) {
+        if (question.severity.Equals("NH")){
+            return 0;
+        }
+        if (question.severity.Equals("H")) { 
+            return 1; 
+        }
+        if (question.severity.Equals("MH")){
+            return UnityEngine.Random.Range(0, 2);
+        }
+        return 0;
     }
 
     private void PlayAnswer(Question question)

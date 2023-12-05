@@ -55,5 +55,9 @@ public class TrustBarManager : MonoBehaviour
         heavyUnlocked = true;
         Debug.Log("Unlocked Heavy Questions!");
     }
+
+    public bool isinHeavy() {
+        return heavyUnlocked;
+    }
  
 }
