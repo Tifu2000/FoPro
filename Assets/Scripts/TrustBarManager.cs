@@ -22,19 +22,6 @@ public class TrustBarManager : MonoBehaviour
 
     private void Awake() => trustBar.maxValue = maxTrust;
 
-    public void Update()
-    {
-        //To Test from Home
-
-        if (Input.GetKeyDown(KeyCode.A)) {
-            addTrust(10f);
-            Debug.Log("Current Trust: " + currentTrust);
-        }
-        if (Input.GetKeyDown(KeyCode.S)) {
-            reduceTrust(10f);
-            Debug.Log("Current Trust: " + currentTrust);
-        }
-    }
     public void addTrust(float amount) => currentTrust += amount;
 
     public void reduceTrust(float amount) {
