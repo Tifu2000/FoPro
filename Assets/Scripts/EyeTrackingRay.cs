@@ -31,7 +31,7 @@ public class EyeTrackingRay : MonoBehaviour
         _lineRenderer.SetPosition(1, new Vector3(tracker.position.x, tracker.position.y, tracker.position.z + _rayDistance));
     }
 
-    /*private void FixedUpdate()
+    private void FixedUpdate()
     {
         RaycastHit hit;
 
@@ -52,7 +52,7 @@ public class EyeTrackingRay : MonoBehaviour
             _lineRenderer.endColor = _rayDefault;
             UnSelect(true);
         }
-    }*/
+    }
 
     private void UnSelect(bool clear = false) {
         foreach (var interactable in eyeInteractables) {

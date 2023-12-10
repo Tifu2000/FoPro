@@ -5,6 +5,6 @@ using UnityEngine.Events;
 
 public class EyeInteractable : MonoBehaviour
 {
-    public bool IsHovered { get; set; }
+    public bool IsHovered { get => IsHovered; set { Debug.Log("Looked at Lisa"); } }
 
 }
