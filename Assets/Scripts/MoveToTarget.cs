@@ -10,7 +10,7 @@ public class MoveToTarget : MonoBehaviour
     [SerializeField] private float _speed = 1.0f;
     private bool _animationPlay = false;
     private Animator _animator;
-
+   
     private void Start()
     {
         _animator = GetComponent<Animator>();
