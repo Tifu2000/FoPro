@@ -1524,6 +1524,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _voiceDetection: {fileID: 666876345}
   _tabletProgress: {fileID: 6544960729062079030}
+  _playerEyes: {fileID: 1128507618}
   _currentCategory: 0
 --- !u!114 &451502141
 MonoBehaviour:
@@ -6272,6 +6273,10 @@ PrefabInstance:
       value: -166.8491
       objectReference: {fileID: 0}
     - target: {fileID: 6876305762676497315, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6876305762676497315, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
@@ -6415,9 +6420,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1034776781}
-    - targetCorrespondingSourceObject: {fileID: 6876305762676497315, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1529833658}
     - targetCorrespondingSourceObject: {fileID: 6876305762676497315, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1529833660}
@@ -6565,7 +6567,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _layersToInclude:
     serializedVersion: 2
-    m_Bits: 4294967295
+    m_Bits: 128
 --- !u!120 &1128507619
 LineRenderer:
   serializedVersion: 2
@@ -8894,21 +8896,6 @@ SkinnedMeshRenderer:
   m_CorrespondingSourceObject: {fileID: -2674698233372680951, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
   m_PrefabInstance: {fileID: 1123798444}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1529833658
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 344482934}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ff3ec248d40e0a84c9a52db5e48299ef, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  OnObjectHover:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!135 &1529833659
 SphereCollider:
   m_ObjectHideFlags: 0

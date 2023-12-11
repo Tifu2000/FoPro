@@ -12,6 +12,7 @@ public class ConversationDecider : MonoBehaviour
 {
     [SerializeField] private AppVoiceExperience _voiceDetection;
     [SerializeField] private TabletProgressUI _tabletProgress;
+    [SerializeField] private EyeTrackingRay _playerEyes;
     private AudioPlayer _audioPlayer;
 
     public Question NextQuestion => _persona.categories[_currentCategory].questions.FirstOrDefault(x => !x.Answered);
@@ -54,19 +55,18 @@ public class ConversationDecider : MonoBehaviour
 
                 if (severity == 1 && !_trustBar.isinHeavy())
                 {
-                    Debug.Log("Play Response for H-Question in NH Area");
                     _trustBar.reduceTrust(10);
                 }
                 else {
                     if (question.Answered)
                     {
-                        Debug.Log("Play Answer for Duplicates");
                         if (severity == 0) {_trustBar.reduceTrust(5f);} else {_trustBar.reduceTrust(10f);}
                     }
                     else
                     {
                         //TODO:Insert detection for Eyecontact and Facial Expression
                         _trustBar.addTrust(10);
+                        checkEyeContact();
                         _tabletProgress.AddQuestionComplete(categroyIndex);
                         OnQuestionAsked?.Invoke();
                         question.SetAnswered();
@@ -93,6 +93,19 @@ public class ConversationDecider : MonoBehaviour
             return UnityEngine.Random.Range(0, 2);
         }
         return 0;
+    }
+
+    private void checkEyeContact() {
+        if (_playerEyes.checkEyeContact())
+        {
+            _trustBar.addTrust(2.5f);
+            Debug.Log("Looked at Lisa");
+        }
+        else {
+            _trustBar.reduceTrust(2.5f);
+            Debug.Log("Didnt look at Lisa");
+        }
+    
     }
 
     private void PlayAnswer(Question question)

@@ -7,10 +7,10 @@ public class EyeTrackingRay : MonoBehaviour
     private float _rayDistance = 5.0f;
     private float _rayWidth = 0.01f;
     [SerializeField] private LayerMask _layersToInclude;
+    private bool _hasEyeContact = false;
     private Color _rayDefault = Color.yellow;
     private Color _rayHover = Color.red;
     private LineRenderer _lineRenderer;
-    private List<EyeInteractable> eyeInteractables = new List<EyeInteractable>();
     OVRPose tracker = OVRManager.tracker.GetPose();
 
 
@@ -31,36 +31,23 @@ public class EyeTrackingRay : MonoBehaviour
         _lineRenderer.SetPosition(1, new Vector3(tracker.position.x, tracker.position.y, tracker.position.z + _rayDistance));
     }
 
-    private void FixedUpdate()
+    private void Update()
     {
+    }
+
+    public bool checkEyeContact() {
         RaycastHit hit;
 
         Vector3 rayCastDirection = transform.TransformDirection(Vector3.forward) * _rayDistance;
 
         if (Physics.Raycast(transform.position, rayCastDirection, out hit, Mathf.Infinity, _layersToInclude))
         {
-            UnSelect();
-            _lineRenderer.startColor = _rayHover;
-            _lineRenderer.endColor = _rayHover;
-            var eyeInteractable = hit.transform.GetComponent<EyeInteractable>();
-            eyeInteractables.Add(eyeInteractable);
-            eyeInteractable.IsHovered = true;
+            _hasEyeContact = true;
 
         }
         else {
-            _lineRenderer.startColor = _rayDefault;
-            _lineRenderer.endColor = _rayDefault;
-            UnSelect(true);
+            _hasEyeContact = false;
         }
-    }
-
-    private void UnSelect(bool clear = false) {
-        foreach (var interactable in eyeInteractables) {
-            interactable.IsHovered = false;
-        }
-        if (clear) {
-            eyeInteractables.Clear();
-        }
-    
+        return _hasEyeContact;
     }
 }
