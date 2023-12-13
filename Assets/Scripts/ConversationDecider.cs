@@ -14,12 +14,14 @@ public class ConversationDecider : MonoBehaviour
     [SerializeField] private TabletProgressUI _tabletProgress;
     [SerializeField] private EyeTrackingRay _playerEyes;
     private AudioPlayer _audioPlayer;
+    private AudioSource _audioSource;
 
     public Question NextQuestion => _persona.categories[_currentCategory].questions.FirstOrDefault(x => !x.Answered);
 
     private Persona _persona;
     private TrustBarManager _trustBar;
     [SerializeField] private int _currentCategory = 0;
+    private bool _hasSucceeded = false;
 
     //Event erstellen
     public static event Action OnQuestionAsked;
@@ -30,6 +32,7 @@ public class ConversationDecider : MonoBehaviour
         _voiceDetection.VoiceEvents.OnResponse.AddListener(OnWitResponse);
         _audioPlayer = GetComponent<AudioPlayer>();
         _audioPlayer.OnAudioEnded.AddListener(OnStoppedTalking);
+        _audioSource = _audioPlayer.GetComponent<AudioSource>();
         _trustBar = GetComponent<TrustBarManager>();
     }
 
@@ -66,11 +69,11 @@ public class ConversationDecider : MonoBehaviour
                     {
                         //TODO:Insert detection for Eyecontact and Facial Expression
                         _trustBar.addTrust(10);
-                        checkEyeContact();
                         _tabletProgress.AddQuestionComplete(categroyIndex);
                         OnQuestionAsked?.Invoke();
                         question.SetAnswered();
                         PlayAnswer(question);
+                        //StartCoroutine(startFacialTracking());
                     }
                 }
             }
@@ -81,6 +84,18 @@ public class ConversationDecider : MonoBehaviour
             _audioPlayer.PlayAudio("Unknown");
         }
     }
+
+    /*private IEnumerator startFacialTracking() {
+
+        while (!_hasSucceeded)
+        {
+            checkEyeContact();
+            if (!_audioSource.isPlaying) {
+                StopCoroutine(startFacialTracking());
+            }
+        }
+
+    }*/
 
     private int prepareSeverity(Question question) {
         if (question.severity.Equals("NH")){
