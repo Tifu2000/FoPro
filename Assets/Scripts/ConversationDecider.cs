@@ -6,6 +6,7 @@ using System.Linq;
 using UnityEngine;
 using System;
 using static Persona;
+using System.Collections;
 
 [RequireComponent(typeof(CharacterManager), typeof(AudioPlayer))]
 public class ConversationDecider : MonoBehaviour
@@ -14,13 +15,13 @@ public class ConversationDecider : MonoBehaviour
     [SerializeField] private TabletProgressUI _tabletProgress;
     [SerializeField] private EyeTrackingRay _playerEyes;
     private AudioPlayer _audioPlayer;
-    private AudioSource _audioSource;
 
     public Question NextQuestion => _persona.categories[_currentCategory].questions.FirstOrDefault(x => !x.Answered);
 
     private Persona _persona;
     private TrustBarManager _trustBar;
     [SerializeField] private int _currentCategory = 0;
+    [SerializeField] private AudioSource _audioSource;
     private bool _hasSucceeded = false;
 
     //Event erstellen
@@ -32,7 +33,6 @@ public class ConversationDecider : MonoBehaviour
         _voiceDetection.VoiceEvents.OnResponse.AddListener(OnWitResponse);
         _audioPlayer = GetComponent<AudioPlayer>();
         _audioPlayer.OnAudioEnded.AddListener(OnStoppedTalking);
-        _audioSource = _audioPlayer.GetComponent<AudioSource>();
         _trustBar = GetComponent<TrustBarManager>();
     }
 
@@ -73,7 +73,7 @@ public class ConversationDecider : MonoBehaviour
                         OnQuestionAsked?.Invoke();
                         question.SetAnswered();
                         PlayAnswer(question);
-                        //StartCoroutine(startFacialTracking());
+                        StartCoroutine(startFacialTracking());
                     }
                 }
             }
@@ -85,17 +85,21 @@ public class ConversationDecider : MonoBehaviour
         }
     }
 
-    /*private IEnumerator startFacialTracking() {
+    private IEnumerator startFacialTracking() {
 
-        while (!_hasSucceeded)
+        while (_audioSource.isPlaying)
         {
-            checkEyeContact();
-            if (!_audioSource.isPlaying) {
-                StopCoroutine(startFacialTracking());
+            if (!_hasSucceeded && _playerEyes.checkEyeContact())
+            {
+                _hasSucceeded = true;
+                checkEyeContact();
+                yield break;
             }
+            yield return null;
         }
-
-    }*/
+        checkEyeContact();
+        _hasSucceeded = false;
+    }
 
     private int prepareSeverity(Question question) {
         if (question.severity.Equals("NH")){
