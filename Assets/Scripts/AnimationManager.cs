@@ -6,9 +6,11 @@ using System;
 public class AnimationManager : MonoBehaviour
 {
     public static event Action OnIntroStarted;
+    public static event Action OnFightIntroStarted;
     private Animator _animator;
     private bool _audioplayed = false;
-    private bool _introplayed = false;
+    //muss hier noch andere Überprüfung eingebaut werden ob fight enabled
+    private bool _fightactivated = true;
 
     // Start is called before the first frame update
     void Start()
@@ -25,19 +27,31 @@ public class AnimationManager : MonoBehaviour
             OnIntroStarted?.Invoke();
             Debug.Log("Event wird invoked");
             AudioManager.OnAudioFinished += StopAnimation;
+            AudioManager.OnAudioFinished += IdleAnimation;
             _audioplayed = true;
-            _introplayed = true;
-        }
-        if (!_animator.GetCurrentAnimatorStateInfo(0).IsName("BasicMotions@Talk01") && _audioplayed)
-        {
-            _animator.Play("BasicMotions@Idle02 0");
         }
 
+        if (_fightactivated)
+        {
+            OnFightIntroStarted?.Invoke();
+
+        }
     }
 
     public void StopAnimation()
     {
         _animator.enabled = false;
+
+    }
+    public void IdleAnimation()
+    {
+        _animator.enabled = true;
+        _animator.Play("BasicMotions@Idle02");
+    }
+    public void OnDisable()
+    {
+        AudioManager.OnAudioFinished -= StopAnimation;
+        AudioManager.OnAudioFinished -= IdleAnimation;
     }
     private void Awake()
     {

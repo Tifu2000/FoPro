@@ -13,6 +13,7 @@ public class AudioManager : MonoBehaviour
     {
         //_animator = GetComponent<Animator>();
         AnimationManager.OnIntroStarted += PlayIntroAudio;
+        AnimationManager.OnFightIntroStarted += PlayFightActivatedAudio;
     }
 
     // Update is called once per frame
@@ -27,6 +28,12 @@ public class AudioManager : MonoBehaviour
     public void PlayIntroAudio()
     {
         _audioSource.Play();
+        Debug.Log("AudioManager spielt");
+    }
+
+    public void PlayFightActivatedAudio()
+    {
+        // _audioSource.Play();
         Debug.Log("AudioManager spielt");
     }
 }
