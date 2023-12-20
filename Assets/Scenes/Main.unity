@@ -1380,6 +1380,7 @@ GameObject:
   - component: {fileID: 451502143}
   - component: {fileID: 451502144}
   - component: {fileID: 451502145}
+  - component: {fileID: 451502146}
   m_Layer: 0
   m_Name: '- Scripts -'
   m_TagString: Untagged
@@ -1641,6 +1642,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _playerFace: {fileID: 1417988008}
+--- !u!114 &451502146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 451502134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b18bb0dd1c23c7d48b71abf4a1bd719c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pauseTime: 10
 --- !u!4 &460952837 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -1419207005381504678, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}

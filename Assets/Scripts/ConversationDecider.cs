@@ -14,6 +14,7 @@ public class ConversationDecider : MonoBehaviour
     [SerializeField] private AppVoiceExperience _voiceDetection;
     [SerializeField] private TabletProgressUI _tabletProgress;
     [SerializeField] private EyeTrackingRay _playerEyes;
+    private PausePenaltyManager _pausePenaltyManager;
     private AudioPlayer _audioPlayer;
 
     public Question NextQuestion => _persona.categories[_currentCategory].questions.FirstOrDefault(x => !x.Answered);
@@ -34,6 +35,7 @@ public class ConversationDecider : MonoBehaviour
         _audioPlayer = GetComponent<AudioPlayer>();
         _audioPlayer.OnAudioEnded.AddListener(OnStoppedTalking);
         _trustBar = GetComponent<TrustBarManager>();
+        _pausePenaltyManager= GetComponent<PausePenaltyManager>();
     }
 
     public void StartSession()
@@ -74,6 +76,7 @@ public class ConversationDecider : MonoBehaviour
                         question.SetAnswered();
                         PlayAnswer(question);
                         StartCoroutine(startFacialTracking());
+                        StartCoroutine(checkLisaTalking());
                     }
                 }
             }
@@ -85,6 +88,13 @@ public class ConversationDecider : MonoBehaviour
         }
     }
 
+    private IEnumerator checkLisaTalking() {
+        while (_audioSource.isPlaying) { 
+                    
+        }
+        _pausePenaltyManager.resetTimer();
+        yield return null;
+    }
     private IEnumerator startFacialTracking() {
 
         while (_audioSource.isPlaying)
