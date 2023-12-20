@@ -1527,6 +1527,7 @@ MonoBehaviour:
   _tabletProgress: {fileID: 6544960729062079030}
   _playerEyes: {fileID: 1128507618}
   _currentCategory: 0
+  _audioSource: {fileID: 733244965}
 --- !u!114 &451502141
 MonoBehaviour:
   m_ObjectHideFlags: 0
