@@ -17,6 +17,10 @@ public class PausePenaltyManager : MonoBehaviour
         StartCoroutine(pauseTimer());
     }
 
+    public void stopTimer() {
+        StopAllCoroutines();
+    }
+
     private IEnumerator pauseTimer() {
         while (true) { 
             yield return new WaitForSeconds(pauseTime);

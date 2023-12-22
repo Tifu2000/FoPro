@@ -24,6 +24,9 @@ public class ConversationDecider : MonoBehaviour
     [SerializeField] private int _currentCategory = 0;
     [SerializeField] private AudioSource _audioSource;
     private bool _hasSucceeded = false;
+    private bool _lisaIsTakling = false;
+    private bool _sessionHasStarted = false;
+    private bool _countingDown = false;
 
     //Event erstellen
     public static event Action OnQuestionAsked;
@@ -38,6 +41,23 @@ public class ConversationDecider : MonoBehaviour
         _pausePenaltyManager= GetComponent<PausePenaltyManager>();
     }
 
+    private void FixedUpdate()
+    {
+        if (_sessionHasStarted == true) {
+            if (_audioSource.isPlaying)
+            {
+                _lisaIsTakling = true;
+            }
+            else {
+                _lisaIsTakling = false;
+            }
+        }
+        if (!_lisaIsTakling && !_countingDown && _sessionHasStarted) {
+            _pausePenaltyManager.resetTimer();
+            _countingDown = true;
+        }
+    }
+
     public void StartSession()
     {
         _persona = GetComponent<CharacterManager>().SelectedPersona;
@@ -50,6 +70,8 @@ public class ConversationDecider : MonoBehaviour
     {
         string intent = response.GetIntentName();
         print(intent);
+        _countingDown = false;
+        _pausePenaltyManager.stopTimer();
 
         if (intent != "")
         {
@@ -76,7 +98,7 @@ public class ConversationDecider : MonoBehaviour
                         question.SetAnswered();
                         PlayAnswer(question);
                         StartCoroutine(startFacialTracking());
-                        StartCoroutine(checkLisaTalking());
+                        _sessionHasStarted = true;
                     }
                 }
             }
