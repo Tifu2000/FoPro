@@ -14,6 +14,7 @@ public class ConversationDecider : MonoBehaviour
     [SerializeField] private AppVoiceExperience _voiceDetection;
     [SerializeField] private TabletProgressUI _tabletProgress;
     [SerializeField] private EyeTrackingRay _playerEyes;
+    private PausePenaltyManager _pausePenaltyManager;
     private AudioPlayer _audioPlayer;
 
     public Question NextQuestion => _persona.categories[_currentCategory].questions.FirstOrDefault(x => !x.Answered);
@@ -23,6 +24,9 @@ public class ConversationDecider : MonoBehaviour
     [SerializeField] private int _currentCategory = 0;
     [SerializeField] private AudioSource _audioSource;
     private bool _hasSucceeded = false;
+    private bool _lisaIsTakling = false;
+    private bool _sessionHasStarted = false;
+    private bool _countingDown = false;
 
     //Event erstellen
     public static event Action OnQuestionAsked;
@@ -34,6 +38,24 @@ public class ConversationDecider : MonoBehaviour
         _audioPlayer = GetComponent<AudioPlayer>();
         _audioPlayer.OnAudioEnded.AddListener(OnStoppedTalking);
         _trustBar = GetComponent<TrustBarManager>();
+        _pausePenaltyManager= GetComponent<PausePenaltyManager>();
+    }
+
+    private void FixedUpdate()
+    {
+        if (_sessionHasStarted == true) {
+            if (_audioSource.isPlaying)
+            {
+                _lisaIsTakling = true;
+            }
+            else {
+                _lisaIsTakling = false;
+            }
+        }
+        if (!_lisaIsTakling && !_countingDown && _sessionHasStarted) {
+            _pausePenaltyManager.resetTimer();
+            _countingDown = true;
+        }
     }
 
     public void StartSession()
@@ -48,6 +70,8 @@ public class ConversationDecider : MonoBehaviour
     {
         string intent = response.GetIntentName();
         print(intent);
+        _countingDown = false;
+        _pausePenaltyManager.stopTimer();
 
         if (intent != "")
         {
@@ -74,6 +98,7 @@ public class ConversationDecider : MonoBehaviour
                         question.SetAnswered();
                         PlayAnswer(question);
                         StartCoroutine(startFacialTracking());
+                        _sessionHasStarted = true;
                     }
                 }
             }
@@ -85,6 +110,13 @@ public class ConversationDecider : MonoBehaviour
         }
     }
 
+    private IEnumerator checkLisaTalking() {
+        while (_audioSource.isPlaying) { 
+                    
+        }
+        _pausePenaltyManager.resetTimer();
+        yield return null;
+    }
     private IEnumerator startFacialTracking() {
 
         while (_audioSource.isPlaying)
