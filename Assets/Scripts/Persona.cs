@@ -44,6 +44,7 @@ public class Persona
         public string soundName;
         public string severity;
         public Reaction[] reactions;
+        public int wrongFacialExpression;
         private bool answered = false;
 
         public bool Answered => answered;
