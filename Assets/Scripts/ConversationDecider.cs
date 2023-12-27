@@ -5,7 +5,10 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 using System;
+using UnityEngine.UI;
+using static UnityEngine.GraphicsBuffer;
 using static Persona;
+using System.Collections;
 
 [RequireComponent(typeof(CharacterManager), typeof(AudioPlayer))]
 public class ConversationDecider : MonoBehaviour
@@ -13,6 +16,8 @@ public class ConversationDecider : MonoBehaviour
     [SerializeField] private AppVoiceExperience _voiceDetection;
     [SerializeField] private TabletProgressUI _tabletProgress;
     [SerializeField] private EyeTrackingRay _playerEyes;
+    [SerializeField] private Image _smile;
+    [SerializeField] private Image _sad;
     private AudioPlayer _audioPlayer;
     private AudioSource _audioSource;
 
@@ -34,6 +39,8 @@ public class ConversationDecider : MonoBehaviour
         _audioPlayer.OnAudioEnded.AddListener(OnStoppedTalking);
         _audioSource = _audioPlayer.GetComponent<AudioSource>();
         _trustBar = GetComponent<TrustBarManager>();
+        _smile.enabled = false;
+        _sad.enabled = false;
     }
 
     public void StartSession()
@@ -59,6 +66,7 @@ public class ConversationDecider : MonoBehaviour
                 if (severity == 1 && !_trustBar.isinHeavy())
                 {
                     _trustBar.reduceTrust(10);
+                    StartCoroutine(PopUp(_sad, 4));
                 }
                 else {
                     if (question.Answered)
@@ -69,6 +77,7 @@ public class ConversationDecider : MonoBehaviour
                     {
                         //TODO:Insert detection for Eyecontact and Facial Expression
                         _trustBar.addTrust(10);
+                        StartCoroutine(PopUp(_smile, 4));
                         _tabletProgress.AddQuestionComplete(categroyIndex);
                         OnQuestionAsked?.Invoke();
                         question.SetAnswered();
@@ -82,6 +91,18 @@ public class ConversationDecider : MonoBehaviour
         {
             Debug.LogError("No intent found. Transcription:" + response.GetTranscription());
             _audioPlayer.PlayAudio("Unknown");
+        }
+    }
+
+    IEnumerator PopUp(Image _popUp, float delay)
+    {
+        _popUp.enabled = true;
+        _popUp.color = new Color(_popUp.color.r, _popUp.color.b, _popUp.color.g, 1.0f);
+        yield return new WaitForSeconds(delay);
+        for (float alpha = 1.0f; alpha > 0.0f; alpha -= Time.deltaTime)
+        {
+            _popUp.color = new Color(_popUp.color.r, _popUp.color.b, _popUp.color.g, alpha);
+            yield return null;
         }
     }
 
