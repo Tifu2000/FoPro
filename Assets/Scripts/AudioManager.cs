@@ -6,6 +6,7 @@ using System;
 public class AudioManager : MonoBehaviour
 {
     [SerializeField] private AudioSource _audioSource;
+
     public static event Action OnAudioFinished;
 
     // Start is called before the first frame update
