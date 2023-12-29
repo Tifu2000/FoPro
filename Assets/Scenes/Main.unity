@@ -1745,6 +1745,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b80e73cfbb84df478f39b66f9e4635a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  cd: {fileID: 451502140}
 --- !u!4 &460952837 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -1419207005381504678, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
@@ -3213,7 +3214,7 @@ GameObject:
   - component: {fileID: 645907560}
   m_Layer: 0
   m_Name: Player Objects
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6799,7 +6800,7 @@ LineRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1128507612}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -13061,7 +13062,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4874282009646509539, guid: 785bc87381a1b234abaf1007ffbe0b8d, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.size
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4874282009646509539, guid: 785bc87381a1b234abaf1007ffbe0b8d, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
@@ -13086,7 +13087,7 @@ PrefabInstance:
     - target: {fileID: 4874282009646509539, guid: 785bc87381a1b234abaf1007ffbe0b8d, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
-      objectReference: {fileID: 451502147}
+      objectReference: {fileID: 0}
     - target: {fileID: 4874282009646509539, guid: 785bc87381a1b234abaf1007ffbe0b8d, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
       value: 2
@@ -13105,7 +13106,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4874282009646509539, guid: 785bc87381a1b234abaf1007ffbe0b8d, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
-      value: ChangeToIntro
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 4874282009646509539, guid: 785bc87381a1b234abaf1007ffbe0b8d, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
@@ -13117,7 +13118,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4874282009646509539, guid: 785bc87381a1b234abaf1007ffbe0b8d, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
-      value: SceneManagerIntroBoss, Assembly-CSharp
+      value: ConversationDecider, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 4874282009646509539, guid: 785bc87381a1b234abaf1007ffbe0b8d, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
@@ -13133,7 +13134,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4874282009646509539, guid: 785bc87381a1b234abaf1007ffbe0b8d, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 5358122948852063479, guid: 785bc87381a1b234abaf1007ffbe0b8d, type: 3}
       propertyPath: m_AnchorMax.y
