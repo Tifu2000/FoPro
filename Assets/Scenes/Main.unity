@@ -1601,8 +1601,8 @@ MonoBehaviour:
   _voiceDetection: {fileID: 666876345}
   _tabletProgress: {fileID: 6544960729062079030}
   _playerEyes: {fileID: 1128507618}
-  _smile: {fileID: 0}
-  _sad: {fileID: 0}
+  _smile: {fileID: 1179471313}
+  _sad: {fileID: 216283280}
   _currentCategory: 0
 --- !u!114 &451502141
 MonoBehaviour:

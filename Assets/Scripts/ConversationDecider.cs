@@ -71,7 +71,11 @@ public class ConversationDecider : MonoBehaviour
                 else {
                     if (question.Answered)
                     {
-                        if (severity == 0) {_trustBar.reduceTrust(5f);} else {_trustBar.reduceTrust(10f);}
+                        if (severity == 0) {_trustBar.reduceTrust(5f);
+                            StartCoroutine(PopUp(_sad, 4));
+                        } else {_trustBar.reduceTrust(10f);
+                            StartCoroutine(PopUp(_sad, 4));
+                        }
                     }
                     else
                     {
