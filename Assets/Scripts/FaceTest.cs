@@ -23,7 +23,7 @@ public class FaceTest : MonoBehaviour
         else
         {
             Debug.Log("Neutral face");
-            return 0;
+            return 3;
         }
     }
 
