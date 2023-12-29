@@ -9,7 +9,7 @@
                     "intention": "saying_hello",
                     "soundName": "begrüßung0",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 1
                 },
 				{
                     "intention": "how_are_you_feeling",
@@ -39,7 +39,7 @@
                     "intention": "interests",
                     "soundName": "Interessen0",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 1
                 },
 				{
                     "intention": "friends_circle",
@@ -51,7 +51,7 @@
                     "intention": "on_freetime",
                     "soundName": "Freizeit0",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 1
                 },
 				{
                     "intention": "two_weeks_depression_confirmation",
@@ -75,13 +75,13 @@
                     "intention": "difficult_to_sleep",
                     "soundName": "Schlaf0",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "restless",
                     "soundName": "Unruhig0",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "hard_to_concentrate",
@@ -99,7 +99,7 @@
                     "intention": "hallucinate",
                     "soundName": "halluzination0",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "feeling_sick",
@@ -177,19 +177,19 @@
                     "intention": "suicidal_thought",
                     "soundName": "tod0",
                     "severity": "H",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 1
                 },
 				{
                     "intention": "urge_to_suicide",
                     "soundName": "Suizid0",
                     "severity": "H",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 1
                 },
 				{
                     "intention": "doing_suicide",
                     "soundName": "VersuchterSuizid0",
                     "severity": "H",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 1
                 },
 				{
                     "intention": "family_suicide_history",
@@ -207,7 +207,7 @@
                     "intention": "saying_hello",
                     "soundName": "begrüßung0",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 1
                 },
 				{
                     "intention": "interests",
@@ -219,7 +219,7 @@
                     "intention": "difficult_to_sleep",
                     "soundName": "Schlaf0",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 1
                 },
 				{
                     "intention": "friends_circle",
