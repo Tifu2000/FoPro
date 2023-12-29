@@ -18,15 +18,20 @@ public class ConversationDecider : MonoBehaviour
     [SerializeField] private EyeTrackingRay _playerEyes;
     [SerializeField] private Image _smile;
     [SerializeField] private Image _sad;
+
+    private PausePenaltyManager _pausePenaltyManager;
     private AudioPlayer _audioPlayer;
-    private AudioSource _audioSource;
 
     public Question NextQuestion => _persona.categories[_currentCategory].questions.FirstOrDefault(x => !x.Answered);
 
     private Persona _persona;
     private TrustBarManager _trustBar;
     [SerializeField] private int _currentCategory = 0;
+    [SerializeField] private AudioSource _audioSource;
     private bool _hasSucceeded = false;
+    private bool _lisaIsTakling = false;
+    private bool _sessionHasStarted = false;
+    private bool _countingDown = false;
 
     //Event erstellen
     public static event Action OnQuestionAsked;
@@ -37,10 +42,27 @@ public class ConversationDecider : MonoBehaviour
         _voiceDetection.VoiceEvents.OnResponse.AddListener(OnWitResponse);
         _audioPlayer = GetComponent<AudioPlayer>();
         _audioPlayer.OnAudioEnded.AddListener(OnStoppedTalking);
-        _audioSource = _audioPlayer.GetComponent<AudioSource>();
         _trustBar = GetComponent<TrustBarManager>();
         _smile.enabled = false;
         _sad.enabled = false;
+        _pausePenaltyManager= GetComponent<PausePenaltyManager>();
+    }
+
+    private void FixedUpdate()
+    {
+        if (_sessionHasStarted == true) {
+            if (_audioSource.isPlaying)
+            {
+                _lisaIsTakling = true;
+            }
+            else {
+                _lisaIsTakling = false;
+            }
+        }
+        if (!_lisaIsTakling && !_countingDown && _sessionHasStarted) {
+            _pausePenaltyManager.resetTimer();
+            _countingDown = true;
+        }
     }
 
     public void StartSession()
@@ -55,6 +77,8 @@ public class ConversationDecider : MonoBehaviour
     {
         string intent = response.GetIntentName();
         print(intent);
+        _countingDown = false;
+        _pausePenaltyManager.stopTimer();
 
         if (intent != "")
         {
@@ -86,7 +110,8 @@ public class ConversationDecider : MonoBehaviour
                         OnQuestionAsked?.Invoke();
                         question.SetAnswered();
                         PlayAnswer(question);
-                        //StartCoroutine(startFacialTracking());
+                        StartCoroutine(startFacialTracking());
+                        _sessionHasStarted = true;
                     }
                 }
             }
@@ -110,17 +135,22 @@ public class ConversationDecider : MonoBehaviour
         }
     }
 
-    /*private IEnumerator startFacialTracking() {
 
-        while (!_hasSucceeded)
+    private IEnumerator startFacialTracking() {
+
+        while (_audioSource.isPlaying)
         {
-            checkEyeContact();
-            if (!_audioSource.isPlaying) {
-                StopCoroutine(startFacialTracking());
+            if (!_hasSucceeded && _playerEyes.checkEyeContact())
+            {
+                _hasSucceeded = true;
+                checkEyeContact();
+                yield break;
             }
+            yield return null;
         }
-
-    }*/
+        checkEyeContact();
+        _hasSucceeded = false;
+    }
 
     private int prepareSeverity(Question question) {
         if (question.severity.Equals("NH")){
