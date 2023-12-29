@@ -7,6 +7,7 @@ public class AnimationManager : MonoBehaviour
 {
     public static event Action OnIntroStarted;
     public static event Action OnFightIntroStarted;
+    [SerializeField] private GameObject _canvas;
     private Animator _animator;
     private bool _audioplayed = false;
     //muss hier noch andere Überprüfung eingebaut werden ob fight enabled
@@ -28,6 +29,7 @@ public class AnimationManager : MonoBehaviour
             Debug.Log("Event wird invoked");
             AudioManager.OnAudioFinished += StopAnimation;
             AudioManager.OnAudioFinished += IdleAnimation;
+            AudioManager.OnAudioFinished += EnableCanvas;
             _audioplayed = true;
         }
 
@@ -43,6 +45,10 @@ public class AnimationManager : MonoBehaviour
         _animator.enabled = false;
 
     }
+
+    public void EnableCanvas() {
+        _canvas.SetActive(true);
+    }
     public void IdleAnimation()
     {
         _animator.enabled = true;
@@ -52,6 +58,7 @@ public class AnimationManager : MonoBehaviour
     {
         AudioManager.OnAudioFinished -= StopAnimation;
         AudioManager.OnAudioFinished -= IdleAnimation;
+        AudioManager.OnAudioFinished -= EnableCanvas;
     }
     private void Awake()
     {

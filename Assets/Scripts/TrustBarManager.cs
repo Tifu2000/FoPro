@@ -36,6 +36,11 @@ public class TrustBarManager : MonoBehaviour
     }
     private void triggerGameOver() {
         Debug.Log("Game Over!");
+        if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/Game Over").isLoaded)
+        {
+            UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Game Over");
+        }
+
     }
 
     private void unlockHeavy() {
