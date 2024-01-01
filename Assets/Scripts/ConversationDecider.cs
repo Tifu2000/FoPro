@@ -21,7 +21,8 @@ public class ConversationDecider : MonoBehaviour
 
     private PausePenaltyManager _pausePenaltyManager;
     private AudioPlayer _audioPlayer;
-    private FaceTest _faceTest;
+    private EyeTrackingPenalty _eyeTrackingPenalty;
+    private FaceTrackingPenalty _faceTrackingPenalty;
 
     public Question NextQuestion => _persona.categories[_currentCategory].questions.FirstOrDefault(x => !x.Answered);
 
@@ -29,11 +30,9 @@ public class ConversationDecider : MonoBehaviour
     private TrustBarManager _trustBar;
     [SerializeField] private int _currentCategory = 0;
     [SerializeField] private AudioSource _audioSource;
-    private bool _hasSucceededEyeTracking,_hasFailedFacialTracking = false;
     private bool _lisaIsTakling = false;
     private bool _sessionHasStarted = false;
     private bool _countingDown = false;
-    private int _currentWrongFacialExpression;
 
     //Event erstellen
     public static event Action OnQuestionAsked;
@@ -48,7 +47,7 @@ public class ConversationDecider : MonoBehaviour
         _smile.enabled = false;
         _sad.enabled = false;
         _pausePenaltyManager= GetComponent<PausePenaltyManager>();
-        _faceTest = GetComponent<FaceTest>();
+        _faceTrackingPenalty = GetComponent<FaceTrackingPenalty>();
     }
 
     private void FixedUpdate()
@@ -89,7 +88,6 @@ public class ConversationDecider : MonoBehaviour
             {
                 int categroyIndex = System.Array.IndexOf(_persona.categories, category);
                 int severity = prepareSeverity(question);
-                _currentWrongFacialExpression = question.wrongFacialExpression;
 
                 if (severity == 1 && !_trustBar.isinHeavy())
                 {
@@ -107,14 +105,14 @@ public class ConversationDecider : MonoBehaviour
                     }
                     else
                     {
-                        //TODO:Insert detection for Eyecontact and Facial Expression
                         _trustBar.addTrust(10);
                         StartCoroutine(PopUp(_smile, 4));
                         _tabletProgress.AddQuestionComplete(categroyIndex);
                         OnQuestionAsked?.Invoke();
                         question.SetAnswered();
                         PlayAnswer(question);
-                        StartCoroutine(startFacialTracking());
+                        _eyeTrackingPenalty.checkEyeTracking();
+                        _faceTrackingPenalty.checkFacialTracking(question.wrongFacialExpression);
                         _sessionHasStarted = true;
                     }
                 }
@@ -139,33 +137,6 @@ public class ConversationDecider : MonoBehaviour
         }
     }
 
-
-    private IEnumerator startFacialTracking() {
-        if (_currentWrongFacialExpression == 0) {
-            _hasFailedFacialTracking = true; //Dont Check for Facial Tracking
-        }
-        while (_audioSource.isPlaying)
-        {
-            if (!_hasSucceededEyeTracking && !_hasFailedFacialTracking)
-            {
-                if (!_hasSucceededEyeTracking && _playerEyes.checkEyeContact())
-                {
-                    _hasSucceededEyeTracking = true;
-                    checkEyeContact();
-                }
-                if (!_hasFailedFacialTracking)
-                {
-                    checkFacialTracking();
-                }
-                yield return null;
-            }
-            yield break;
-        }
-        checkEyeContact();
-        _hasSucceededEyeTracking = false;
-        _hasFailedFacialTracking = false;
-    }
-
     private int prepareSeverity(Question question) {
         if (question.severity.Equals("NH")){
             return 0;
@@ -177,27 +148,6 @@ public class ConversationDecider : MonoBehaviour
             return UnityEngine.Random.Range(0, 2);
         }
         return 0;
-    }
-
-    private void checkEyeContact() {
-        if (_playerEyes.checkEyeContact())
-        {
-            _trustBar.addTrust(2.5f);
-            Debug.Log("Looked at Lisa");
-        }
-        else {
-            _trustBar.reduceTrust(2.5f);
-            Debug.Log("Didnt look at Lisa");
-        }
-    
-    }
-
-    private void checkFacialTracking() {
-        if (_currentWrongFacialExpression == _faceTest.playerExpression()) {
-            _trustBar.reduceTrust(2.5f);
-            Debug.Log("Wrong Facial Expression");
-            _hasFailedFacialTracking = true;
-        }
     }
 
     private void PlayAnswer(Question question)
