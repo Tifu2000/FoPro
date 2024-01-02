@@ -6,6 +6,7 @@ using System.Linq;
 using UnityEngine;
 using System;
 using UnityEngine.UI;
+using TMPro;
 using static UnityEngine.GraphicsBuffer;
 using static Persona;
 using System.Collections;
@@ -18,7 +19,12 @@ public class ConversationDecider : MonoBehaviour
     [SerializeField] private EyeTrackingRay _playerEyes;
     [SerializeField] private Image _smile;
     [SerializeField] private Image _sad;
-
+    [SerializeField] private TextMeshProUGUI _doppelt;
+    [SerializeField] private TextMeshProUGUI _heavy;
+    [SerializeField] private TextMeshProUGUI _wrongFace;
+    [SerializeField] private TextMeshProUGUI _noeyeContact;
+    [SerializeField] private TextMeshProUGUI _eyeContact;
+    [SerializeField] private TextMeshProUGUI _richtigeFrage;
     private PausePenaltyManager _pausePenaltyManager;
     private AudioPlayer _audioPlayer;
     private FaceTest _faceTest;
@@ -47,7 +53,13 @@ public class ConversationDecider : MonoBehaviour
         _trustBar = GetComponent<TrustBarManager>();
         _smile.enabled = false;
         _sad.enabled = false;
-        _pausePenaltyManager= GetComponent<PausePenaltyManager>();
+        _doppelt.enabled = false;
+        _heavy.enabled = false;
+        _wrongFace.enabled = false;
+        _eyeContact.enabled = false;
+        _noeyeContact.enabled = false;
+        _richtigeFrage.enabled = false;
+        _pausePenaltyManager = GetComponent<PausePenaltyManager>();
         _faceTest = GetComponent<FaceTest>();
     }
 
@@ -94,22 +106,24 @@ public class ConversationDecider : MonoBehaviour
                 if (severity == 1 && !_trustBar.isinHeavy())
                 {
                     _trustBar.reduceTrust(10);
-                    StartCoroutine(PopUp(_sad, 4));
+                    StartCoroutine(PopUp(_sad, 4, _heavy));
+                    //Heavy Frage aber nicht Heavy Bereich
                 }
                 else {
                     if (question.Answered)
                     {
+                        StartCoroutine(PopUp(_sad, 4, _doppelt));
                         if (severity == 0) {_trustBar.reduceTrust(5f);
-                            StartCoroutine(PopUp(_sad, 4));
+                            //Frage doppelt
                         } else {_trustBar.reduceTrust(10f);
-                            StartCoroutine(PopUp(_sad, 4));
+                            //Frage doppelt
                         }
                     }
                     else
                     {
                         //TODO:Insert detection for Eyecontact and Facial Expression
                         _trustBar.addTrust(10);
-                        StartCoroutine(PopUp(_smile, 4));
+                        StartCoroutine(PopUp(_smile, 4, _richtigeFrage));
                         _tabletProgress.AddQuestionComplete(categroyIndex);
                         OnQuestionAsked?.Invoke();
                         question.SetAnswered();
@@ -127,14 +141,17 @@ public class ConversationDecider : MonoBehaviour
         }
     }
 
-    IEnumerator PopUp(Image _popUp, float delay)
+    IEnumerator PopUp(Image _popUp, float delay, TextMeshProUGUI _text)
     {
         _popUp.enabled = true;
+        _text.enabled = true;
         _popUp.color = new Color(_popUp.color.r, _popUp.color.b, _popUp.color.g, 1.0f);
+        _text.color = new Color(_popUp.color.r, _popUp.color.b, _popUp.color.g, 1.0f);
         yield return new WaitForSeconds(delay);
         for (float alpha = 1.0f; alpha > 0.0f; alpha -= Time.deltaTime)
         {
             _popUp.color = new Color(_popUp.color.r, _popUp.color.b, _popUp.color.g, alpha);
+            _text.color = new Color(_popUp.color.r, _popUp.color.b, _popUp.color.g, alpha);
             yield return null;
         }
     }
@@ -183,10 +200,13 @@ public class ConversationDecider : MonoBehaviour
         if (_playerEyes.checkEyeContact())
         {
             _trustBar.addTrust(2.5f);
+            StartCoroutine(PopUp(_smile, 4, _eyeContact));
             Debug.Log("Looked at Lisa");
         }
         else {
             _trustBar.reduceTrust(2.5f);
+            StartCoroutine(PopUp(_sad, 4, _noeyeContact));
+            //no Eyecontact
             Debug.Log("Didnt look at Lisa");
         }
     
@@ -195,6 +215,8 @@ public class ConversationDecider : MonoBehaviour
     private void checkFacialTracking() {
         if (_currentWrongFacialExpression == _faceTest.playerExpression()) {
             _trustBar.reduceTrust(2.5f);
+            StartCoroutine(PopUp(_sad, 4, _wrongFace));
+            //Wrong Face
             Debug.Log("Wrong Facial Expression");
             _hasFailedFacialTracking = true;
         }
