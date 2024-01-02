@@ -5,6 +5,7 @@ using UnityEngine;
 public class ProjectileBehaviour : MonoBehaviour
 {
     private GameObject _player;
+    private FightManager _fightManager;
     private Vector3 _lastPlayerPos;
     private int _cloudType;
     private float _lifeTime, _currentTime;
@@ -37,18 +38,19 @@ public class ProjectileBehaviour : MonoBehaviour
 
     private void OnCollisionEnter(Collision collision)
     {
+        _fightManager = GameObject.FindObjectOfType<FightManager>();
         if (_cloudType == 0 && collision.gameObject.tag == "BlackHand")
         {
-            //Damage Player
+            _fightManager.reducePlayerHealth();
             Destroy(gameObject);
         }
         if (_cloudType == 1 && collision.gameObject.tag == "WhiteHand") 
         {
-            //Damage Player
+            _fightManager.reducePlayerHealth();
             Destroy(gameObject);
         }
         if (collision.gameObject.tag == "Player") {
-            //Damage Player
+            _fightManager.reducePlayerHealth();
             Destroy(gameObject);
         }
         if (collision.gameObject.tag == "Boss") {
