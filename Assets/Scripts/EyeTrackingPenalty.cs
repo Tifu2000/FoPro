@@ -1,19 +1,15 @@
 using System.Collections;
 using System.Collections.Generic;
+using UnityEditor;
 using UnityEngine;
 
 public class EyeTrackingPenalty : MonoBehaviour
 {
-    [SerializeField] private float haveToLookAtLisaForThisLong, _timeInterval;
+    [SerializeField] private float haveToLookAtLisaForThisLong;
     [SerializeField] private AudioSource _lisa;
-    private EyeTrackingRay _eyeTracking;
+    [SerializeField] private EyeTrackingRay _eyeTracking;
     private float _lookedAtLisaForThisLong;
 
-
-    private void Start()
-    {
-        _eyeTracking= GetComponent<EyeTrackingRay>();
-    }
     public void checkEyeTracking() {
         StartCoroutine(eyeTrackingPenaltyCoroutine());
     }
@@ -21,9 +17,9 @@ public class EyeTrackingPenalty : MonoBehaviour
     private IEnumerator eyeTrackingPenaltyCoroutine() {
         while (_lisa.isPlaying) {
             if (_eyeTracking.checkEyeContact()) {
-                _lookedAtLisaForThisLong += _timeInterval;
+                _lookedAtLisaForThisLong += Time.deltaTime;
             }
-            yield return new WaitForSecondsRealtime(_timeInterval);
+            yield return null;
         }
         if (_lookedAtLisaForThisLong >= haveToLookAtLisaForThisLong)
         {
@@ -32,7 +28,6 @@ public class EyeTrackingPenalty : MonoBehaviour
         else {
             penalizePlayer();
         }
-        _lookedAtLisaForThisLong = 0f;
     }
 
     private void rewardPlayer() {

@@ -5,7 +5,7 @@ using UnityEngine;
 public class FaceTrackingPenalty : MonoBehaviour
 {
     [SerializeField] AudioSource _lisa;
-    [SerializeField] float _maxTimeWrongFacialExpression, _timeInterval;
+    [SerializeField] float _maxTimeWrongFacialExpression;
     private float _currentTimeWrongFacialExpression;
     private int _localWrongFace;
     private FaceTest _faceTest;
@@ -26,9 +26,9 @@ public class FaceTrackingPenalty : MonoBehaviour
     private IEnumerator facialTrackingCoroutine() { 
         while(_lisa.isPlaying) {
             if (_faceTest.playerExpression() == _localWrongFace) {
-                _currentTimeWrongFacialExpression += _timeInterval;
+                _currentTimeWrongFacialExpression += Time.deltaTime;
             }
-            yield return new WaitForSecondsRealtime(_timeInterval);
+            yield return null;
         }
         if (_currentTimeWrongFacialExpression == _maxTimeWrongFacialExpression)
         {

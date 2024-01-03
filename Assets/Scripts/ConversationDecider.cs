@@ -47,6 +47,7 @@ public class ConversationDecider : MonoBehaviour
         _smile.enabled = false;
         _sad.enabled = false;
         _pausePenaltyManager= GetComponent<PausePenaltyManager>();
+        _eyeTrackingPenalty = GetComponent<EyeTrackingPenalty>();
         _faceTrackingPenalty = GetComponent<FaceTrackingPenalty>();
     }
 
