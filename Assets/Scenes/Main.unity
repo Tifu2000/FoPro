@@ -1748,6 +1748,9 @@ MonoBehaviour:
   _richtigeFrage: {fileID: 46908245}
   _currentCategory: 0
   _audioSource: {fileID: 733244965}
+  _repeatedQuestion1: {fileID: 8300000, guid: 71cb5949b0da7b44b8f9d62f5247d5f0, type: 3}
+  _repeatedQuestion2: {fileID: 8300000, guid: c7a3781bc1af607449e1ea4572462ad4, type: 3}
+  _HinNH: {fileID: 8300000, guid: 76ac2e03035bccc4eb6f0b2c87a58833, type: 3}
 --- !u!114 &451502141
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1876,6 +1879,8 @@ MonoBehaviour:
   pauseTime: 35
   _sad: {fileID: 216283280}
   _redepause: {fileID: 1345388066}
+  _pausePenaltyClip: {fileID: 8300000, guid: 5289bddd3e4f4fd4e90fe687ed8c4be0, type: 3}
+  _lisaVoice: {fileID: 733244965}
 --- !u!114 &451502147
 MonoBehaviour:
   m_ObjectHideFlags: 0

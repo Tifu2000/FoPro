@@ -12,6 +12,8 @@ public class PausePenaltyManager : MonoBehaviour
     TrustBarManager trustBarManager;
     [SerializeField] private Image _sad;
     [SerializeField] private TextMeshProUGUI _redepause;
+    [SerializeField] private AudioClip _pausePenaltyClip;
+    [SerializeField] private AudioSource _lisaVoice;
 
 
     private void Awake()
@@ -45,6 +47,8 @@ public class PausePenaltyManager : MonoBehaviour
     private void penalizePlayer() {
         trustBarManager.reduceTrust(5f);
         StartCoroutine(PopUp(_sad, 4, _redepause));
+        _lisaVoice.clip = _pausePenaltyClip;
+        _lisaVoice.Play();
         Debug.Log("Penalty after 10 seconds");
         resetTimer();
     }

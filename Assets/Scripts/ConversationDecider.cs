@@ -35,6 +35,9 @@ public class ConversationDecider : MonoBehaviour
     private TrustBarManager _trustBar;
     [SerializeField] private int _currentCategory = 0;
     [SerializeField] private AudioSource _audioSource;
+    [SerializeField] private AudioClip _repeatedQuestion1;
+    [SerializeField] private AudioClip _repeatedQuestion2;
+    [SerializeField] private AudioClip _HinNH;
     private bool _lisaIsTakling = false;
     private bool _sessionHasStarted = false;
     private bool _countingDown = false;
@@ -104,6 +107,8 @@ public class ConversationDecider : MonoBehaviour
                 if (severity == 1 && !_trustBar.isinHeavy())
                 {
                     _trustBar.reduceTrust(10);
+                    _audioSource.clip = _HinNH;
+                    _audioSource.Play();
                     StartCoroutine(PopUp(_sad, 4, _heavy));
                     //Heavy Frage aber nicht Heavy Bereich
                 }
@@ -111,9 +116,19 @@ public class ConversationDecider : MonoBehaviour
                     if (question.Answered)
                     {
                         StartCoroutine(PopUp(_sad, 4, _doppelt));
+                        int temp = UnityEngine.Random.Range(0, 2);
+                        if (temp == 0)
+                        {
+                            _audioSource.clip = _repeatedQuestion1;
+                        }
+                        else {
+                            _audioSource.clip = _repeatedQuestion2;
+                        }
                         if (severity == 0) {_trustBar.reduceTrust(5f);
+                            _audioSource.Play();
                             //Frage doppelt
                         } else {_trustBar.reduceTrust(10f);
+                            _audioSource.Play();
                             //Frage doppelt
                         }
                     }
@@ -125,7 +140,10 @@ public class ConversationDecider : MonoBehaviour
                         OnQuestionAsked?.Invoke();
                         question.SetAnswered();
                         PlayAnswer(question);
-                        _eyeTrackingPenalty.checkEyeTracking();
+                        if (!(question.intention == "saying_hello"))
+                        {
+                            _eyeTrackingPenalty.checkEyeTracking();
+                        }
                         _faceTrackingPenalty.checkFacialTracking(question.wrongFacialExpression);
                         _sessionHasStarted = true;
                     }

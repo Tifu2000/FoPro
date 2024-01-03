@@ -34,6 +34,7 @@ public class EyeTrackingPenalty : MonoBehaviour
         else {
             penalizePlayer();
         }
+        _lookedAtLisaForThisLong = 0;
     }
 
     private void rewardPlayer() {
