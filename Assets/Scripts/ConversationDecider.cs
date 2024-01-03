@@ -16,7 +16,6 @@ public class ConversationDecider : MonoBehaviour
 {
     [SerializeField] private AppVoiceExperience _voiceDetection;
     [SerializeField] private TabletProgressUI _tabletProgress;
-    [SerializeField] private EyeTrackingRay _playerEyes;
     [SerializeField] private Image _smile;
     [SerializeField] private Image _sad;
     [SerializeField] private TextMeshProUGUI _doppelt;
@@ -58,7 +57,6 @@ public class ConversationDecider : MonoBehaviour
         _eyeContact.enabled = false;
         _noeyeContact.enabled = false;
         _richtigeFrage.enabled = false;
-        _faceTest = GetComponent<FaceTest>();
         _pausePenaltyManager= GetComponent<PausePenaltyManager>();
         _eyeTrackingPenalty = GetComponent<EyeTrackingPenalty>();
         _faceTrackingPenalty = GetComponent<FaceTrackingPenalty>();
@@ -167,33 +165,6 @@ public class ConversationDecider : MonoBehaviour
             return UnityEngine.Random.Range(0, 2);
         }
         return 0;
-    }
-
-
-    private void checkEyeContact() {
-        if (_playerEyes.checkEyeContact())
-        {
-            _trustBar.addTrust(2.5f);
-            StartCoroutine(PopUp(_smile, 4, _eyeContact));
-            Debug.Log("Looked at Lisa");
-        }
-        else {
-            _trustBar.reduceTrust(2.5f);
-            StartCoroutine(PopUp(_sad, 4, _noeyeContact));
-            //no Eyecontact
-            Debug.Log("Didnt look at Lisa");
-        }
-    
-    }
-
-    private void checkFacialTracking() {
-        if (_currentWrongFacialExpression == _faceTest.playerExpression()) {
-            _trustBar.reduceTrust(2.5f);
-            StartCoroutine(PopUp(_sad, 4, _wrongFace));
-            //Wrong Face
-            Debug.Log("Wrong Facial Expression");
-            _hasFailedFacialTracking = true;
-        }
     }
 
 
