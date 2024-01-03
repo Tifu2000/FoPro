@@ -1591,6 +1591,8 @@ GameObject:
   - component: {fileID: 451502145}
   - component: {fileID: 451502146}
   - component: {fileID: 451502147}
+  - component: {fileID: 451502148}
+  - component: {fileID: 451502149}
   m_Layer: 0
   m_Name: '- Scripts -'
   m_TagString: Untagged
@@ -1886,6 +1888,35 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cd: {fileID: 451502140}
+--- !u!114 &451502148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 451502134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fec36aed78dc4e48b1a88fbf919b365, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  haveToLookAtLisaForThisLong: 1.5
+  _lisa: {fileID: 733244965}
+  _eyeTracking: {fileID: 1128507618}
+--- !u!114 &451502149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 451502134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7bbc98195669704eb2ff903ebb9b281, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _lisa: {fileID: 733244965}
+  _maxTimeWrongFacialExpression: 1.5
 --- !u!4 &460952837 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -1419207005381504678, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
@@ -7214,7 +7245,7 @@ LineRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1128507612}
-  m_Enabled: 0
+  m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
