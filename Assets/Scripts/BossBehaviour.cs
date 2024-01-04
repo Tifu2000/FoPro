@@ -1,17 +1,20 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Microlight.MicroBar;
 
 public class BossBehaviour : MonoBehaviour
 {
     private bool _isAlive;
     [SerializeField] private int _bossHealth;
+    [SerializeField] private MicroBar _bossHealthBar;
     private float _altitude, _currentProjectileTimer;
     [SerializeField] float _maxProjectileTimer;
     [SerializeField] GameObject _projectile;
     private void Start()
     {
         _isAlive = true;
+        _bossHealthBar.Initialize(_bossHealth);
         _altitude = 8f;
         _currentProjectileTimer = 0f;
     }
@@ -39,6 +42,7 @@ public class BossBehaviour : MonoBehaviour
 
     public void reduceHealth() {
         _bossHealth -= 1;
+        _bossHealthBar.UpdateHealthBar(_bossHealth);
         if (_bossHealth <= 0) {
             _isAlive = !_isAlive;
             playerWin();
