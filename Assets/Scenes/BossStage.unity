@@ -343,7 +343,7 @@ MonoBehaviour:
   _bossHealth: 10
   _bossHealthBar: {fileID: 135848844}
   _maxProjectileTimer: 10
-  _projectile: {fileID: 5394470842929745957, guid: 649c4f9d6dee26d4eb85da80913d1c2f, type: 3}
+  _projectile: {fileID: 3331312081893486705, guid: 3a28678fed9100d4b9c9e1717bba96c0, type: 3}
 --- !u!4 &762322313 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4158631881214898, guid: e2ce315c37e32fd4b9d2fd8f2d56a7d0, type: 3}
