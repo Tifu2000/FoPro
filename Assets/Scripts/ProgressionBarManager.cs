@@ -9,10 +9,12 @@ public class ProgressionBarManager : MonoBehaviour
 
   [SerializeField] private Slider progressionBar; 
   [SerializeField] private float maxProgress;
+  [SerializeField] private TrustBarManager _trustBarManager;
  
   private float currentProgress { get => progressionBar.value;
         set {
             if (progressionBar.value == maxProgress){
+                PlayerStats._currentTrust = _trustBarManager.currentTrust;
                 Debug.Log("Time for Boss fight >:)");
             }
             else{

@@ -7,7 +7,7 @@ public class TrustBarManager : MonoBehaviour
     [SerializeField] private float maxTrust, heavyThreshhold;
     private bool heavyUnlocked = false;
 
-    private float currentTrust { get => trustBar.value;
+    public float currentTrust { get => trustBar.value;
         set {
             if (trustBar.value >= heavyThreshhold)
             {
@@ -42,6 +42,7 @@ public class TrustBarManager : MonoBehaviour
         }
 
     }
+
 
     private void unlockHeavy() {
         heavyUnlocked = true;

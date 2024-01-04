@@ -6,7 +6,8 @@ using Microlight.MicroBar;
 public class BossBehaviour : MonoBehaviour
 {
     private bool _isAlive;
-    [SerializeField] private int _bossHealth;
+    private float _playerDamage;
+    [SerializeField] private float _bossHealth;
     [SerializeField] private MicroBar _bossHealthBar;
     private float _altitude, _currentProjectileTimer;
     [SerializeField] float _maxProjectileTimer;
@@ -15,6 +16,7 @@ public class BossBehaviour : MonoBehaviour
     {
         _isAlive = true;
         _bossHealthBar.Initialize(_bossHealth);
+        _playerDamage = 20 + (PlayerStats._currentTrust / 10);
         _altitude = 8f;
         _currentProjectileTimer = 0f;
     }
@@ -41,7 +43,7 @@ public class BossBehaviour : MonoBehaviour
     }
 
     public void reduceHealth() {
-        _bossHealth -= 1;
+        _bossHealth -= _playerDamage;
         _bossHealthBar.UpdateHealthBar(_bossHealth);
         if (_bossHealth <= 0) {
             _isAlive = !_isAlive;
