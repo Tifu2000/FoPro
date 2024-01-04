@@ -5,7 +5,7 @@ using static UnityEngine.GraphicsBuffer;
 
 public class ProjectileBehaviour : MonoBehaviour
 {
-    private Transform _player;
+    private Transform _player, _boss;
     private FightManager _fightManager;
     private Vector3 _lastPlayerPos;
     private int _cloudType;
@@ -19,6 +19,7 @@ public class ProjectileBehaviour : MonoBehaviour
         _currentTime = 0f;
         _cloudType = Random.Range(0, 2);
         _player = GameObject.FindGameObjectWithTag("Player")?.transform;
+        _boss = GameObject.FindGameObjectWithTag("Boss")?.transform;
         if (_cloudType == 0)
         {
             GetComponent<MeshRenderer>().material.color = Color.black;
@@ -33,6 +34,10 @@ public class ProjectileBehaviour : MonoBehaviour
         if (!_wasRedirected)
         {
             transform.position = Vector3.MoveTowards(transform.position, _player.position, 4 * Time.deltaTime);
+        }
+        else {
+            transform.position = Vector3.MoveTowards(transform.position, _boss.position, 4 * Time.deltaTime);
+
         }
         if (_currentTime >= _lifeTime) {
             Destroy(gameObject);
