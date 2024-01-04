@@ -12,8 +12,10 @@ public class BossBehaviour : MonoBehaviour
     private float _altitude, _currentProjectileTimer;
     [SerializeField] float _maxProjectileTimer;
     [SerializeField] GameObject _projectile;
+    private Animator _batAnimator;
     private void Start()
     {
+        _batAnimator = GetComponent<Animator>();
         _isAlive = true;
         _bossHealthBar.Initialize(_bossHealth);
         _playerDamage = 20 + (PlayerStats._currentTrust / 10);
@@ -27,11 +29,18 @@ public class BossBehaviour : MonoBehaviour
             movement();
             if (_currentProjectileTimer >= _maxProjectileTimer)
             {
-                spawnProjectile();
-                _currentProjectileTimer = 0f;
+                StartCoroutine(doAttack());
+                _currentProjectileTimer = -1f;
             }
             _currentProjectileTimer += Time.fixedDeltaTime;
         }
+    }
+
+    private IEnumerator doAttack() {
+        _batAnimator.SetTrigger("attack");
+        yield return new WaitForSecondsRealtime(1);
+        spawnProjectile();
+        _batAnimator.ResetTrigger("attack");
     }
 
     private void movement() {
@@ -46,11 +55,11 @@ public class BossBehaviour : MonoBehaviour
         _bossHealth -= _playerDamage;
         _bossHealthBar.UpdateHealthBar(_bossHealth);
         if (_bossHealth <= 0) {
-            _isAlive = !_isAlive;
             playerWin();
         }
     }
-    private void playerWin() { 
-        //Player has won
+    private void playerWin() {
+        _isAlive = false;
+        _batAnimator.SetTrigger("die");
     }
 }
