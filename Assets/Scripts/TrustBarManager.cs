@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -5,6 +6,8 @@ public class TrustBarManager : MonoBehaviour
 {
     [SerializeField] private Slider trustBar;
     [SerializeField] private float maxTrust, heavyThreshhold;
+    [SerializeField] private AudioSource _audioSource;
+    [SerializeField] private AudioClip _lisaGameOver;
     private bool heavyUnlocked = false;
 
     private float currentTrust { get => trustBar.value;
@@ -35,12 +38,18 @@ public class TrustBarManager : MonoBehaviour
         }
     }
     private void triggerGameOver() {
-        Debug.Log("Game Over!");
+        StartCoroutine(gameOverDialog());
+    }
+
+    private IEnumerator gameOverDialog()
+    {
+        _audioSource.clip = _lisaGameOver;
+        _audioSource.Play();
+        yield return new WaitForSecondsRealtime(6f);
         if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/Game Over").isLoaded)
         {
             UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Game Over");
         }
-
     }
 
     private void unlockHeavy() {

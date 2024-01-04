@@ -1837,6 +1837,8 @@ MonoBehaviour:
   trustBar: {fileID: 163959766}
   maxTrust: 600
   heavyThreshhold: 70
+  _audioSource: {fileID: 733244965}
+  _lisaGameOver: {fileID: 8300000, guid: 761b32c6f9157b2409ca24318825c228, type: 3}
 --- !u!114 &451502144
 MonoBehaviour:
   m_ObjectHideFlags: 0
