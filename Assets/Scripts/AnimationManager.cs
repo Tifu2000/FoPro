@@ -15,6 +15,7 @@ public class AnimationManager : MonoBehaviour
     private Animator _animator;
     private bool _audioplayed = false;
     private bool _arms = true;
+    private bool _fortschritt = false;
 
     private IEnumerator coroutine;
 
@@ -36,18 +37,11 @@ public class AnimationManager : MonoBehaviour
             OnIntroStarted?.Invoke();
             Debug.Log("Event wird invoked");
             AudioManager.OnBeginAudioFinished += StopAnimation;
-            AudioManager.OnFortschrittAudioFinished += ArmAnimation;
-            AudioManager.OnFortschrittAudioFinished += ArmAnimation;
+            AudioManager.OnFortschrittAudioFinished += GestureAnimation;
             AudioManager.OnEndAudioFinished += EnableCanvas;
-            //AudioManager.OnEndAudioFinished += PointAnimation;
+            AudioManager.OnEndAudioFinished += PointAnimation;
             _audioplayed = true;
         }
-
-        /*if (_fightactivated)
-        {
-            OnFightIntroStarted?.Invoke();
-
-        }*/
     }
 
     public void StopAnimation()
@@ -56,20 +50,16 @@ public class AnimationManager : MonoBehaviour
         if (_arms)
         {
             ArmAnimation();
-            Debug.Log(_arms);
             _arms = false;
         }
         
     }
 
     public void EnableCanvas() {
+        Debug.Log("In Enable Canvas!");
         _canvas.SetActive(true);
     }
 
-    private void enableTablet()
-    {
-        _tablet.SetActive(true);
-    }
     private void disableTablet()
     {
         _tablet.SetActive(false);
@@ -77,10 +67,17 @@ public class AnimationManager : MonoBehaviour
 
     public void ArmAnimation()
     {
-        _animator.enabled = true;
+        _fortschritt = true;
         coroutine = PlayNextAnimation("ArmGesture");
         StartCoroutine(coroutine);
-        Debug.Log("In Coroutine");
+        _tablet.SetActive(true);
+    }
+
+    public void GestureAnimation()
+    {
+        coroutine = PlayNextAnimation("ArmGesture");
+        StartCoroutine(coroutine);
+        _tablet.SetActive(true);
     }
 
     public void PointAnimation()
@@ -94,14 +91,21 @@ public class AnimationManager : MonoBehaviour
         Debug.Log("Continue Animation");
         disableTablet();
         _animator.Play("BasicMotions@Talk01");
-        OnFortschrittStarted?.Invoke();
+        if (_fortschritt)
+        {
+            _fortschritt = false;
+            OnFortschrittStarted?.Invoke();
+        }
+        else
+        {
+            OnEndStarted?.Invoke();
+        }
     }
 
     IEnumerator PlayNextAnimation(String _animationClip)
     {
         _animator.enabled = true;
         _animator.Play(_animationClip);
-        enableTablet();
         yield return new WaitForSeconds(6f);
         ContinueAnimation();
     }
@@ -112,7 +116,7 @@ public class AnimationManager : MonoBehaviour
         AudioManager.OnBeginAudioFinished -= ArmAnimation;
         AudioManager.OnFortschrittAudioFinished -= ArmAnimation;
         AudioManager.OnEndAudioFinished -= EnableCanvas;
-        //AudioManager.OnEndAudioFinished -= PointAnimation;
+        AudioManager.OnEndAudioFinished -= PointAnimation;
     }
    
 }

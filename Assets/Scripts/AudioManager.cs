@@ -15,7 +15,8 @@ public class AudioManager : MonoBehaviour
     public static event Action OnNewAnimation;
 
     private bool _fortschritt = false;
-    private bool _begin = false;
+    private bool _begin = true;
+    private bool _end = false;
 
 
     // Start is called before the first frame update
@@ -31,16 +32,21 @@ public class AudioManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (!_beginAudio.isPlaying)
+        if (!_beginAudio.isPlaying && _begin)
         {
             OnBeginAudioFinished?.Invoke();
-            //Debug.Log("Begin Audio finished");
         }
 
         else if (!_fortschrittAudio.isPlaying && _fortschritt)
         {
             OnFortschrittAudioFinished?.Invoke();
             Debug.Log("Hier soll Fortschritt invoked werden.");
+        }
+
+        else if (!_endAudio.isPlaying && _end)
+        {
+            OnEndAudioFinished?.Invoke();
+            Debug.Log("Hier soll Ende invoked werden.");
         }
 
 
@@ -57,12 +63,15 @@ public class AudioManager : MonoBehaviour
     {
         _fortschrittAudio.Play();
         _fortschritt = true;
+        _begin = false;
         Debug.Log("Fortschritt spielt");
     }
 
     public void PlayEndAudio()
     {
         _endAudio.Play();
+        _end = true;
+        _fortschritt = false;
         Debug.Log("Ende spielt");
     }
 
