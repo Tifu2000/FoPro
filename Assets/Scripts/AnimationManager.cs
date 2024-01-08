@@ -6,12 +6,20 @@ using System;
 public class AnimationManager : MonoBehaviour
 {
     public static event Action OnIntroStarted;
+    public static event Action OnFortschrittStarted;
+    public static event Action OnEndStarted;
     public static event Action OnFightIntroStarted;
+    public static event Action OnArmAnimation;
     [SerializeField] private GameObject _canvas;
+    [SerializeField] private GameObject _tablet;
     private Animator _animator;
     private bool _audioplayed = false;
+    private bool _arms = true;
+
+    private IEnumerator coroutine;
+
     //muss hier noch andere Überprüfung eingebaut werden ob fight enabled
-    private bool _fightactivated = true;
+    //private bool _fightactivated = true;
 
     // Start is called before the first frame update
     void Start()
@@ -27,41 +35,84 @@ public class AnimationManager : MonoBehaviour
             
             OnIntroStarted?.Invoke();
             Debug.Log("Event wird invoked");
-            AudioManager.OnAudioFinished += StopAnimation;
-            AudioManager.OnAudioFinished += IdleAnimation;
-            AudioManager.OnAudioFinished += EnableCanvas;
+            AudioManager.OnBeginAudioFinished += StopAnimation;
+            AudioManager.OnFortschrittAudioFinished += ArmAnimation;
+            AudioManager.OnFortschrittAudioFinished += ArmAnimation;
+            AudioManager.OnEndAudioFinished += EnableCanvas;
+            //AudioManager.OnEndAudioFinished += PointAnimation;
             _audioplayed = true;
         }
 
-        if (_fightactivated)
+        /*if (_fightactivated)
         {
             OnFightIntroStarted?.Invoke();
 
-        }
+        }*/
     }
 
     public void StopAnimation()
     {
-        _animator.enabled = false;
-
+        //_animator.enabled = false;
+        if (_arms)
+        {
+            ArmAnimation();
+            Debug.Log(_arms);
+            _arms = false;
+        }
+        
     }
 
     public void EnableCanvas() {
         _canvas.SetActive(true);
     }
-    public void IdleAnimation()
+
+    private void enableTablet()
+    {
+        _tablet.SetActive(true);
+    }
+    private void disableTablet()
+    {
+        _tablet.SetActive(false);
+    }
+
+    public void ArmAnimation()
     {
         _animator.enabled = true;
-        _animator.Play("BasicMotions@Idle02");
+        coroutine = PlayNextAnimation("ArmGesture");
+        StartCoroutine(coroutine);
+        Debug.Log("In Coroutine");
     }
+
+    public void PointAnimation()
+    {
+        coroutine = PlayNextAnimation("PointGesture");
+        StartCoroutine(coroutine);
+    }
+
+    private void ContinueAnimation()
+    {
+        Debug.Log("Continue Animation");
+        disableTablet();
+        _animator.Play("BasicMotions@Talk01");
+        OnFortschrittStarted?.Invoke();
+    }
+
+    IEnumerator PlayNextAnimation(String _animationClip)
+    {
+        _animator.enabled = true;
+        _animator.Play(_animationClip);
+        enableTablet();
+        yield return new WaitForSeconds(6f);
+        ContinueAnimation();
+    }
+
     public void OnDisable()
     {
-        AudioManager.OnAudioFinished -= StopAnimation;
-        AudioManager.OnAudioFinished -= IdleAnimation;
-        AudioManager.OnAudioFinished -= EnableCanvas;
+        AudioManager.OnBeginAudioFinished -= StopAnimation;
+        AudioManager.OnBeginAudioFinished -= ArmAnimation;
+        AudioManager.OnFortschrittAudioFinished -= ArmAnimation;
+        AudioManager.OnEndAudioFinished -= EnableCanvas;
+        //AudioManager.OnEndAudioFinished -= PointAnimation;
     }
-    private void Awake()
-    {
-       
-    }
+   
 }

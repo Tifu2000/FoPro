@@ -5,31 +5,65 @@ using System;
 
 public class AudioManager : MonoBehaviour
 {
-    [SerializeField] private AudioSource _audioSource;
+    [SerializeField] private AudioSource _beginAudio;
+    [SerializeField] private AudioSource _fortschrittAudio;
+    [SerializeField] private AudioSource _endAudio;
 
-    public static event Action OnAudioFinished;
+    public static event Action OnBeginAudioFinished;
+    public static event Action OnFortschrittAudioFinished;
+    public static event Action OnEndAudioFinished;
+    public static event Action OnNewAnimation;
+
+    private bool _fortschritt = false;
+    private bool _begin = false;
+
 
     // Start is called before the first frame update
     void Start()
     {
         //_animator = GetComponent<Animator>();
         AnimationManager.OnIntroStarted += PlayIntroAudio;
+        AnimationManager.OnFortschrittStarted += PlayFortschrittAudio;
+        AnimationManager.OnEndStarted += PlayEndAudio;
         AnimationManager.OnFightIntroStarted += PlayFightActivatedAudio;
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (!_audioSource.isPlaying)
+        if (!_beginAudio.isPlaying)
         {
-            OnAudioFinished?.Invoke();
+            OnBeginAudioFinished?.Invoke();
+            //Debug.Log("Begin Audio finished");
         }
+
+        else if (!_fortschrittAudio.isPlaying && _fortschritt)
+        {
+            OnFortschrittAudioFinished?.Invoke();
+            Debug.Log("Hier soll Fortschritt invoked werden.");
+        }
+
+
     }
 
     public void PlayIntroAudio()
     {
-        _audioSource.Play();
+        _beginAudio.Play();
         Debug.Log("AudioManager spielt");
+    }
+
+
+    public void PlayFortschrittAudio()
+    {
+        _fortschrittAudio.Play();
+        _fortschritt = true;
+        Debug.Log("Fortschritt spielt");
+    }
+
+    public void PlayEndAudio()
+    {
+        _endAudio.Play();
+        Debug.Log("Ende spielt");
     }
 
     public void PlayFightActivatedAudio()
