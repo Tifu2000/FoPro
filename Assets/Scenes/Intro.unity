@@ -1711,6 +1711,7 @@ GameObject:
   - component: {fileID: 409869381}
   - component: {fileID: 409869380}
   - component: {fileID: 409869382}
+  - component: {fileID: 409869383}
   m_Layer: 0
   m_Name: -Scripts-
   m_TagString: Untagged
@@ -1756,6 +1757,19 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 02aa13ea1be7f4341957039d0f8b4d6c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _bosschoice: 0
+--- !u!114 &409869383
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 409869379}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 080ca2ef46df0f3488d1aa07535c19ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!4 &435278688 stripped
@@ -3359,7 +3373,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 1368, y: 0}
+  m_AnchoredPosition: {x: 1789, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &923157926
@@ -4143,7 +4157,7 @@ GameObject:
   - component: {fileID: 1097445591}
   - component: {fileID: 1097445590}
   m_Layer: 0
-  m_Name: Button (1)
+  m_Name: Yes Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4212,7 +4226,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1097445591}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 409869383}
+        m_TargetAssemblyTypeName: YesPressed, Assembly-CSharp
+        m_MethodName: YesIsPressed
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1097445591
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7869,7 +7895,7 @@ GameObject:
   - component: {fileID: 2053940898}
   - component: {fileID: 2053940897}
   m_Layer: 0
-  m_Name: Yes Button
+  m_Name: ' Button'
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
