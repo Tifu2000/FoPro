@@ -14,6 +14,14 @@ public class ProgressionBarManager : MonoBehaviour
         set {
             if (progressionBar.value == maxProgress){
                 Debug.Log("Time for Boss fight >:)");
+                if (StaticVariablesBossChoice._bossChoice == true)
+                {
+                    //UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Boss oder wie das heißt");
+                }
+                else
+                {
+                   //UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Score Screen? oder so Ähnlich soll auch nach Bossfight kommen");
+                }
             }
             else{
                 progressionBar.value = value;
