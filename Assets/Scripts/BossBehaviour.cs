@@ -18,6 +18,7 @@ public class BossBehaviour : MonoBehaviour
         _batAnimator = GetComponent<Animator>();
         _isAlive = true;
         _bossHealthBar.Initialize(_bossHealth);
+        PlayerStats._currentTrust = 500;
         _playerDamage = 20 + (PlayerStats._currentTrust / 10);
         _altitude = 8f;
         _currentProjectileTimer = 0f;
