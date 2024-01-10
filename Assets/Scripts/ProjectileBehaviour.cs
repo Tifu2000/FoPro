@@ -36,7 +36,7 @@ public class ProjectileBehaviour : MonoBehaviour
             transform.position = Vector3.MoveTowards(transform.position, _player.position, 4 * Time.deltaTime);
         }
         else {
-            transform.position = Vector3.MoveTowards(transform.position, _boss.position, 4 * Time.deltaTime);
+            transform.position = Vector3.MoveTowards(transform.position, _boss.transform.position, 6 * Time.deltaTime);
 
         }
         if (_currentTime >= _lifeTime) {
@@ -76,7 +76,7 @@ public class ProjectileBehaviour : MonoBehaviour
             Debug.Log("Hit Player");
             Destroy(gameObject);
         }
-        if (collision.gameObject.tag == "Boss") {
+        if (collision.gameObject.tag == "Boss" && _wasRedirected) {
             collision.gameObject.GetComponent<BossBehaviour>().reduceHealth();
             Destroy(gameObject);
         }
