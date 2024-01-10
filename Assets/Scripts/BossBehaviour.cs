@@ -1,0 +1,65 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using Microlight.MicroBar;
+
+public class BossBehaviour : MonoBehaviour
+{
+    private bool _isAlive;
+    private float _playerDamage;
+    [SerializeField] private float _bossHealth;
+    [SerializeField] private MicroBar _bossHealthBar;
+    private float _altitude, _currentProjectileTimer;
+    [SerializeField] float _maxProjectileTimer;
+    [SerializeField] GameObject _projectile;
+    private Animator _batAnimator;
+    private void Start()
+    {
+        _batAnimator = GetComponent<Animator>();
+        _isAlive = true;
+        _bossHealthBar.Initialize(_bossHealth);
+        _playerDamage = 20 + (PlayerStats._currentTrust / 10);
+        _altitude = 8f;
+        _currentProjectileTimer = 0f;
+    }
+    private void FixedUpdate()
+    {
+        if (_isAlive)
+        {
+            movement();
+            if (_currentProjectileTimer >= _maxProjectileTimer)
+            {
+                StartCoroutine(doAttack());
+                _currentProjectileTimer = -1f;
+            }
+            _currentProjectileTimer += Time.fixedDeltaTime;
+        }
+    }
+
+    private IEnumerator doAttack() {
+        _batAnimator.SetTrigger("attack");
+        yield return new WaitForSecondsRealtime(1);
+        spawnProjectile();
+        _batAnimator.ResetTrigger("attack");
+    }
+
+    private void movement() {
+        transform.position = new Vector3(_altitude * Mathf.Cos(Time.time), 0, 0);
+    }
+
+    private void spawnProjectile() {
+        Instantiate(_projectile, transform.position, Quaternion.identity);
+    }
+
+    public void reduceHealth() {
+        _bossHealth -= _playerDamage;
+        _bossHealthBar.UpdateHealthBar(_bossHealth);
+        if (_bossHealth <= 0) {
+            playerWin();
+        }
+    }
+    private void playerWin() {
+        _isAlive = false;
+        _batAnimator.SetTrigger("die");
+    }
+}

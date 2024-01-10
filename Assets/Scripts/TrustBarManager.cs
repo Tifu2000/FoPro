@@ -10,7 +10,7 @@ public class TrustBarManager : MonoBehaviour
     [SerializeField] private AudioClip _lisaGameOver;
     private bool heavyUnlocked = false;
 
-    private float currentTrust { get => trustBar.value;
+    public float currentTrust { get => trustBar.value;
         set {
             if (trustBar.value >= heavyThreshhold)
             {
@@ -51,6 +51,7 @@ public class TrustBarManager : MonoBehaviour
             UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Game Over");
         }
     }
+
 
     private void unlockHeavy() {
         heavyUnlocked = true;
