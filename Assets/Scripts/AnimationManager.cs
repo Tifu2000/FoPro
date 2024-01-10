@@ -84,10 +84,12 @@ public class AnimationManager : MonoBehaviour
     {
         _end = true;
         coroutine = PlayNextAnimation("ArmGesture");
-        StartCoroutine(coroutine);
-        _tablet.SetActive(true);
-        _progressBar.SetActive(true);
-    }
+        if (this != null)
+        {
+            StartCoroutine(coroutine);
+            _tablet.SetActive(true);
+            _progressBar.SetActive(true);
+        }    }
 
     public void PointAnimation()
     {
