@@ -16,7 +16,7 @@ public class ProgressionBarManager : MonoBehaviour
             if (progressionBar.value == maxProgress){
                 PlayerStats._currentTrust = _trustBarManager.currentTrust;
                 Debug.Log("Time for Boss fight >:)");
-                if (StaticVariablesBossChoice._bossChoice == true)
+                if (PlayerStats._bossChoice == true)
                 {
                     //UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Boss oder wie das heiﬂt");
                 }

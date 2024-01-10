@@ -10,6 +10,8 @@ public class SceneManagerIntroBoss : MonoBehaviour
     [SerializeField] private List<GameObject> _picture = new List<GameObject>();
     [SerializeField] private GameObject _forwardButton;
     [SerializeField] private GameObject _backwardsButton;
+    [SerializeField] private GameObject _bossChoiceCanvas;
+    [SerializeField] private GameObject _questionCanvas;
 
     private int _index = 0;
 
@@ -58,6 +60,11 @@ public class SceneManagerIntroBoss : MonoBehaviour
             //player.transform.position = new Vector3(-0.202f, 0, -0.094f);
             //cd.StartSession();
         }
+    }
+
+    public void activateBossChoicePanel() {
+        _questionCanvas.SetActive(false);
+        _bossChoiceCanvas.SetActive(true);
     }
 
     public void ScrollForward()

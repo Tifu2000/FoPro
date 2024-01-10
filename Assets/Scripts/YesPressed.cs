@@ -7,12 +7,22 @@ public class ButtonPress : MonoBehaviour
  
   public void YesIsPressed()
     {
-        StaticVariablesBossChoice._bossChoice = true;
+        PlayerStats._bossChoice = true;
+        if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/Main").isLoaded)
+        {
+            UnityEngine.SceneManagement.SceneManager.LoadSceneAsync("Scenes/Main");
+
+        }
     }
 
   public void NoIsPressed()
     {
-        StaticVariablesBossChoice._bossChoice = false;
+        PlayerStats._bossChoice = false;
+        if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/Main").isLoaded)
+        {
+            UnityEngine.SceneManagement.SceneManager.LoadSceneAsync("Scenes/Main");
+
+        }
     }
 }
 
