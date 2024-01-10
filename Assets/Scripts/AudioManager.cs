@@ -40,12 +40,14 @@ public class AudioManager : MonoBehaviour
         else if (!_fortschrittAudio.isPlaying && _fortschritt)
         {
             OnFortschrittAudioFinished?.Invoke();
+            _fortschritt = false;
             Debug.Log("Hier soll Fortschritt invoked werden.");
         }
 
         else if (!_endAudio.isPlaying && _end)
         {
             OnEndAudioFinished?.Invoke();
+            _end = false;
             Debug.Log("Hier soll Ende invoked werden.");
         }
 

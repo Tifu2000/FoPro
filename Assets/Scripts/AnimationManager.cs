@@ -12,10 +12,13 @@ public class AnimationManager : MonoBehaviour
     public static event Action OnArmAnimation;
     [SerializeField] private GameObject _canvas;
     [SerializeField] private GameObject _tablet;
+    [SerializeField] private GameObject _trustBar;
+    [SerializeField] private GameObject _progressBar;
     private Animator _animator;
     private bool _audioplayed = false;
     private bool _arms = true;
     private bool _fortschritt = false;
+    private bool _end = false;
 
     private IEnumerator coroutine;
 
@@ -58,11 +61,14 @@ public class AnimationManager : MonoBehaviour
     public void EnableCanvas() {
         Debug.Log("In Enable Canvas!");
         _canvas.SetActive(true);
+        _animator.enabled = false;
     }
 
     private void disableTablet()
     {
         _tablet.SetActive(false);
+        _trustBar.SetActive(false);
+        _progressBar.SetActive(false);
     }
 
     public void ArmAnimation()
@@ -71,13 +77,16 @@ public class AnimationManager : MonoBehaviour
         coroutine = PlayNextAnimation("ArmGesture");
         StartCoroutine(coroutine);
         _tablet.SetActive(true);
+        _trustBar.SetActive(true);
     }
 
     public void GestureAnimation()
     {
+        _end = true;
         coroutine = PlayNextAnimation("ArmGesture");
         StartCoroutine(coroutine);
         _tablet.SetActive(true);
+        _progressBar.SetActive(true);
     }
 
     public void PointAnimation()
@@ -96,10 +105,12 @@ public class AnimationManager : MonoBehaviour
             _fortschritt = false;
             OnFortschrittStarted?.Invoke();
         }
-        else
+        else if (_end)
         {
+            _end = false;
             OnEndStarted?.Invoke();
         }
+        else { _animator.Play("BasicMotions@Idle02 0"); }
     }
 
     IEnumerator PlayNextAnimation(String _animationClip)
