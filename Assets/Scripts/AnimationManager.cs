@@ -14,7 +14,10 @@ public class AnimationManager : MonoBehaviour
     [SerializeField] private GameObject _tablet;
     [SerializeField] private GameObject _trustBar;
     [SerializeField] private GameObject _progressBar;
+    [SerializeField] private SkinnedMeshRenderer _professorMesh;
     private Animator _animator;
+    private bool _isTalking = true;
+    private bool _finishedTalking = false;
     private bool _audioplayed = false;
     private bool _arms = true;
     private bool _fortschritt = false;
@@ -44,10 +47,34 @@ public class AnimationManager : MonoBehaviour
             AudioManager.OnEndAudioFinished += EnableCanvas;
             AudioManager.OnEndAudioFinished += PointAnimation;
             _audioplayed = true;
+            if (_isTalking) {
+                StartCoroutine(MouthAnimation());
+            }
         }
     }
 
-    public void StopAnimation()
+    IEnumerator MouthAnimation()
+    {
+        while (_isTalking && !_finishedTalking)
+        {
+            // Gradually open the mouth
+            for (float i = 0.0f; i <= 100f; i += 33.3f)
+            {
+                _professorMesh.SetBlendShapeWeight(0, i);
+                yield return new WaitForSeconds(0.1f);
+            }
+
+            // Slowly close the mouth
+            for (float i = 100f; i >= 0f; i -= 33.3f)
+            {
+                _professorMesh.SetBlendShapeWeight(0, i);
+                yield return new WaitForSeconds(0.1f);
+            }
+        }
+            _professorMesh.SetBlendShapeWeight(0, 0f);
+    }
+
+        public void StopAnimation()
     {
         //_animator.enabled = false;
         if (_arms)
@@ -62,6 +89,8 @@ public class AnimationManager : MonoBehaviour
         Debug.Log("In Enable Canvas!");
         _canvas.SetActive(true);
         _animator.enabled = false;
+        _isTalking = false;
+        _finishedTalking = true;
     }
 
     private void disableTablet()
@@ -69,6 +98,8 @@ public class AnimationManager : MonoBehaviour
         _tablet.SetActive(false);
         _trustBar.SetActive(false);
         _progressBar.SetActive(false);
+        _isTalking = true;
+        StartCoroutine(MouthAnimation());
     }
 
     public void ArmAnimation()
@@ -78,6 +109,7 @@ public class AnimationManager : MonoBehaviour
         StartCoroutine(coroutine);
         _tablet.SetActive(true);
         _trustBar.SetActive(true);
+        _isTalking = false;
     }
 
     public void GestureAnimation()
@@ -89,7 +121,9 @@ public class AnimationManager : MonoBehaviour
             StartCoroutine(coroutine);
             _tablet.SetActive(true);
             _progressBar.SetActive(true);
-        }    }
+            _isTalking = false;
+        }    
+    }
 
     public void PointAnimation()
     {
