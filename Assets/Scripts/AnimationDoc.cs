@@ -34,6 +34,13 @@ public class AnimationDoc : MonoBehaviour
                 transform.rotation = Quaternion.Euler(0f, -90f, 0f);
                 _animationDocPreBoss.SetTrigger("Running");
             }
+            if (!_prebossaudio.isPlaying)
+            {
+                if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/Main").isLoaded)
+                {
+                    UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Main");
+                }
+            }
 
         }
     }
