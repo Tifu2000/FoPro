@@ -7,8 +7,10 @@ public class AnimatorCelebration : MonoBehaviour
 {
     private Animator _animationDocCelebration;
     private bool _talkMovement = false;
+    private bool _audioHasFinished = false;
     [SerializeField] private AudioSource _celebaudio;
     [SerializeField] private SkinnedMeshRenderer _professorMesh;
+    [SerializeField] private GameObject _buttonUI;
 
     // Start is called before the first frame update
     void Start()
@@ -31,9 +33,15 @@ public class AnimatorCelebration : MonoBehaviour
             {
                 _animationDocCelebration.SetTrigger("Talk");
             }
-            if(_talkMovement == false)
+            if(_talkMovement == false && _audioHasFinished == false)
             {
                 StartCoroutine(MouthMovement());
+            }
+            if (!_celebaudio.isPlaying)
+            {
+                _audioHasFinished = true;
+                _animationDocCelebration.SetTrigger("Idle");
+                _buttonUI.SetActive(true);
             }
         }
         

@@ -24,5 +24,14 @@ public class ButtonPress : MonoBehaviour
 
         }
     }
+  public void NeustartIsPressed()
+    {
+        PlayerStats._bossChoice = false;
+        if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/Intro").isLoaded)
+        {
+            UnityEngine.SceneManagement.SceneManager.LoadSceneAsync("Scenes/Intro");
+
+        }
+    }
 }
 
