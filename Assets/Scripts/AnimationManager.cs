@@ -7,6 +7,7 @@ public class AnimationManager : MonoBehaviour
 {
     public static event Action OnIntroStarted;
     public static event Action OnFortschrittStarted;
+    public static event Action OnFortschritt2Started;
     public static event Action OnEndStarted;
     public static event Action OnFightIntroStarted;
     public static event Action OnArmAnimation;
@@ -15,12 +16,14 @@ public class AnimationManager : MonoBehaviour
     [SerializeField] private GameObject _trustBar;
     [SerializeField] private GameObject _progressBar;
     [SerializeField] private SkinnedMeshRenderer _professorMesh;
+    [SerializeField] private GameObject _smileys;
     private Animator _animator;
     private bool _isTalking = true;
     private bool _finishedTalking = false;
     private bool _audioplayed = false;
     private bool _arms = true;
     private bool _fortschritt = false;
+    private bool _fortschritt2 = false;
     private bool _end = false;
 
     private IEnumerator coroutine;
@@ -44,6 +47,7 @@ public class AnimationManager : MonoBehaviour
             Debug.Log("Event wird invoked");
             AudioManager.OnBeginAudioFinished += StopAnimation;
             AudioManager.OnFortschrittAudioFinished += GestureAnimation;
+            AudioManager.OnFortschritt2AudioFinished += enableSmileys;
             AudioManager.OnEndAudioFinished += EnableCanvas;
             AudioManager.OnEndAudioFinished += PointAnimation;
             _audioplayed = true;
@@ -93,11 +97,19 @@ public class AnimationManager : MonoBehaviour
         _finishedTalking = true;
     }
 
+    private void enableSmileys() {
+        coroutine = PlayNextAnimation("ArmGesture");
+        StartCoroutine(coroutine);
+        _smileys.SetActive(true);
+        _isTalking = false;
+    }
+
     private void disableTablet()
     {
         _tablet.SetActive(false);
         _trustBar.SetActive(false);
         _progressBar.SetActive(false);
+        _smileys.SetActive(false);
         _isTalking = true;
         StartCoroutine(MouthAnimation());
     }
@@ -105,6 +117,7 @@ public class AnimationManager : MonoBehaviour
     public void ArmAnimation()
     {
         _fortschritt = true;
+        _fortschritt2 = true;
         coroutine = PlayNextAnimation("ArmGesture");
         StartCoroutine(coroutine);
         _tablet.SetActive(true);
@@ -141,6 +154,10 @@ public class AnimationManager : MonoBehaviour
             _fortschritt = false;
             OnFortschrittStarted?.Invoke();
         }
+        else if (_fortschritt2) {
+            _fortschritt2 = false;
+            OnFortschritt2Started?.Invoke();
+        }
         else if (_end)
         {
             _end = false;
@@ -162,6 +179,7 @@ public class AnimationManager : MonoBehaviour
         AudioManager.OnBeginAudioFinished -= StopAnimation;
         AudioManager.OnBeginAudioFinished -= ArmAnimation;
         AudioManager.OnFortschrittAudioFinished -= ArmAnimation;
+        AudioManager.OnFortschritt2AudioFinished -= enableSmileys;
         AudioManager.OnEndAudioFinished -= EnableCanvas;
         AudioManager.OnEndAudioFinished -= PointAnimation;
     }
