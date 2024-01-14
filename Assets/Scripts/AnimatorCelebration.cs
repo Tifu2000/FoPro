@@ -33,7 +33,11 @@ public class AnimatorCelebration : MonoBehaviour
             {
                 _animationDocCelebration.SetTrigger("Talk");
             }
-            if(_talkMovement == false && _audioHasFinished == false)
+            if (_celebaudio.isPlaying && Mathf.Abs(_celebaudio.time - 6.5f) < timeTolerance)
+            {
+                _animationDocCelebration.SetTrigger("Point");
+            }
+            if (_talkMovement == false && _audioHasFinished == false)
             {
                 StartCoroutine(MouthMovement());
             }
