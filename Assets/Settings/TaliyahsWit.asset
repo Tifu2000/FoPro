@@ -1,0 +1,2299 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae5a46bda3295124c99b0e6537ac7252, type: 3}
+  m_Name: TaliyahsWit
+  m_EditorClassIdentifier: 
+  _clientAccessToken: Y2DAWHWT2F5QJ22VI5YTFL6H5BBLWB37
+  _appInfo:
+    name: taliyahs_test
+    id: 652428680368963
+    lang: de
+    isPrivate: 1
+    createdAt: 2023-11-14T01:40:30-0800
+    trainingStatus: 1
+    lastTrainDuration: 77
+    lastTrainedAt: 2023-12-05T02:30:45-0800
+    nextTrainAt: 2023-12-05T02:29:28-0800
+    intents:
+    - id: 323699233864516
+      name: drinking_alcohol
+      entities:
+      - name: -Adjektive-Wiewoerter:-Adjektive-Wiewoerter
+        id: 901480734162485
+      - name: -Verben-Tunwoerter:-Verben-Tunwoerter
+        id: 644577677612683
+      - name: Adverbien:Adverbien
+        id: 701358995424182
+      - name: Dativ-Pronomen:Dativ-Pronomen_Relativpronomen
+        id: 754316673375668
+      - name: Personalpronomen:Personalpronomen
+        id: 1413589736243409
+      - name: Possessiv-Pronomen:Possessiv-Pronomen
+        id: 1017309476389607
+      - name: Praepositionen:Praepositionen
+        id: 1125258398455915
+      - name: Subjekt:Subjekt
+        id: 1018029352801674
+    - id: 1480504166067755
+      name: elaborate_about_feelings
+      entities:
+      - name: -Adjektive-Wiewoerter:-Adjektive-Wiewoerter
+        id: 901480734162485
+      - name: -Verben-Tunwoerter:-Verben-Tunwoerter
+        id: 644577677612683
+      - name: Adverbien:Adverbien
+        id: 701358995424182
+      - name: Akkusativ-Pronomen_Relativpronomen:Akkusativ-Pronomen
+        id: 1501746583978486
+      - name: Artikel:Artikel
+        id: 339083968724164
+      - name: Dativ-Pronomen:Dativ-Pronomen_Relativpronomen
+        id: 754316673375668
+      - name: Demonstrativpronomen:Demonstrativpronomen
+        id: 348424937730653
+      - name: Frage-Worte:Frage-Worte-W
+        id: 1147308336655479
+      - name: Inderfinitpronomen:Inderfinitpronomen
+        id: 1743315572760745
+      - name: Personalpronomen:Personalpronomen
+        id: 1413589736243409
+      - name: Possessiv-Pronomen:Possessiv-Pronomen
+        id: 1017309476389607
+      - name: Praepositionen:Praepositionen
+        id: 1125258398455915
+      - name: Subjekt:Subjekt
+        id: 1018029352801674
+    - id: 1036454434100505
+      name: friends_circle
+      entities:
+      - name: -Adjektive-Wiewoerter:-Adjektive-Wiewoerter
+        id: 901480734162485
+      - name: -Verben-Tunwoerter:-Verben-Tunwoerter
+        id: 644577677612683
+      - name: Adverbien:Adverbien
+        id: 701358995424182
+      - name: Artikel:Artikel
+        id: 339083968724164
+      - name: Dativ-Pronomen:Dativ-Pronomen_Relativpronomen
+        id: 754316673375668
+      - name: Frage-Worte:Frage-Worte-W
+        id: 1147308336655479
+      - name: Inderfinitpronomen:Inderfinitpronomen
+        id: 1743315572760745
+      - name: Konjunktionen:Konjunktionen
+        id: 294219100249688
+      - name: Personalpronomen:Personalpronomen
+        id: 1413589736243409
+      - name: Possessiv-Pronomen:Possessiv-Pronomen
+        id: 1017309476389607
+      - name: Praepositionen:Praepositionen
+        id: 1125258398455915
+      - name: Reflexiv-Pronomen:Reflexiv-Pronomen
+        id: 357500406663804
+      - name: Subjekt:Subjekt
+        id: 1018029352801674
+    - id: 1703060670168886
+      name: friends_type
+      entities:
+      - name: -Adjektive-Wiewoerter:-Adjektive-Wiewoerter
+        id: 901480734162485
+      - name: -Verben-Tunwoerter:-Verben-Tunwoerter
+        id: 644577677612683
+      - name: Adverbien:Adverbien
+        id: 701358995424182
+      - name: Artikel:Artikel
+        id: 339083968724164
+      - name: Frage-Worte:Frage-Worte-W
+        id: 1147308336655479
+      - name: Inderfinitpronomen:Inderfinitpronomen
+        id: 1743315572760745
+      - name: Konjunktionen:Konjunktionen
+        id: 294219100249688
+      - name: Personalpronomen:Personalpronomen
+        id: 1413589736243409
+      - name: Possessiv-Pronomen:Possessiv-Pronomen
+        id: 1017309476389607
+      - name: Praepositionen:Praepositionen
+        id: 1125258398455915
+      - name: Reflexiv-Pronomen:Reflexiv-Pronomen
+        id: 357500406663804
+      - name: Subjekt:Subjekt
+        id: 1018029352801674
+    - id: 1036233607614358
+      name: how_are_you_feeling
+      entities:
+      - name: -Adjektive-Wiewoerter:-Adjektive-Wiewoerter
+        id: 901480734162485
+      - name: -Verben-Tunwoerter:-Verben-Tunwoerter
+        id: 644577677612683
+      - name: Adverbien:Adverbien
+        id: 701358995424182
+      - name: Akkusativ-Pronomen_Relativpronomen:Akkusativ-Pronomen
+        id: 1501746583978486
+      - name: Artikel:Artikel
+        id: 339083968724164
+      - name: Dativ-Pronomen:Dativ-Pronomen_Relativpronomen
+        id: 754316673375668
+      - name: Demonstrativpronomen:Demonstrativpronomen
+        id: 348424937730653
+      - name: Frage-Worte:Frage-Worte-W
+        id: 1147308336655479
+      - name: Inderfinitpronomen:Inderfinitpronomen
+        id: 1743315572760745
+      - name: Personalpronomen:Personalpronomen
+        id: 1413589736243409
+      - name: Possessiv-Pronomen:Possessiv-Pronomen
+        id: 1017309476389607
+      - name: Praepositionen:Praepositionen
+        id: 1125258398455915
+      - name: Reflexiv-Pronomen:Reflexiv-Pronomen
+        id: 357500406663804
+      - name: Subjekt:Subjekt
+        id: 1018029352801674
+    - id: 3657619687817783
+      name: how_long_feeling
+      entities:
+      - name: -Adjektive-Wiewoerter:-Adjektive-Wiewoerter
+        id: 901480734162485
+      - name: -Verben-Tunwoerter:-Verben-Tunwoerter
+        id: 644577677612683
+      - name: Adverbien:Adverbien
+        id: 701358995424182
+      - name: Akkusativ-Pronomen_Relativpronomen:Akkusativ-Pronomen
+        id: 1501746583978486
+      - name: Artikel:Artikel
+        id: 339083968724164
+      - name: Dativ-Pronomen:Dativ-Pronomen_Relativpronomen
+        id: 754316673375668
+      - name: Demonstrativpronomen:Demonstrativpronomen
+        id: 348424937730653
+      - name: Frage-Worte:Frage-Worte-W
+        id: 1147308336655479
+      - name: Inderfinitpronomen:Inderfinitpronomen
+        id: 1743315572760745
+      - name: Konjunktionen:Konjunktionen
+        id: 294219100249688
+      - name: Personalpronomen:Personalpronomen
+        id: 1413589736243409
+      - name: Possessiv-Pronomen:Possessiv-Pronomen
+        id: 1017309476389607
+      - name: Praepositionen:Praepositionen
+        id: 1125258398455915
+      - name: Subjekt:Subjekt
+        id: 1018029352801674
+      - name: Zahlen:Zahlen
+        id: 664030182232693
+    - id: 1272017770159431
+      name: interest
+      entities:
+      - name: -Verben-Tunwoerter:-Verben-Tunwoerter
+        id: 644577677612683
+      - name: Adverbien:Adverbien
+        id: 701358995424182
+      - name: Artikel:Artikel
+        id: 339083968724164
+      - name: Frage-Worte:Frage-Worte-W
+        id: 1147308336655479
+      - name: Konjunktionen:Konjunktionen
+        id: 294219100249688
+      - name: Personalpronomen:Personalpronomen
+        id: 1413589736243409
+      - name: Possessiv-Pronomen:Possessiv-Pronomen
+        id: 1017309476389607
+      - name: Praepositionen:Praepositionen
+        id: 1125258398455915
+      - name: Subjekt:Subjekt
+        id: 1018029352801674
+    - id: 310851471785748
+      name: losing_someone_important
+      entities:
+      - name: -Adjektive-Wiewoerter:-Adjektive-Wiewoerter
+        id: 901480734162485
+      - name: -Verben-Tunwoerter:-Verben-Tunwoerter
+        id: 644577677612683
+      - name: Adverbien:Adverbien
+        id: 701358995424182
+      - name: Artikel:Artikel
+        id: 339083968724164
+      - name: Dativ-Pronomen:Dativ-Pronomen_Relativpronomen
+        id: 754316673375668
+      - name: Demonstrativpronomen:Demonstrativpronomen
+        id: 348424937730653
+      - name: Inderfinitpronomen:Inderfinitpronomen
+        id: 1743315572760745
+      - name: Konjunktionen:Konjunktionen
+        id: 294219100249688
+      - name: Personalpronomen:Personalpronomen
+        id: 1413589736243409
+      - name: Possessiv-Pronomen:Possessiv-Pronomen
+        id: 1017309476389607
+      - name: Praepositionen:Praepositionen
+        id: 1125258398455915
+      - name: Subjekt:Subjekt
+        id: 1018029352801674
+    - id: 1006327420427396
+      name: media_usage
+      entities:
+      - name: -Adjektive-Wiewoerter:-Adjektive-Wiewoerter
+        id: 901480734162485
+      - name: -Verben-Tunwoerter:-Verben-Tunwoerter
+        id: 644577677612683
+      - name: Adverbien:Adverbien
+        id: 701358995424182
+      - name: Frage-Worte:Frage-Worte-W
+        id: 1147308336655479
+      - name: Inderfinitpronomen:Inderfinitpronomen
+        id: 1743315572760745
+      - name: Konjunktionen:Konjunktionen
+        id: 294219100249688
+      - name: Personalpronomen:Personalpronomen
+        id: 1413589736243409
+      - name: Possessiv-Pronomen:Possessiv-Pronomen
+        id: 1017309476389607
+      - name: Praepositionen:Praepositionen
+        id: 1125258398455915
+      - name: Subjekt:Subjekt
+        id: 1018029352801674
+    - id: 317863154373442
+      name: new_friends
+      entities:
+      - name: -Adjektive-Wiewoerter:-Adjektive-Wiewoerter
+        id: 901480734162485
+      - name: -Verben-Tunwoerter:-Verben-Tunwoerter
+        id: 644577677612683
+      - name: Dativ-Pronomen:Dativ-Pronomen_Relativpronomen
+        id: 754316673375668
+      - name: Inderfinitpronomen:Inderfinitpronomen
+        id: 1743315572760745
+      - name: Konjunktionen:Konjunktionen
+        id: 294219100249688
+      - name: Personalpronomen:Personalpronomen
+        id: 1413589736243409
+      - name: Possessiv-Pronomen:Possessiv-Pronomen
+        id: 1017309476389607
+      - name: Praepositionen:Praepositionen
+        id: 1125258398455915
+      - name: Subjekt:Subjekt
+        id: 1018029352801674
+    - id: 686374360252733
+      name: special_event
+      entities:
+      - name: -Adjektive-Wiewoerter:-Adjektive-Wiewoerter
+        id: 901480734162485
+      - name: -Verben-Tunwoerter:-Verben-Tunwoerter
+        id: 644577677612683
+      - name: Adverbien:Adverbien
+        id: 701358995424182
+      - name: Akkusativ-Pronomen_Relativpronomen:Akkusativ-Pronomen
+        id: 1501746583978486
+      - name: Artikel:Artikel
+        id: 339083968724164
+      - name: Demonstrativpronomen:Demonstrativpronomen
+        id: 348424937730653
+      - name: Inderfinitpronomen:Inderfinitpronomen
+        id: 1743315572760745
+      - name: Konjunktionen:Konjunktionen
+        id: 294219100249688
+      - name: Personalpronomen:Personalpronomen
+        id: 1413589736243409
+      - name: Possessiv-Pronomen:Possessiv-Pronomen
+        id: 1017309476389607
+      - name: Praepositionen:Praepositionen
+        id: 1125258398455915
+      - name: Subjekt:Subjekt
+        id: 1018029352801674
+    - id: 883212453256081
+      name: taking_drugs
+      entities:
+      - name: -Adjektive-Wiewoerter:-Adjektive-Wiewoerter
+        id: 901480734162485
+      - name: -Verben-Tunwoerter:-Verben-Tunwoerter
+        id: 644577677612683
+      - name: Adverbien:Adverbien
+        id: 701358995424182
+      - name: Akkusativ-Pronomen_Relativpronomen:Akkusativ-Pronomen
+        id: 1501746583978486
+      - name: Personalpronomen:Personalpronomen
+        id: 1413589736243409
+      - name: Subjekt:Subjekt
+        id: 1018029352801674
+      - name: Verneinungspartikel:Verneinungspartikel
+        id: 882529099790028
+    entities:
+    - name: -Adjektive-Wiewoerter
+      id: 725920132773061
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: -Adjektive-Wiewoerter
+        id: 901480734162485
+      keywords:
+      - keyword: "Au\xDFerhalb"
+        synonyms:
+        - "au\xDFerhalb"
+      - keyword: Besonders
+        synonyms:
+        - besondere
+        - besonderer
+        - besonderes
+        - besonders
+        - speziell
+        - spezielle
+        - spezieller
+        - spezielles
+      - keyword: Betrunken
+        synonyms:
+        - alkoholisiert
+        - betrunken
+      - keyword: Dauer
+        synonyms:
+        - lang
+        - lange
+        - "langj\xE4hrig"
+        - "langj\xE4hrige"
+        - "l\xE4nger"
+      - keyword: Echt
+        synonyms:
+        - echt
+        - echten
+        - "pers\xF6nlich"
+        - real
+        - wirklich
+      - keyword: Eng
+        synonyms:
+        - eng
+        - enge
+        - enger
+        - nah
+        - nahe
+        - naher
+      - keyword: Gute
+        synonyms:
+        - besser
+        - gut
+        - gute
+      - keyword: Illegal
+        synonyms:
+        - illegal
+        - illegale
+        - illegales
+      - keyword: Leicht
+        synonyms:
+        - einfach
+        - einfache
+        - einfaches
+        - leicht
+        - leichte
+        - leichtes
+      - keyword: Letzte
+        synonyms:
+        - letzer
+        - letzte
+        - letzten
+        - letzter
+        - letztes
+      - keyword: Neu
+        synonyms:
+        - neu
+        - neuartig
+        - neue
+        - neues
+      - keyword: Spezifizieren
+        synonyms:
+        - detaillierter
+        - deutlicher
+        - genau
+        - genauer
+        - im detail
+        - in detail
+        - mehr spezifisch
+        - "n\xE4her"
+        - spezifischer
+      - keyword: Traurig
+        synonyms:
+        - traurig
+        - traurige
+        - traurigen
+        - trauriger
+        - trauriges
+      - keyword: Vermehrt
+        synonyms:
+        - vermehrt
+        - "verst\xE4rkt"
+        - zunehmend
+        - "\xFCberm\xE4\xDFig"
+      - keyword: Vertraut
+        synonyms:
+        - vertraut
+        - vertraute
+        - vertrautes
+      - keyword: Virtuell
+        synonyms:
+        - digital
+        - im virtuellen
+        - online
+        - virtuell
+        - virtuellen
+      - keyword: Wichtig
+        synonyms:
+        - wichtig
+        - wichtige
+        - wichtigen
+        - wichtiger
+        - wichtiges
+    - name: -Verben-Tunwoerter
+      id: 1074621497048906
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: -Verben-Tunwoerter
+        id: 644577677612683
+      keywords:
+      - keyword: Anfangen
+        synonyms:
+        - anfange
+        - anfangen
+        - anfangt
+        - anfing
+        - anfingen
+        - anfingst
+        - anfingt
+        - "anf\xE4ngst"
+        - "anf\xE4ngt"
+        - angefangen
+        - begann
+        - begannst
+        - begannt
+        - beginne
+        - beginnen
+        - beginnst
+        - beginnt
+        - begonnen
+      - keyword: Beeinflussen
+        synonyms:
+        - beeinflusse
+        - beeinflussen
+        - beeinflusst
+        - beeinflusste
+        - beeinflussten
+        - beeinflusstest
+        - beeinflusstet
+      - keyword: Benutzen
+        synonyms:
+        - benutze
+        - benutzen
+        - benutzt
+        - benutzte
+        - benutzten
+        - benutztest
+        - benutztet
+        - nutze
+        - nutzen
+        - nutzt
+        - nutzte
+        - nutzten
+        - nutztest
+        - nutztet
+        - verwandte
+        - verwandten
+        - verwandtest
+        - verwandtet
+        - verwende
+        - verwenden
+        - verwendest
+        - verwendet
+        - verwendete
+        - verwendeten
+        - verwendetest
+        - verwendetet
+      - keyword: Beschreiben
+        synonyms:
+        - anvertrauen
+        - "ausdr\xFCcken"
+        - beschreibe
+        - beschreiben
+        - beschreibst
+        - beschreibt
+        - beschrieb
+        - beschrieben
+        - beschriebst
+        - "erkl\xE4re"
+        - "erkl\xE4ren"
+        - "erkl\xE4rst"
+        - "erkl\xE4rt"
+        - "erkl\xE4rte"
+        - "erkl\xE4rten"
+        - "erkl\xE4rtest"
+        - "erkl\xE4rtet"
+        - "erl\xE4uter"
+        - "erl\xE4utere"
+        - "erl\xE4utern"
+        - "erl\xE4uterst"
+        - "erl\xE4uterte"
+        - "erl\xE4utertest"
+        - "erl\xE4utet"
+        - "erz\xE4hle"
+        - "erz\xE4hlen"
+        - "erz\xE4hlst"
+        - "erz\xE4hlt"
+        - "erz\xE4hlte"
+        - "erz\xE4hlten"
+        - "erz\xE4hltest"
+        - "erz\xE4hltet"
+        - geschildert
+        - schildere
+        - schildern
+        - schilderst
+        - schildert
+        - schilderte
+        - schilderten
+        - schildertest
+        - schildertet
+      - keyword: "Besch\xE4ftigen"
+        synonyms:
+        - "bedr\xFCcke"
+        - "bedr\xFCcken"
+        - "bedr\xFCckest"
+        - "bedr\xFCcket"
+        - "bedr\xFCckst"
+        - "bedr\xFCckt"
+        - "bedr\xFCckte"
+        - "bedr\xFCckten"
+        - "bedr\xFCcktest"
+        - "bedr\xFCcktet"
+        - "besch\xE4ftige"
+        - "besch\xE4ftigen"
+        - "besch\xE4ftigst"
+        - "besch\xE4ftigt"
+        - "besch\xE4ftigte"
+        - "besch\xE4ftigten"
+        - "besch\xE4ftigtest"
+        - "besch\xE4ftigtet"
+      - keyword: Bewegen
+        synonyms:
+        - bewege
+        - bewegen
+        - bewegst
+        - bewegt
+        - bewegte
+        - bewegten
+        - bewegtest
+        - bewegtet
+      - keyword: Bringen
+        synonyms:
+        - brachte
+        - brachten
+        - brachtest
+        - brachtet
+        - bringe
+        - bringen
+        - bringest
+        - bringet
+        - bringst
+        - bringt
+        - gebracht
+      - keyword: Dauern/Andauern
+        synonyms:
+        - andauern
+        - angedauert
+        - dauer
+        - dauern
+        - dauert
+        - gedauert
+      - keyword: "D\xFCrfen"
+        synonyms:
+        - darf
+        - darfst
+        - darst
+        - durfte
+        - durften
+        - durftest
+        - durftet
+        - "d\xFCrfen"
+        - "d\xFCrft"
+        - gedurft
+      - keyword: Erscheinen
+        synonyms:
+        - erscheine
+        - erscheinen
+        - erscheinst
+        - erscheint
+        - erschien
+        - erschienen
+        - erschienest
+      - keyword: Fallen
+        synonyms:
+        - fall
+        - fallen
+        - fiel
+        - fielen
+        - "f\xE4ll"
+        - "f\xE4llst"
+        - gefallen
+      - keyword: Fangen
+        synonyms:
+        - fang
+        - fangen
+        - fing
+        - fingen
+        - "f\xE4ng"
+        - "f\xE4ngst"
+        - gefangen
+      - keyword: Finden/Stattfinden
+        synonyms:
+        - fand
+        - find
+        - finde
+        - finden
+        - findest
+        - findet
+        - gefunden
+        - stattfinden
+        - stattgefunden
+      - keyword: "F\xFChlen"
+        synonyms:
+        - empfand
+        - empfanden
+        - empfandest
+        - empfandet
+        - empfinde
+        - empfinden
+        - empfindest
+        - empfindet
+        - empfunden
+        - "f\xFChl"
+        - "f\xFChle"
+        - "f\xFChlen"
+        - "f\xFChlst"
+        - "f\xFChlt"
+        - "f\xFChlte"
+        - "f\xFChlten"
+        - "f\xFChltest"
+        - "f\xFChltet"
+        - "gef\xFChlt"
+      - keyword: "F\xFChren"
+        synonyms:
+        - "f\xFChre"
+        - "f\xFChren"
+        - "f\xFChrst"
+        - "f\xFChrt"
+        - "f\xFChrte"
+        - "f\xFChrten"
+        - "f\xFChrtest"
+        - "f\xFChrtet"
+        - "gef\xFChrt"
+      - keyword: Geben
+        synonyms:
+        - gab
+        - gaben
+        - gabst
+        - gabt
+        - gebe
+        - geben
+        - gebest
+        - gebet
+        - gebt
+        - gegeben
+        - gibst
+        - gibt
+      - keyword: Gehen (+ vorgehen)
+        synonyms:
+        - gegangen
+        - gehe
+        - gehen
+        - gehst
+        - geht
+        - ging
+        - gingen
+        - gingst
+        - gingt
+        - vorgehen
+        - vorgeht
+        - vorging
+      - keyword: "Geh\xF6ren"
+        synonyms:
+        - "geh\xF6r"
+        - "geh\xF6re"
+        - "geh\xF6ren"
+        - "geh\xF6rst"
+        - "geh\xF6rt"
+      - keyword: Greifen
+        synonyms:
+        - gegriffen
+        - greif
+        - greifen
+        - greifst
+        - griff
+        - griffen
+        - griffst
+      - keyword: Haben
+        synonyms:
+        - gehabt
+        - habe
+        - haben
+        - habest
+        - habet
+        - habt
+        - hast
+        - hat
+        - hatte
+        - hatten
+        - hattest
+        - hattet
+      - keyword: Halten/Anhalten
+        synonyms:
+        - angehalten
+        - anhalten
+        - gehalten
+        - halt
+        - halte
+        - halten
+        - hielt
+        - hielten
+        - "h\xE4lst"
+        - "h\xE4lt"
+      - keyword: Kennenlernen/Lernen
+        synonyms:
+        - gelernt
+        - kennengelernt
+        - kennenlernen
+        - kennenzulernen
+        - lern
+        - lernen
+        - lernst
+        - lernte
+      - keyword: Kommen
+        synonyms:
+        - gekommen
+        - kam
+        - kamen
+        - kamst
+        - kamt
+        - komme
+        - kommen
+        - kommest
+        - kommet
+        - kommst
+      - keyword: Konsumieren
+        synonyms:
+        - konsumier
+        - konsumiere
+        - konsumieren
+        - konsumierst
+        - konsumiert
+        - konsumierte
+        - konsumierten
+        - konsumiertest
+        - konsumiertet
+      - keyword: "K\xF6nnen"
+        synonyms:
+        - gekonnt
+        - kann
+        - kannst
+        - konnte
+        - konnten
+        - konntest
+        - konntet
+        - "k\xF6nnen"
+        - "k\xF6nnt"
+        - "k\xF6nnte"
+        - "k\xF6nnten"
+        - "k\xF6nntest"
+        - "k\xF6nntet"
+      - keyword: Leiden
+        synonyms:
+        - gelitten
+        - leid
+        - leide
+        - leiden
+        - leidest
+        - litt
+        - litten
+      - keyword: Machen
+        synonyms:
+        - gemacht
+        - mach
+        - mache
+        - machen
+        - machst
+        - macht
+      - keyword: "M\xF6chten"
+        synonyms:
+        - gewollt
+        - "m\xF6chte"
+        - "m\xF6chten"
+        - "m\xF6chtest"
+        - "m\xF6chtet"
+        - will
+        - willst
+        - wollen
+        - wollt
+        - wollte
+        - wollten
+        - wolltest
+        - wolltet
+      - keyword: "M\xFCssen"
+        synonyms:
+        - gemusst
+        - muss
+        - musst
+        - musste
+        - mussten
+        - musstest
+        - musstet
+        - "m\xFCssen"
+        - "m\xFCsst"
+      - keyword: Nehmen
+        synonyms:
+        - genommen
+        - nahm
+        - nahmen
+        - nahmst
+        - nahmt
+        - nehme
+        - nehmen
+        - nehmt
+        - nimmst
+        - nimmt
+      - keyword: Passieren
+        synonyms:
+        - passiere
+        - passieren
+        - passierst
+        - passiert
+        - passierte
+        - passierten
+        - passiertest
+        - passiertet
+      - keyword: Schauen
+        synonyms:
+        - geschaut
+        - schau
+        - schauen
+        - schaust
+        - schauten
+      - keyword: "Schlie\xDFen"
+        synonyms:
+        - geschlossen
+        - "schlie\xDF"
+        - "schlie\xDFen"
+        - "schlie\xDFt"
+        - schloss
+        - schlossen
+      - keyword: Scrollen
+        synonyms:
+        - gescrollt
+        - scroll
+        - scrollen
+        - scrollst
+        - scrollten
+      - keyword: "Sehen (f\xFCr aussehen)"
+        synonyms:
+        - ausgesehen
+        - aussehen
+        - sah
+        - seh
+        - sehe
+        - sehen
+        - seht
+        - sieh
+        - siehst
+        - sieht
+      - keyword: Sein
+        synonyms:
+        - bin
+        - bist
+        - gewesen
+        - ist
+        - sei
+        - seid
+        - seien
+        - seiest
+        - seiet
+        - sind
+        - war
+        - waren
+        - warst
+        - wart
+        - "w\xE4re"
+        - "w\xE4ren"
+        - "w\xE4rest"
+        - "w\xE4ret"
+      - keyword: Sollen
+        synonyms:
+        - gesollt
+        - soll
+        - sollen
+        - sollst
+        - sollte
+        - sollten
+        - solltest
+        - solltet
+      - keyword: Spielen
+        synonyms:
+        - gespielt
+        - gezockt
+        - spiel
+        - spielen
+        - spielst
+        - spielten
+        - zock
+        - zocken
+      - keyword: "Sp\xFCren"
+        synonyms:
+        - "gesp\xFCrt"
+        - "sp\xFCr"
+        - "sp\xFCren"
+        - "sp\xFCrst"
+        - "sp\xFCrt"
+      - keyword: Stehen
+        synonyms:
+        - gestanden
+        - stand
+        - standen
+        - standest
+        - standet
+        - stehe
+        - stehen
+        - stehst
+        - steht
+      - keyword: Sterben
+        synonyms:
+        - gestorben
+        - starb
+        - starben
+        - starbst
+        - starbt
+        - sterbe
+        - sterben
+        - sterbt
+        - stirbst
+        - stirbt
+      - keyword: Stimmen
+        synonyms:
+        - gestimmt
+        - stimm
+        - stimmen
+        - stimmt
+      - keyword: "Teilen (f\xFCr mitteilen)"
+        synonyms:
+        - mitgeteilt
+        - mitteilen
+        - teile
+        - teilen
+        - teilst
+        - teilt
+        - teilte
+        - teilten
+        - teiltest
+        - teiltet
+      - keyword: Treffen
+        synonyms:
+        - getroffen
+        - traf
+        - treffe
+        - treffen
+        - trefft
+        - triffst
+      - keyword: Treten/Auftreten
+        synonyms:
+        - aufgetreten
+        - auftreten
+        - getreten
+        - trat
+        - traten
+        - tret
+        - treten
+        - tritt
+      - keyword: Trinken
+        synonyms:
+        - getrunken
+        - trank
+        - tranken
+        - trankst
+        - trink
+        - trinke
+        - trinken
+        - trinkst
+        - trinkt
+      - keyword: Tun
+        synonyms:
+        - getan
+        - tat
+        - tu
+        - tue
+        - tuen
+        - tun
+        - tust
+        - tut
+      - keyword: Unternehmen
+        synonyms:
+        - unternahm
+        - unternehm
+        - unternehme
+        - unternehmen
+        - unternehmt
+        - unternimm
+        - unternimmst
+        - unternimmt
+        - unternommen
+      - keyword: Verabreden
+        synonyms:
+        - verabred
+        - verabrede
+        - verabreden
+        - verabredest
+        - verabredet
+      - keyword: Veranlassen
+        synonyms:
+        - veranlasse
+        - veranlassen
+        - veranlasst
+        - veranlasste
+        - veranlassten
+        - veranlasstest
+        - veranlasstet
+      - keyword: Verbringen
+        synonyms:
+        - verbrach
+        - verbracht
+        - verbring
+        - verbringe
+        - verbringen
+        - verbringst
+        - verbringt
+      - keyword: Verlieren
+        synonyms:
+        - verliere
+        - verlieren
+        - verlierst
+        - verliert
+        - verlor
+        - verloren
+        - verlorst
+        - verlort
+      - keyword: Wechseln
+        synonyms:
+        - gewechselt
+        - "ver\xE4nder"
+        - "ver\xE4ndere"
+        - "ver\xE4ndern"
+        - "ver\xE4nderst"
+        - "ver\xE4ndert"
+        - wechsel
+        - wechseln
+        - wechselst
+        - wechselt
+        - wechsle
+      - keyword: Werden
+        synonyms:
+        - geworden
+        - ward
+        - warden
+        - wardest
+        - werde
+        - werden
+        - werdest
+        - werdet
+        - wird
+        - wirst
+        - wurde
+        - wurden
+        - wurdest
+        - "w\xFCrde"
+        - "w\xFCrden"
+        - "w\xFCrdest"
+        - "w\xFCrdet"
+    - name: Adverbien
+      id: 1043341990037743
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Adverbien
+        id: 701358995424182
+      keywords:
+      - keyword: Anzahl
+        synonyms:
+        - mindestens
+      - keyword: Art und Weise
+        synonyms:
+        - allein
+        - alleine
+        - an
+        - anders
+        - "einigerma\xDFen"
+        - genauso
+        - genug
+        - gern
+        - gerne
+        - hoffentlich
+        - irgendwie
+        - kaum
+        - normalerweise
+        - sehr
+        - total
+        - vergebens
+        - wie
+        - ziemlich
+      - keyword: Bitte
+        synonyms:
+        - bitte
+      - keyword: Echt
+        synonyms:
+        - "au\xDFerhalb"
+        - echt
+        - "pers\xF6nlich"
+        - real
+        - wirklich
+      - keyword: Grund
+        synonyms:
+        - also
+        - darum
+        - demnach
+        - deshalb
+        - folglich
+        - somit
+        - trotzdem
+        - weshalb
+      - keyword: "H\xE4ufig"
+        synonyms:
+        - "h\xE4ufig"
+        - oft
+        - "regelm\xE4\xDFig"
+        - "t\xE4glich"
+      - keyword: Kausaladverb (folge)
+        synonyms:
+        - so
+      - keyword: Korrekt
+        synonyms:
+        - korrekt
+        - richtig
+      - keyword: Normal
+        synonyms:
+        - eigentlich
+        - normal
+        - "\xFCblich"
+        - "\xFCblicherweise"
+      - keyword: Ort
+        synonyms:
+        - "drau\xDFen"
+        - irgendwo
+        - wohin
+        - "\xFCberall"
+      - keyword: Ort (Follow Up)
+        synonyms:
+        - da
+        - dort
+      - keyword: Ort (hier)
+        synonyms:
+        - hier
+        - hierher
+        - hierhin
+      - keyword: Pronominal
+        synonyms:
+        - daran
+        - dazu
+        - dran
+        - hieran
+        - woran
+      - keyword: "Unterschiede (oder Erg\xE4nzungen)"
+        synonyms:
+        - ansonsten
+        - anstattdessen
+        - sonst
+        - stattdessen
+      - keyword: Virtuell
+        synonyms:
+        - digital
+        - im virtuellen
+        - online
+        - virtuell
+      - keyword: Zeit
+        synonyms:
+        - abends
+        - bald
+        - danach
+        - einmal
+        - "fr\xFCh"
+        - gestern
+        - immer
+        - letze woche
+        - mal
+        - mittags
+        - morgen
+        - morgens
+        - sofort
+        - zuvor
+        - zwischendurch
+      - keyword: Zeit (Auftreten)
+        synonyms:
+        - bevor
+        - davor
+        - "fr\xFCher"
+        - kurzem
+        - "k\xFCrzlich"
+        - vorher
+      - keyword: Zeit (Jetzt)
+        synonyms:
+        - aktuell
+        - aktueller
+        - gerade
+        - grade
+        - heut
+        - heute
+        - im moment
+        - in diesem moment
+        - jetzt
+        - momentan
+        - zurzeit
+      - keyword: "Zeit (fr\xFCher als erwartet)"
+        synonyms:
+        - bereits
+        - erst
+        - schon
+    - name: Akkusativ-Pronomen_Relativpronomen
+      id: 884322883038004
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Akkusativ-Pronomen
+        id: 1501746583978486
+      keywords:
+      - keyword: Akkusativpronomen 1. Person Plural
+        synonyms:
+        - uns
+      - keyword: Akkusativpronomen 1. Person Singular
+        synonyms:
+        - mich
+      - keyword: Akkusativpronomen 2. Person Plural
+        synonyms:
+        - euch
+      - keyword: Akkusativpronomen 2. Person Singular
+        synonyms:
+        - dich
+      - keyword: Akkusativpronomen 3. Person Singular/Plural
+        synonyms:
+        - ihn
+        - sie
+        - was
+        - welche
+        - welchen
+        - welches
+      - keyword: Reflexivpronomen
+        synonyms:
+        - sich
+    - name: Artikel
+      id: 1480328602749647
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Artikel
+        id: 339083968724164
+      keywords:
+      - keyword: Das
+        synonyms:
+        - das
+      - keyword: Der
+        synonyms:
+        - der
+      - keyword: Die
+        synonyms:
+        - die
+    - name: Dativ-Pronomen
+      id: 254293030627806
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Dativ-Pronomen_Relativpronomen
+        id: 754316673375668
+      keywords:
+      - keyword: Dativpronomen 1. Person Plural
+        synonyms:
+        - uns
+      - keyword: Dativpronomen 1. Person Singular
+        synonyms:
+        - mir
+      - keyword: Dativpronomen 2. Person Plural
+        synonyms:
+        - euch
+      - keyword: Dativpronomen 2. Person Singular
+        synonyms:
+        - dir
+      - keyword: Dativpronomen 3. Person Plural
+        synonyms:
+        - denen
+        - ihnen
+        - welchen
+      - keyword: Dativpronomen 3. Person Singular
+        synonyms:
+        - dem
+        - der
+        - ihm
+        - ihr
+        - welchem
+    - name: Demonstrativpronomen
+      id: 735973125242914
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Demonstrativpronomen
+        id: 348424937730653
+      keywords:
+      - keyword: Akkusativ
+        synonyms:
+        - den
+      - keyword: Dativ
+        synonyms:
+        - dem
+        - denen
+      - keyword: Dieser/Jener
+        synonyms:
+        - dasjenige
+        - dasselbe
+        - demjenigen
+        - demselben
+        - denjenigen
+        - denselben
+        - derjenige
+        - derjenigen
+        - derselbe
+        - derselben
+        - diejenige
+        - diejenigen
+        - diese
+        - dieselbe
+        - dieselben
+        - diesem
+        - diesen
+        - dieser
+        - dieses
+        - jene
+        - jenem
+        - jenen
+        - jener
+        - jenes
+      - keyword: Genetiv
+        synonyms:
+        - deren
+        - derer
+        - dessen
+      - keyword: Nominativ
+        synonyms:
+        - das
+        - der
+        - die
+    - name: Frage-Worte
+      id: 1079739376712081
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Frage-Worte-W
+        id: 1147308336655479
+      keywords:
+      - keyword: Wann
+        synonyms:
+        - wann
+      - keyword: Warum
+        synonyms:
+        - warum
+        - weshalb
+        - wieso
+      - keyword: Was
+        synonyms:
+        - was
+      - keyword: Welche
+        synonyms:
+        - welche
+        - welchem
+        - welchen
+        - welcher
+        - welches
+      - keyword: Wer
+        synonyms:
+        - wer
+      - keyword: Wessen
+        synonyms:
+        - wem
+        - wessen
+      - keyword: Wie
+        synonyms:
+        - auf welche art
+        - auf welche art und weise
+        - wie
+      - keyword: Wo
+        synonyms:
+        - wo
+        - wohin
+    - name: Inderfinitpronomen
+      id: 578810734385978
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Inderfinitpronomen
+        id: 1743315572760745
+      keywords:
+      - keyword: Alle
+        synonyms:
+        - alle
+        - allem
+        - allen
+        - aller
+        - alles
+      - keyword: Ein
+        synonyms:
+        - ein
+        - eine
+        - einem
+        - einen
+        - einer
+        - eines
+        - man
+      - keyword: Einige
+        synonyms:
+        - einige
+        - einigem
+        - einigen
+        - einiger
+        - einiges
+      - keyword: Etwas
+        synonyms:
+        - etwas
+        - irgendein
+        - irgendetwas
+        - irgendwas
+        - was
+      - keyword: Jede
+        synonyms:
+        - jede
+        - jedem
+        - jeden
+        - jeder
+        - jedes
+      - keyword: Jemand
+        synonyms:
+        - irgendjemand
+        - irgendjemandem
+        - irgendjemanden
+        - jemand
+        - jemandem
+        - jemanden
+      - keyword: Kein
+        synonyms:
+        - kein
+        - keine
+        - keinem
+        - keinen
+        - keiner
+        - keines
+      - keyword: Manche
+        synonyms:
+        - manche
+        - manchem
+        - manchen
+        - mancher
+        - manches
+      - keyword: Mehr
+        synonyms:
+        - mehr
+      - keyword: Mehrere
+        synonyms:
+        - mehrere
+        - mehrerem
+        - mehreren
+        - mehrerer
+        - mehreres
+      - keyword: Nichts
+        synonyms:
+        - nichts
+      - keyword: Niemand
+        synonyms:
+        - niemand
+        - niemandem
+        - niemanden
+      - keyword: Viele
+        synonyms:
+        - viel
+        - viele
+        - vielen
+      - keyword: Welche
+        synonyms:
+        - welche
+        - welchen
+        - welcher
+        - welches
+    - name: Konjunktionen
+      id: 234807229618487
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Konjunktionen
+        id: 294219100249688
+      keywords:
+      - keyword: Konjuktion
+        synonyms:
+        - aber
+        - als auch
+        - bevor
+        - damit
+        - dass
+        - entweder
+        - nicht nur
+        - noch
+        - oder
+        - sondern
+        - sondern auch
+        - sowohl
+        - und
+        - weder
+        - weil
+        - wenn
+        - zwar
+    - name: Modal-Partikel
+      id: 1304344580217517
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Partikel
+        id: 1083588052640277
+      keywords: []
+    - name: Personalpronomen
+      id: 181987571643125
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Personalpronomen
+        id: 1413589736243409
+      keywords:
+      - keyword: Personalpronomen 1. Person Plural
+        synonyms:
+        - uns
+        - wir
+      - keyword: Personalpronomen 1. Person Singular
+        synonyms:
+        - ich
+        - mir
+      - keyword: Personalpronomen 2. Person Plural
+        synonyms:
+        - euch
+        - ihr
+      - keyword: Personalpronomen 2. Person Singular
+        synonyms:
+        - dir
+        - du
+      - keyword: Personalpronomen 3. Person Singular/Plural
+        synonyms:
+        - er
+        - es
+        - sich
+        - sie
+    - name: Possessiv-Pronomen
+      id: 3538251893111087
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Possessiv-Pronomen
+        id: 1017309476389607
+      keywords:
+      - keyword: Possessivpronomen 1. Person Plural
+        synonyms:
+        - unser
+        - unsere
+        - unserer
+        - unseres
+      - keyword: Possessivpronomen 1. Person Singular
+        synonyms:
+        - mein
+        - meine
+        - meiner
+        - meins
+      - keyword: Possessivpronomen 2. Person Plural
+        synonyms:
+        - euer
+        - euere
+        - euerer
+        - eueres
+      - keyword: Possessivpronomen 2. Person Singular
+        synonyms:
+        - dein
+        - deine
+        - deinem
+        - deiner
+        - deins
+      - keyword: Possessivpronomen 3. Person Singular/Plural
+        synonyms:
+        - ihr
+        - ihre
+        - ihrer
+        - ihres
+        - ihrs
+        - sein
+        - seine
+        - seiner
+        - seins
+    - name: Praepositionen
+      id: 659852169354760
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Praepositionen
+        id: 1125258398455915
+      keywords:
+      - keyword: Beziehung
+        synonyms:
+        - anstelle
+        - anstelle von
+        - "f\xFCr"
+      - keyword: Kausal (Warum)
+        synonyms:
+        - aufgrund
+        - aufgrund von
+        - dank
+        - durch
+        - "gemae\xDF"
+        - "gem\xE4\xDF"
+        - trotz
+        - wegen
+      - keyword: Lokal (Wo)
+        synonyms:
+        - am
+        - auf
+        - "au\xDFerhalb"
+        - bei
+        - hinten
+        - im
+        - in
+        - unter
+        - von
+        - zu
+        - zum
+        - "\xFCber"
+      - keyword: Modal (Wie)
+        synonyms:
+        - aus
+        - "au\xDFer"
+        - gegen
+        - mit
+        - ohne
+        - statt
+        - wieder
+      - keyword: Temporal (Wann)
+        synonyms:
+        - ab
+        - bis
+        - nach
+        - seit
+        - vor
+        - waehrend
+        - "w\xE4hrend"
+    - name: Reflexiv-Pronomen
+      id: 3228954804076287
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Reflexiv-Pronomen
+        id: 357500406663804
+      keywords:
+      - keyword: Reflexivpronomen 1. Person Plural
+        synonyms:
+        - uns
+      - keyword: Reflexivpronomen 1. Person Singular
+        synonyms:
+        - mich
+      - keyword: Reflexivpronomen 2. Person Plural
+        synonyms:
+        - euch
+      - keyword: Reflexivpronomen 2. Person Singular
+        synonyms:
+        - dich
+      - keyword: Reflexivpronomen 3. Person Singular/Plural
+        synonyms:
+        - sich
+    - name: Subjekt
+      id: 634582852216427
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Subjekt
+        id: 1018029352801674
+      keywords:
+      - keyword: Abschied
+        synonyms:
+        - abschied
+      - keyword: Alkohol
+        synonyms:
+        - alkohol
+        - alkoholkonsum
+        - bier
+      - keyword: Beziehung
+        synonyms:
+        - beziehung
+        - beziehungen
+        - bindung
+        - "b\xFCndnis"
+        - verbindung
+      - keyword: Bezugsperson
+        synonyms:
+        - bezugsperson
+        - bezugspersonen
+      - keyword: Computer
+        synonyms:
+        - computer
+        - laptop
+        - pc
+      - keyword: Droge
+        synonyms:
+        - droge
+        - drogen
+        - rauschmittel
+      - keyword: Erfahrung
+        synonyms:
+        - erfahrung
+        - erfahrungen
+      - keyword: Freizeit
+        synonyms:
+        - freie zeit
+        - freien zeit
+        - freizeit
+      - keyword: Freund
+        synonyms:
+        - freund
+        - freunde
+        - freunden
+        - freundeskreis
+        - freundin
+        - freundinnen
+        - freundschaft
+        - freundschaften
+      - keyword: "Gef\xFChle"
+        synonyms:
+        - emotion
+        - emotionaler zustand
+        - emotionen
+        - empfindung
+        - empfindungen
+        - "gef\xFChl"
+        - "gef\xFChle"
+        - "gef\xFChlslage"
+        - stimmung
+        - stimmungen
+      - keyword: Grund
+        synonyms:
+        - gegebenheit
+        - grund
+        - umstand
+        - "umst\xE4nde"
+      - keyword: Hobby
+        synonyms:
+        - hobbies
+        - hobby
+        - interesse
+      - keyword: Konsole
+        synonyms:
+        - konsole
+        - nintendo
+        - playstation
+        - spielekonsole
+        - xbox
+      - keyword: Leben
+        synonyms:
+        - leben
+      - keyword: Leute
+        synonyms:
+        - leute
+        - mensch
+        - menschen
+        - person
+        - personen
+      - keyword: Mal
+        synonyms:
+        - einmal
+        - mal
+      - keyword: Medien
+        synonyms:
+        - medien
+        - medium
+      - keyword: Medienkonsum
+        synonyms:
+        - medienkonsum
+      - keyword: Medikament
+        synonyms:
+        - medikament
+        - medikamente
+        - tablette
+        - tabletten
+      - keyword: Moment
+        synonyms:
+        - augenblick
+        - augenblicke
+        - ereignis
+        - ereignisse
+        - moment
+        - momente
+        - situation
+        - situationen
+      - keyword: "Neuzug\xE4nge"
+        synonyms:
+        - neuzugang
+        - "neuzug\xE4nge"
+      - keyword: Smartphone
+        synonyms:
+        - handy
+        - smartphone
+        - tablet
+        - telefon
+      - keyword: Social Media
+        synonyms:
+        - discord
+        - facebook
+        - instagramm
+        - reddit
+        - social media
+        - tiktok
+        - twitter
+        - whatsapp
+        - youtube
+      - keyword: Soziales Umfeld
+        synonyms:
+        - soziales umfeld
+      - keyword: Spiele
+        synonyms:
+        - spiel
+        - spiele
+      - keyword: Substanz
+        synonyms:
+        - substanz
+        - substanzen
+      - keyword: Tage
+        synonyms:
+        - tag
+        - tage
+        - tagen
+      - keyword: Tod
+        synonyms:
+        - tod
+        - tode
+        - todesfall
+        - "todesf\xE4lle"
+      - keyword: Treffen
+        synonyms:
+        - treffen
+        - verabredung
+        - verabredungen
+      - keyword: Umgebung
+        synonyms:
+        - umfeld
+        - umgebung
+      - keyword: Verlust
+        synonyms:
+        - verlust
+        - verluste
+      - keyword: "Ver\xE4nderung"
+        synonyms:
+        - erneuerung
+        - erneuerungen
+        - neuerung
+        - neuerungen
+        - "ver\xE4nderung"
+        - "ver\xE4nderungen"
+        - "\xE4nderung"
+        - "\xE4nderungen"
+      - keyword: Video
+        synonyms:
+        - video
+        - videos
+      - keyword: Videospiele
+        synonyms:
+        - computerspiel
+        - computerspiele
+        - handyspiel
+        - handyspiele
+        - videospiel
+        - videospiele
+      - keyword: Virtuelle
+        synonyms:
+        - digitale
+        - internet
+        - netz
+        - virtuelle
+        - virtuellen
+      - keyword: Welt
+        synonyms:
+        - welt
+      - keyword: Wochen
+        synonyms:
+        - woche
+        - wochen
+      - keyword: Zeit
+        synonyms:
+        - zeit
+        - zeiten
+    - name: Verneinungspartikel
+      id: 1516999722465458
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Verneinungspartikel
+        id: 882529099790028
+      keywords:
+      - keyword: Kein
+        synonyms:
+        - kein
+        - keine
+        - keinen
+        - keines
+      - keyword: Nicht
+        synonyms:
+        - nicht
+      - keyword: Nie
+        synonyms:
+        - nie
+    - name: Zahlen
+      id: 3587666698145592
+      lookups:
+      - free-text
+      - keywords
+      roles:
+      - name: Zahlen
+        id: 664030182232693
+      keywords:
+      - keyword: Bruchzahlen
+        synonyms:
+        - drittel
+        - "f\xFCnftel"
+        - halb
+        - viertel
+      - keyword: Kardinalzahlen
+        synonyms:
+        - acht
+        - drei
+        - eins
+        - "f\xFCnf"
+        - neun
+        - sechs
+        - sieben
+        - vier
+        - vierzehn
+        - zehn
+        - zwei
+      - keyword: Ordinalzahlen
+        synonyms:
+        - dritte
+        - erste
+        - "f\xFCnfte"
+        - vierte
+        - zweite
+    traits: []
+    versionTags: []
+    voices:
+    - name: wit/Rebecca
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Charlie
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - fast
+      - projected
+    - name: wit/Cooper
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Vampire
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Prospector
+      locale: en_US
+      gender: male
+      styles:
+      - default
+    - name: wit/Cody
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Remi
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Cam
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Connor
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Railey
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Cael
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Carl
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Rubie
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Overconfident
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Disaffected
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Hollywood
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Trendy
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Cartoon Baby
+      locale: en_US
+      gender: nonbinary
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Surfer
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Southern Accent
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Kenyan Accent
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Cartoon Kid
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Cartoon Villain
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Rosie
+      locale: en_CA
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Colin
+      locale: en_CA
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Pirate
+      locale: en_GB
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/British Butler
+      locale: en_GB
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Whimsical
+      locale: en_GB
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Wizard
+      locale: en_GB
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit/Cockney Accent
+      locale: en_GB
+      gender: nonbinary
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+  _configData: []
+  _configurationId: 6ce3ed00-bb48-455b-944c-6624a43b9c1a
+  timeoutMS: 10000
+  endpointConfiguration:
+    _uriScheme: 
+    _authority: 
+    _port: 0
+    _witApiVersion: 
+    _message: 
+    _speech: 
+    _dictation: 
+    _synthesize: 
+    _event: 
+    _converse: 
+  isDemoOnly: 0
+  useConduit: 0
+  _manifestLocalPath: ConduitManifest-9ce62f1f-b213-4d3e-ab1e-abfc4639a798.json
+  excludedAssemblies:
+  - Oculus.Voice.Demo, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - Meta.WitAi.Samples, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  relaxedResolution: 0
