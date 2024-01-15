@@ -1835,8 +1835,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   trustBar: {fileID: 163959766}
-  maxTrust: 600
-  heavyThreshhold: 70
+  maxTrust: 740
+  heavyThreshhold: 150
   _audioSource: {fileID: 733244965}
   _lisaGameOver: {fileID: 8300000, guid: 761b32c6f9157b2409ca24318825c228, type: 3}
 --- !u!114 &451502144
@@ -1852,7 +1852,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   progressionBar: {fileID: 767212674}
-  maxProgress: 100
+  maxProgress: 590
+  _trustBarManager: {fileID: 0}
 --- !u!114 &451502145
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1896,6 +1897,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cd: {fileID: 451502140}
+  _picture: []
+  _forwardButton: {fileID: 0}
+  _backwardsButton: {fileID: 0}
+  _bossChoiceCanvas: {fileID: 0}
+  _questionCanvas: {fileID: 0}
 --- !u!114 &451502148
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2923,7 +2929,7 @@ PrefabInstance:
       objectReference: {fileID: 666876345}
     - target: {fileID: 6544960728561319809, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.411
+      value: 0.439
       objectReference: {fileID: 0}
     - target: {fileID: 6544960728561319809, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2931,7 +2937,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6544960728561319809, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.543
+      value: -0.515
       objectReference: {fileID: 0}
     - target: {fileID: 6544960728561319809, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2980,6 +2986,18 @@ PrefabInstance:
     - target: {fileID: 7664255585881638279, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
       propertyPath: m_Color.r
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7793042133574125917, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7793042133574125917, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -159
+      objectReference: {fileID: 0}
+    - target: {fileID: 7793042133574125917, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 7872851414735581726, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
       propertyPath: m_AnchorMax.x
