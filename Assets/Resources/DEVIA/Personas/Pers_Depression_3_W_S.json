@@ -52,7 +52,7 @@
                     "intention": "new_friends",
                     "soundName": "lisa_new_friends",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 2
                 }
             ]
         },
@@ -86,21 +86,21 @@
             "questions": [
 				{
                     "intention": "losing_someone_important",
-                    "soundName": "lisa_drinking_alcohol",
+                    "soundName": "lisa_losing_someone_important",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 1
                 },
 				{
                     "intention": "special_event",
                     "soundName": "lisa_special_event",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "H",
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "family_suicide_history",
                     "soundName": "lisa_family_suicide_history",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 1
                 },
 				{
                     "intention": "contextual_factors",
@@ -118,20 +118,20 @@
 				{
                     "intention": "mood_influence",
                     "soundName": "lisa_mood_influence",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "H",
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "mood_impact",
                     "soundName": "lisa_mood_impact",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "H",
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "need_help",
                     "soundName": "lisa_need_help",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "MH",
+                    "wrongFacialExpression": 2
                 }
             ]
         },
@@ -196,26 +196,26 @@
 				{
                     "intention": "inhibited_thoughts",
                     "soundName": "lisa_inhibited_thoughts",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "MH",
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "brooding_thoughts",
                     "soundName": "lisa_brooding_thoughts",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "H",
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "crowded_thoughts",
                     "soundName": "lisa_crowded_thoughts",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "H",
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "interrupted_thoughts",
                     "soundName": "lisa_interrupted_thoughts",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "H",
+                    "wrongFacialExpression": 2
                 }
             ]
         },
@@ -226,32 +226,32 @@
 				{
                     "intention": "mistrust",
                     "soundName": "lisa_mistrust",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "H",
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "hypochondria",
                     "soundName": "lisa_hypochondria",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "MH",
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "phobia",
                     "soundName": "lisa_phobia",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "H",
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "compulsive_thoughts",
                     "soundName": "lisa_compulsive_thoughts",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 1
                 },
 				{
                     "intention": "compulsive_acts",
                     "soundName": "lisa_compulsive_acts",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 1
                 }
             ]
         },
@@ -263,7 +263,7 @@
                     "intention": "delusional_self_relation",
                     "soundName": "lisa_delusional_self_relation",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 1
                 },
 				{
                     "intention": "bizarre_mania",
@@ -274,8 +274,8 @@
 				{
                     "intention": "delusion_of_harm_1",
                     "soundName": "lisa_delusion_of_harm_1",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "MH",
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "delusion_of_harm_2",
@@ -304,14 +304,14 @@
 				{
                     "intention": "derealisation",
                     "soundName": "lisa_derealisation",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "MH",
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "depersonalisation",
                     "soundName": "lisa_depersonalisation",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "H",
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "thought_diffusion",
@@ -352,8 +352,8 @@
                 {
                     "intention": "mood_swings",
                     "soundName": "lisa_mood_swings",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "MH",
+                    "wrongFacialExpression": 2
                 }
             ]
         },
@@ -364,20 +364,20 @@
 				{
                     "intention": "lacking_drive",
                     "soundName": "lisa_lacking_drive",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "H",
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "increased_drive",
                     "soundName": "lisa_increased_drive",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "restless",
                     "soundName": "lisa_restless",
                     "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 2
                 }
             ]
         },
@@ -418,8 +418,8 @@
 				{
                     "intention": "circadian_rhythm",
                     "soundName": "lisa_circadian_rhythm",
-                    "severity": "NH",
-                    "wrongFacialExpression": 0
+                    "severity": "H",
+                    "wrongFacialExpression": 2
                 }
             ]
         },
@@ -431,25 +431,25 @@
                     "intention": "urge_to_suicide",
                     "soundName": "lisa_urge_to_suicide",
                     "severity": "H",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "planning_suicide",
                     "soundName": "lisa_planning_suicide",
                     "severity": "H",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "attempting_suicide",
                     "soundName": "lisa_attempting_suicide",
                     "severity": "H",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 2
                 },
 				{
                     "intention": "self_harm",
                     "soundName": "lisa_self_harm",
                     "severity": "H",
-                    "wrongFacialExpression": 0
+                    "wrongFacialExpression": 2
                 }
             ]
         }
