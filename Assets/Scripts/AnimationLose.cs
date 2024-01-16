@@ -40,7 +40,7 @@ public class AnimationLose : MonoBehaviour
             {
                 _audioHasFinished = true;
                 _animationDocLose.SetTrigger("Idle");
-                _buttonUI.SetActive(true);
+                //_buttonUI.SetActive(true);
             }
         }
 

@@ -6,10 +6,13 @@ public class AnimationDoc : MonoBehaviour
 {
     private Animator _animationDocPreBoss;
     [SerializeField] private AudioSource _prebossaudio;
+    [SerializeField] private GameObject _canvas;
+    [SerializeField] private TriggerEnd _triggerEnd;
     private bool _talkMovement = false;
     private bool _audioHasFinished = false;
     [SerializeField] private SkinnedMeshRenderer _professorMesh;
     private float _runforthislong = 3.5f;
+    private bool _startedEnd = false;
 
     void Start()
     {
@@ -39,12 +42,10 @@ public class AnimationDoc : MonoBehaviour
                 _animationDocPreBoss.SetTrigger("Running");
                 StartCoroutine(StartRunning());
             }
-            if (!_prebossaudio.isPlaying)
+            if (!_prebossaudio.isPlaying && !_startedEnd)
             {
-                if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/BossStage").isLoaded)
-                {
-                    UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/BossStage");
-                }
+                _startedEnd = true;
+                _triggerEnd.triggerEnd();
             }
             if (_talkMovement == false && _audioHasFinished == false)
             {
@@ -53,6 +54,8 @@ public class AnimationDoc : MonoBehaviour
 
         }
     }
+
+
 
     private IEnumerator StartRunning() {
         while (_runforthislong >= 0f)

@@ -45,7 +45,7 @@ public class AnimatorCelebration : MonoBehaviour
             {
                 _audioHasFinished = true;
                 _animationDocCelebration.SetTrigger("Idle");
-                _buttonUI.SetActive(true);
+                //_buttonUI.SetActive(true);
             }
         }
         

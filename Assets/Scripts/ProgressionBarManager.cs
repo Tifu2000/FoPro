@@ -14,22 +14,31 @@ public class ProgressionBarManager : MonoBehaviour
   private float currentProgress { get => progressionBar.value;
         set {
             if (progressionBar.value == maxProgress){
-                PlayerStats._currentTrust = _trustBarManager.currentTrust;
-                Debug.Log("Time for Boss fight >:)");
-                if (PlayerStats._bossChoice == true)
-                {
-                    //UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Boss oder wie das heißt");
-                }
-                else
-                {
-                   //UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Score Screen? oder so Ähnlich soll auch nach Bossfight kommen");
-                }
+                triggerEnd();
             }
             else{
                 progressionBar.value = value;
             } 
         }
   }
+
+    public void triggerearlyEnd() {
+        PlayerStats._currentTrust = 500f;
+        UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/PreFightScene");
+    }
+
+    public void triggerEnd() {
+        PlayerStats._currentTrust = _trustBarManager.currentTrust;
+        Debug.Log("Time for Boss fight >:)");
+        if (PlayerStats._bossChoice == true)
+        {
+            UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/PreFightScene");
+        }
+        else
+        {
+            UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/GewinnSzeneNoBoss");
+        }
+    }
   //Subscribed to Event OnQuestionAsked if invoked should addProgress
   void Start() {
 
