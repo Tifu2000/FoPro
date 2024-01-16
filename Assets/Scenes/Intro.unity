@@ -2383,13 +2383,33 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 527419006427313432, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2370642114300628019, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -342
+      objectReference: {fileID: 0}
+    - target: {fileID: 2460085285782999580, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -342
+      objectReference: {fileID: 0}
+    - target: {fileID: 2867422895060684766, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -342
+      objectReference: {fileID: 0}
     - target: {fileID: 2970135155801151184, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
       propertyPath: m_Name
       value: QuestionCanvas
       objectReference: {fileID: 0}
     - target: {fileID: 2970135155801151184, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3508597867727885136, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -342
       objectReference: {fileID: 0}
     - target: {fileID: 3724970017053207667, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -2403,13 +2423,45 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: 7b5593cd6d982bd428b199f822b4ce87, type: 3}
+    - target: {fileID: 3852724481920399469, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -342
+      objectReference: {fileID: 0}
+    - target: {fileID: 3926824494892692705, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -111.93265
+      objectReference: {fileID: 0}
+    - target: {fileID: 4195486545539306980, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4297040776620481441, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -111.93265
+      objectReference: {fileID: 0}
+    - target: {fileID: 4580821899268155780, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -111.93265
+      objectReference: {fileID: 0}
     - target: {fileID: 5177205490716690643, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5715294211694641230, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -111.93265
+      objectReference: {fileID: 0}
+    - target: {fileID: 6981120460596771607, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -111.93265
+      objectReference: {fileID: 0}
     - target: {fileID: 7068593660426577083, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
       propertyPath: _minThresholds.Enabled
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7207897173510279393, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -111.93265
       objectReference: {fileID: 0}
     - target: {fileID: 7654087102226919066, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2482,6 +2534,10 @@ PrefabInstance:
     - target: {fileID: 8803647351363427869, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: SceneManagerIntroBoss, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8853782788197245288, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -342
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:

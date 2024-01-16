@@ -80,9 +80,12 @@ public class SceneManagerIntroBoss : MonoBehaviour
             _picture[_index + 1].gameObject.SetActive(false);
             _index += 2;
             _picture[_index].gameObject.SetActive(true);
-            _picture[_index + 1].gameObject.SetActive(true);
+            if (_index < 16) {
+                _picture[_index + 1].gameObject.SetActive(true);
+            }
+            
         }
-        if (_index == _picture.Count-2)
+        if (_index == _picture.Count-1)
         {
             _forwardButton.SetActive(false);
         }
@@ -98,7 +101,12 @@ public class SceneManagerIntroBoss : MonoBehaviour
                 _forwardButton.SetActive(true);
             }
             _picture[_index].gameObject.SetActive(false);
-            _picture[_index + 1].gameObject.SetActive(false);
+            if(_index < 16)
+            {
+
+                _picture[_index + 1].gameObject.SetActive(false);
+            }
+            
             _index -= 2;
             _picture[_index].gameObject.SetActive(true);
             _picture[_index + 1].gameObject.SetActive(true);
