@@ -36,9 +36,9 @@ public class AnimationDoc : MonoBehaviour
             }
             if (!_prebossaudio.isPlaying)
             {
-                if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/Main").isLoaded)
+                if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/BossStage").isLoaded)
                 {
-                    UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Main");
+                    UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/BossStage");
                 }
             }
 
