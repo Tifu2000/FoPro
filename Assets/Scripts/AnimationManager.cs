@@ -90,7 +90,6 @@ public class AnimationManager : MonoBehaviour
     }
 
     public void EnableCanvas() {
-        Debug.Log("In Enable Canvas!");
         _canvas.SetActive(true);
         _animator.enabled = false;
         _isTalking = false;
@@ -98,7 +97,7 @@ public class AnimationManager : MonoBehaviour
     }
 
     private void enableSmileys() {
-        coroutine = PlayNextAnimation("ArmGesture");
+        coroutine = PlayNextAnimation("Arm");
         StartCoroutine(coroutine);
         _smileys.SetActive(true);
         _isTalking = false;
@@ -118,7 +117,7 @@ public class AnimationManager : MonoBehaviour
     {
         _fortschritt = true;
         _fortschritt2 = true;
-        coroutine = PlayNextAnimation("ArmGesture");
+        coroutine = PlayNextAnimation("Arm");
         StartCoroutine(coroutine);
         _tablet.SetActive(true);
         _trustBar.SetActive(true);
@@ -128,7 +127,7 @@ public class AnimationManager : MonoBehaviour
     public void GestureAnimation()
     {
         _end = true;
-        coroutine = PlayNextAnimation("ArmGesture");
+        coroutine = PlayNextAnimation("Arm");
         if (this != null)
         {
             StartCoroutine(coroutine);
@@ -140,7 +139,7 @@ public class AnimationManager : MonoBehaviour
 
     public void PointAnimation()
     {
-        coroutine = PlayNextAnimation("PointGesture");
+        coroutine = PlayNextAnimation("Point");
         StartCoroutine(coroutine);
     }
 
@@ -148,7 +147,7 @@ public class AnimationManager : MonoBehaviour
     {
         Debug.Log("Continue Animation");
         disableTablet();
-        _animator.Play("BasicMotions@Talk01");
+        _animator.SetTrigger("Talk");
         if (_fortschritt)
         {
             _fortschritt = false;
@@ -163,13 +162,15 @@ public class AnimationManager : MonoBehaviour
             _end = false;
             OnEndStarted?.Invoke();
         }
-        else { _animator.Play("BasicMotions@Idle02 0"); }
+        else {
+            Debug.Log("Jetzt sollte er idlen.");
+            _animator.SetTrigger("Idle"); }
     }
 
-    IEnumerator PlayNextAnimation(String _animationClip)
+    IEnumerator PlayNextAnimation(String _trigger)
     {
         _animator.enabled = true;
-        _animator.Play(_animationClip);
+        _animator.SetTrigger(_trigger);
         yield return new WaitForSeconds(6f);
         ContinueAnimation();
     }
