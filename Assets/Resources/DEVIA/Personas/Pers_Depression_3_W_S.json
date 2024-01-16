@@ -1,0 +1,459 @@
+{
+    "name": "LisaVer2.0",
+    "categories": [
+		{
+            "name": "Begrüßung und Gefühlslage",
+			"imageName": "Feelings",
+            "questions": [
+				{
+                    "intention": "how_are_you_feeling",
+                    "soundName": "lisa_how_are_you_feeling",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "elaborate_about_feelings",
+                    "soundName": "lisa_elaborate_about_feelings",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "how_long_feeling",
+                    "soundName": "lisa_how_long_feeling",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+
+                }
+            ]
+        },
+		{
+            "name": "Freizeit & Sozialverhalten",
+			"imageName": "Friends4",
+            "questions": [
+				{
+                    "intention": "interest",
+                    "soundName": "lisa_interest",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "friends_circle",
+                    "soundName": "lisa_friends_circle",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "friends_type",
+                    "soundName": "lisa_friends_type",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "new_friends",
+                    "soundName": "lisa_new_friends",
+                    "severity": "NH",
+                    "wrongFacialExpression": 2
+                }
+            ]
+        },
+		{
+            "name": "Gewohnheiten & Konsumverhalten",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "drinking_alcohol",
+                    "soundName": "lisa_drinking_alcohol",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "taking_drugs",
+                    "soundName": "lisa_taking_drugs",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "media_usage",
+                    "soundName": "lisa_media_usage",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                }
+            ]
+        },
+		{
+            "name": "Auslöser",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "losing_someone_important",
+                    "soundName": "lisa_losing_someone_important",
+                    "severity": "NH",
+                    "wrongFacialExpression": 1
+                },
+				{
+                    "intention": "special_event",
+                    "soundName": "lisa_special_event",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "family_suicide_history",
+                    "soundName": "lisa_family_suicide_history",
+                    "severity": "NH",
+                    "wrongFacialExpression": 1
+                },
+				{
+                    "intention": "contextual_factors",
+                    "soundName": "lisa_contextual_factors",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                }
+				
+            ]
+        },
+		{
+            "name": "Auswirkungen (Leidensdruck) & Hilfsbedarf",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "mood_influence",
+                    "soundName": "lisa_mood_influence",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "mood_impact",
+                    "soundName": "lisa_mood_impact",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "need_help",
+                    "soundName": "lisa_need_help",
+                    "severity": "MH",
+                    "wrongFacialExpression": 2
+                }
+            ]
+        },
+		{
+            "name": "Orientierungsstörung",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "time_orientation",
+                    "soundName": "lisa_time_orientation",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "location_orientation",
+                    "soundName": "lisa_location_orientation",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "name_orientation",
+                    "soundName": "lisa_name_orientation",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "address_orientation",
+                    "soundName": "lisa_address_orientation",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                }
+            ]
+        },
+		{
+            "name": "Aufmerksamkeits- und Gedächtnisstörungen",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "concentration",
+                    "soundName": "lisa_concentration",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "memorization_issues",
+                    "soundName": "lisa_memorization_issues",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "memory_performance",
+                    "soundName": "lisa_memory_performance",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                }
+            ]
+        },
+		{
+            "name": "Formale Denkstörung",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "inhibited_thoughts",
+                    "soundName": "lisa_inhibited_thoughts",
+                    "severity": "MH",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "brooding_thoughts",
+                    "soundName": "lisa_brooding_thoughts",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "crowded_thoughts",
+                    "soundName": "lisa_crowded_thoughts",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "interrupted_thoughts",
+                    "soundName": "lisa_interrupted_thoughts",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                }
+            ]
+        },
+		{
+            "name": "Befürchtungen und Zwänge",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "mistrust",
+                    "soundName": "lisa_mistrust",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "hypochondria",
+                    "soundName": "lisa_hypochondria",
+                    "severity": "MH",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "phobia",
+                    "soundName": "lisa_phobia",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "compulsive_thoughts",
+                    "soundName": "lisa_compulsive_thoughts",
+                    "severity": "NH",
+                    "wrongFacialExpression": 1
+                },
+				{
+                    "intention": "compulsive_acts",
+                    "soundName": "lisa_compulsive_acts",
+                    "severity": "NH",
+                    "wrongFacialExpression": 1
+                }
+            ]
+        },
+		{
+            "name": "Wahn (inhaltliche Denkstörung)",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "delusional_self_relation",
+                    "soundName": "lisa_delusional_self_relation",
+                    "severity": "NH",
+                    "wrongFacialExpression": 1
+                },
+				{
+                    "intention": "bizarre_mania",
+                    "soundName": "lisa_bizarre_mania",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "delusion_of_harm_1",
+                    "soundName": "lisa_delusion_of_harm_1",
+                    "severity": "MH",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "delusion_of_harm_2",
+                    "soundName": "lisa_delusion_of_harm_2",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                }
+            ]
+        },
+		{
+            "name": "Sinnestäuschungen",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "hallucinate",
+                    "soundName": "lisa_hallucinate",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                }
+            ]
+        },
+		{
+            "name": "Ich-Störung",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "derealisation",
+                    "soundName": "lisa_derealisation",
+                    "severity": "MH",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "depersonalisation",
+                    "soundName": "lisa_depersonalisation",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "thought_diffusion",
+                    "soundName": "lisa_thought_diffusion",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "thought_withdrawal",
+                    "soundName": "lisa_thought_withdrawal",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "thought_insertion",
+                    "soundName": "lisa_thought_insertion",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "action_manipulation",
+                    "soundName": "lisa_action_manipulation",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                }
+            ]
+        },
+		{
+            "name": "Störungen der Affektivität",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "aggressiveness",
+                    "soundName": "lisa_aggressiveness",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+                {
+                    "intention": "mood_swings",
+                    "soundName": "lisa_mood_swings",
+                    "severity": "MH",
+                    "wrongFacialExpression": 2
+                }
+            ]
+        },
+		{
+            "name": "Antriebs- und psychosomatische Störungen",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "lacking_drive",
+                    "soundName": "lisa_lacking_drive",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "increased_drive",
+                    "soundName": "lisa_increased_drive",
+                    "severity": "NH",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "restless",
+                    "soundName": "lisa_restless",
+                    "severity": "NH",
+                    "wrongFacialExpression": 2
+                }
+            ]
+        },
+		{
+            "name": "Somatischer Befund",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "eating_situation",
+                    "soundName": "lisa_eating_situation",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "difficult_to_sleep",
+                    "soundName": "lisa_difficult_to_sleep",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "feeling_sick",
+                    "soundName": "lisa_feeling_sick",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                },
+				{
+                    "intention": "medication",
+                    "soundName": "lisa_medication",
+                    "severity": "NH",
+                    "wrongFacialExpression": 0
+                }
+            ]
+        },
+		{
+            "name": "Circadiane Besonderheiten",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "circadian_rhythm",
+                    "soundName": "lisa_circadian_rhythm",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                }
+            ]
+        },
+		{
+            "name": "Selbstverletzung & Suizid",
+			"imageName": "Ill1_red",
+            "questions": [
+				{
+                    "intention": "urge_to_suicide",
+                    "soundName": "lisa_urge_to_suicide",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "planning_suicide",
+                    "soundName": "lisa_planning_suicide",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "attempting_suicide",
+                    "soundName": "lisa_attempting_suicide",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                },
+				{
+                    "intention": "self_harm",
+                    "soundName": "lisa_self_harm",
+                    "severity": "H",
+                    "wrongFacialExpression": 2
+                }
+            ]
+        }
+		
+		
+    ]
+}

@@ -2305,7 +2305,7 @@ MonoBehaviour:
     traits: []
     versionTags: []
     voices:
-    - name: Rebecca
+    - name: wit$Rebecca
       locale: en_US
       gender: female
       styles:
@@ -2314,7 +2314,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Charlie
+    - name: wit$Charlie
       locale: en_US
       gender: male
       styles:
@@ -2322,16 +2322,7 @@ MonoBehaviour:
       - soft
       - fast
       - projected
-    - name: Cooper
-      locale: en_US
-      gender: male
-      styles:
-      - default
-      - soft
-      - formal
-      - fast
-      - projected
-    - name: Vampire
+    - name: wit$Cooper
       locale: en_US
       gender: male
       styles:
@@ -2340,12 +2331,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Prospector
-      locale: en_US
-      gender: male
-      styles:
-      - default
-    - name: Cody
+    - name: wit$Vampire
       locale: en_US
       gender: male
       styles:
@@ -2354,7 +2340,21 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Remi
+    - name: wit$Prospector
+      locale: en_US
+      gender: male
+      styles:
+      - default
+    - name: wit$Cody
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit$Remi
       locale: en_US
       gender: female
       styles:
@@ -2363,7 +2363,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Cam
+    - name: wit$Cam
       locale: en_US
       gender: male
       styles:
@@ -2372,7 +2372,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Connor
+    - name: wit$Connor
       locale: en_US
       gender: male
       styles:
@@ -2381,7 +2381,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Railey
+    - name: wit$Railey
       locale: en_US
       gender: female
       styles:
@@ -2390,7 +2390,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Cael
+    - name: wit$Cael
       locale: en_US
       gender: male
       styles:
@@ -2399,7 +2399,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Carl
+    - name: wit$Carl
       locale: en_US
       gender: male
       styles:
@@ -2408,7 +2408,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Rubie
+    - name: wit$Rubie
       locale: en_US
       gender: female
       styles:
@@ -2417,7 +2417,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Overconfident
+    - name: wit$Overconfident
       locale: en_US
       gender: male
       styles:
@@ -2426,7 +2426,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Disaffected
+    - name: wit$Disaffected
       locale: en_US
       gender: female
       styles:
@@ -2435,7 +2435,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Hollywood
+    - name: wit$Hollywood
       locale: en_US
       gender: female
       styles:
@@ -2444,7 +2444,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Trendy
+    - name: wit$Trendy
       locale: en_US
       gender: female
       styles:
@@ -2453,7 +2453,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Cartoon Baby
+    - name: wit$Cartoon Baby
       locale: en_US
       gender: nonbinary
       styles:
@@ -2462,7 +2462,52 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Rosie
+    - name: wit$Surfer
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit$Southern Accent
+      locale: en_US
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit$Kenyan Accent
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit$Cartoon Kid
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit$Cartoon Villain
+      locale: en_US
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit$Rosie
       locale: en_CA
       gender: female
       styles:
@@ -2471,7 +2516,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Colin
+    - name: wit$Colin
       locale: en_CA
       gender: male
       styles:
@@ -2480,7 +2525,7 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: Pirate
+    - name: wit$Pirate
       locale: en_GB
       gender: male
       styles:
@@ -2489,9 +2534,36 @@ MonoBehaviour:
       - formal
       - fast
       - projected
-    - name: British Butler
+    - name: wit$British Butler
       locale: en_GB
       gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit$Whimsical
+      locale: en_GB
+      gender: female
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit$Wizard
+      locale: en_GB
+      gender: male
+      styles:
+      - default
+      - soft
+      - formal
+      - fast
+      - projected
+    - name: wit$Cockney Accent
+      locale: en_GB
+      gender: nonbinary
       styles:
       - default
       - soft
