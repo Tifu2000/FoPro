@@ -6,7 +6,11 @@ public class AnimationDoc : MonoBehaviour
 {
     private Animator _animationDocPreBoss;
     [SerializeField] private AudioSource _prebossaudio;
-    
+    private bool _talkMovement = false;
+    private bool _audioHasFinished = false;
+    [SerializeField] private SkinnedMeshRenderer _professorMesh;
+    private float _runforthislong = 3.5f;
+
     void Start()
     {
         _animationDocPreBoss = GetComponent<Animator>();
@@ -31,8 +35,9 @@ public class AnimationDoc : MonoBehaviour
             }
             if (_prebossaudio.isPlaying && Mathf.Abs(_prebossaudio.time - 16.0f) < timeTolerance)
             {
-                transform.rotation = Quaternion.Euler(0f, -90f, 0f);
+                transform.rotation = Quaternion.Euler(90f,-90f, 0f);
                 _animationDocPreBoss.SetTrigger("Running");
+                StartCoroutine(StartRunning());
             }
             if (!_prebossaudio.isPlaying)
             {
@@ -41,8 +46,39 @@ public class AnimationDoc : MonoBehaviour
                     UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/BossStage");
                 }
             }
+            if (_talkMovement == false && _audioHasFinished == false)
+            {
+                StartCoroutine(MouthMovement());
+            }
 
         }
+    }
+
+    private IEnumerator StartRunning() {
+        while (_runforthislong >= 0f)
+        {
+            transform.position += new Vector3(-0.5f, 0, 0);
+            _runforthislong -= 0.1f;
+            yield return new WaitForSeconds(0.1f);
+        }
+    }
+    private IEnumerator MouthMovement()
+    {
+        _talkMovement = true;
+        // Gradually open the mouth
+        for (float i = 0.0f; i <= 100f; i += 50f)
+        {
+            _professorMesh.SetBlendShapeWeight(0, i);
+            yield return new WaitForSeconds(0.1f);
+        }
+
+        // Slowly close the mouth
+        for (float i = 100f; i >= 0f; i -= 50f)
+        {
+            _professorMesh.SetBlendShapeWeight(0, i);
+            yield return new WaitForSeconds(0.1f);
+        }
+        _talkMovement = false;
     }
 }
 

@@ -10198,6 +10198,10 @@ PrefabInstance:
       propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: 2100000, guid: 0e12cef119a78604bbc54e4efb7e70b6, type: 2}
+    - target: {fileID: 7481663893424255120, guid: 918f0d0ad5106f947a5fc67cc66bb8b0, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 0d03de5ae8475a849be087e6b06e582a, type: 2}
     - target: {fileID: 7781408573262883544, guid: 918f0d0ad5106f947a5fc67cc66bb8b0, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
