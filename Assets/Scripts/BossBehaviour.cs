@@ -13,6 +13,7 @@ public class BossBehaviour : MonoBehaviour
     [SerializeField] float _maxProjectileTimer;
     [SerializeField] GameObject _projectile;
     private Animator _batAnimator;
+    [SerializeField] AudioClip _spitting;
     private void Start()
     {
         _batAnimator = GetComponent<Animator>();
@@ -35,6 +36,7 @@ public class BossBehaviour : MonoBehaviour
             }
             _currentProjectileTimer += Time.fixedDeltaTime;
         }
+
     }
 
     private IEnumerator doAttack() {
@@ -50,6 +52,8 @@ public class BossBehaviour : MonoBehaviour
 
     private void spawnProjectile() {
         Instantiate(_projectile, transform.position, Quaternion.identity);
+        GetComponent<AudioSource>().clip = _spitting;
+        GetComponent<AudioSource>().Play();
     }
 
     public void reduceHealth() {
