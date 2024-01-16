@@ -1294,7 +1294,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 657719445}
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0.0000012516972}
-  m_LocalPosition: {x: 0, y: 0, z: -238.6}
+  m_LocalPosition: {x: 0, y: 0, z: 0.3068644}
   m_LocalScale: {x: 0.99162084, y: 0.99162084, z: 0.99162084}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -2395,6 +2395,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -342
       objectReference: {fileID: 0}
+    - target: {fileID: 2787274476583711636, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.3068644
+      objectReference: {fileID: 0}
     - target: {fileID: 2867422895060684766, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -342
@@ -2405,7 +2409,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2970135155801151184, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3508597867727885136, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -2450,6 +2454,10 @@ PrefabInstance:
     - target: {fileID: 5715294211694641230, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -111.93265
+      objectReference: {fileID: 0}
+    - target: {fileID: 6210094812028519957, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.3068644
       objectReference: {fileID: 0}
     - target: {fileID: 6981120460596771607, guid: c84f829d9767cf048888f01564ccd37a, type: 3}
       propertyPath: m_AnchoredPosition.y
