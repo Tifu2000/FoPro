@@ -43,12 +43,14 @@ public class TrustBarManager : MonoBehaviour
 
     private IEnumerator gameOverDialog()
     {
+        yield return new WaitForSeconds(0.1f);
+        _audioSource.Pause();
         _audioSource.clip = _lisaGameOver;
         _audioSource.Play();
         yield return new WaitForSecondsRealtime(6f);
-        if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/Game Over").isLoaded)
+        if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/VerlierSzene").isLoaded)
         {
-            UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Game Over");
+            UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/VerlierSzene");
         }
     }
 

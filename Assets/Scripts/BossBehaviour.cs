@@ -26,6 +26,9 @@ public class BossBehaviour : MonoBehaviour
     }
     private void FixedUpdate()
     {
+        if (Input.GetKeyDown("space")) {
+            reduceHealth();
+        }
         if (_isAlive)
         {
             movement();
@@ -60,11 +63,16 @@ public class BossBehaviour : MonoBehaviour
         _bossHealth -= _playerDamage;
         _bossHealthBar.UpdateHealthBar(_bossHealth);
         if (_bossHealth <= 0) {
-            playerWin();
+            StartCoroutine(playerWin());
         }
     }
-    private void playerWin() {
+    private IEnumerator playerWin() {
         _isAlive = false;
         _batAnimator.SetTrigger("die");
+        yield return new WaitForSeconds(3.5f);
+        if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/GewinnSzene").isLoaded)
+        {
+            UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/GewinnSzene");
+        }
     }
 }

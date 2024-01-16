@@ -25,14 +25,15 @@ public class FightManager : MonoBehaviour
         _playerHealth -= 1;
         _playerHealthBar.UpdateHealthBar(_playerHealth);
         if (_playerHealth <= 0) {
-            triggerGameOver();
+            StartCoroutine(triggerGameOver());
         }
     }
 
-    private void triggerGameOver() {
-        if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/Game Over").isLoaded)
+    private IEnumerator triggerGameOver() {
+        yield return new WaitForSeconds(3.5f);
+        if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/VerlierSzene").isLoaded)
         {
-            UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Game Over");
+            UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/VerlierSzene");
         }
     }
 }

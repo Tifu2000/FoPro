@@ -33,7 +33,7 @@ public class ProjectileBehaviour : MonoBehaviour
     {
         if (!_wasRedirected)
         {
-            transform.position = Vector3.MoveTowards(transform.position, _player.position, 4 * Time.deltaTime);
+            transform.position = Vector3.MoveTowards(transform.position, _player.position, 6 * Time.deltaTime);
         }
         else {
             transform.position = Vector3.MoveTowards(transform.position, _boss.transform.position, 6 * Time.deltaTime);
