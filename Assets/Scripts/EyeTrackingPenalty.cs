@@ -24,6 +24,7 @@ public class EyeTrackingPenalty : MonoBehaviour
         while (_lisa.isPlaying) {
             if (_eyeTracking.checkEyeContact()) {
                 _lookedAtLisaForThisLong += Time.deltaTime;
+                Debug.Log(_lookedAtLisaForThisLong);
             }
             yield return null;
         }

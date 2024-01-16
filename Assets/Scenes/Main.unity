@@ -2635,7 +2635,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 7629205792514855409, guid: 194d4423c9bda2a428e795bdaecc0c20, type: 3}
+    - targetCorrespondingSourceObject: {fileID: 7629205792514787509, guid: 194d4423c9bda2a428e795bdaecc0c20, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1128507613}
     - targetCorrespondingSourceObject: {fileID: 7629205792514787509, guid: 194d4423c9bda2a428e795bdaecc0c20, type: 3}
@@ -3071,11 +3071,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
---- !u!4 &582148146 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 7629205792514855409, guid: 194d4423c9bda2a428e795bdaecc0c20, type: 3}
-  m_PrefabInstance: {fileID: 483834036}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &582832890 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -665531142107462907, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
@@ -6661,7 +6656,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -1018664272722485354, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -994683581542141715, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -7174,7 +7169,7 @@ GameObject:
   - component: {fileID: 1128507617}
   - component: {fileID: 1128507616}
   - component: {fileID: 1128507615}
-  - component: {fileID: 1128507614}
+  - component: {fileID: 1128507620}
   - component: {fileID: 1128507618}
   - component: {fileID: 1128507619}
   m_Layer: 0
@@ -7197,26 +7192,8 @@ Transform:
   m_LocalScale: {x: 0.1, y: 0.1, z: 0.1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 582148146}
+  m_Father: {fileID: 483834037}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1128507614
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1128507612}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 28dd40a6d175d01498e0477360d6c070, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Eye: 0
-  ConfidenceThreshold: 0
-  ApplyPosition: 1
-  ApplyRotation: 1
-  ReferenceFrame: {fileID: 1608170353}
-  TrackingMode: 2
 --- !u!135 &1128507615
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -7311,7 +7288,7 @@ LineRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1128507612}
-  m_Enabled: 0
+  m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -7407,6 +7384,24 @@ LineRenderer:
   m_UseWorldSpace: 0
   m_Loop: 0
   m_ApplyActiveColorSpace: 1
+--- !u!114 &1128507620
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1128507612}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28dd40a6d175d01498e0477360d6c070, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Eye: 0
+  ConfidenceThreshold: 0.5
+  ApplyPosition: 0
+  ApplyRotation: 1
+  ReferenceFrame: {fileID: 483834037}
+  TrackingMode: 2
 --- !u!4 &1143265308 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2716246238514753176, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
@@ -10291,11 +10286,6 @@ BoxCollider:
 Transform:
   m_CorrespondingSourceObject: {fileID: -3665454515575828073, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
   m_PrefabInstance: {fileID: 1123798444}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &1608170353 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 7629205792514787505, guid: 194d4423c9bda2a428e795bdaecc0c20, type: 3}
-  m_PrefabInstance: {fileID: 483834036}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1617451730 stripped
 Transform:

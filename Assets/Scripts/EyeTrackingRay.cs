@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class EyeTrackingRay : MonoBehaviour
 {
-    private float _rayDistance = 5.0f;
+    private float _rayDistance = 100.0f;
     private float _rayWidth = 0.01f;
     [SerializeField] private LayerMask _layersToInclude;
     private bool _hasEyeContact = false;
@@ -42,6 +42,7 @@ public class EyeTrackingRay : MonoBehaviour
 
         if (Physics.Raycast(transform.position, rayCastDirection, out hit, Mathf.Infinity, _layersToInclude))
         {
+
             _hasEyeContact = true;
 
         }
