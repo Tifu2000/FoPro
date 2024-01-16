@@ -305,8 +305,8 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.7451007
-  m_Center: {x: -0, y: 1.5936235, z: 0}
+  m_Radius: 1.0007259
+  m_Center: {x: 0, y: 1.4123101, z: 0.074309275}
 --- !u!82 &762322317
 AudioSource:
   m_ObjectHideFlags: 0
