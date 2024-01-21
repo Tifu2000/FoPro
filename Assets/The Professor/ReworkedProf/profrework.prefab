@@ -592,6 +592,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _beginAudio: {fileID: 2661581499686405763}
   _fortschrittAudio: {fileID: 5228944723359749641}
+  _fortschritt2Audio: {fileID: 0}
   _endAudio: {fileID: 5601685456480146267}
 --- !u!114 &172199925320768417
 MonoBehaviour:
@@ -610,6 +611,7 @@ MonoBehaviour:
   _trustBar: {fileID: 0}
   _progressBar: {fileID: 0}
   _professorMesh: {fileID: 5733538174173838621}
+  _smileys: {fileID: 0}
 --- !u!95 &7481663893424255120
 Animator:
   serializedVersion: 5
