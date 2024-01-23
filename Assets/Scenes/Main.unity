@@ -995,17 +995,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 155758174}
   m_CullTransparentMesh: 1
---- !u!114 &163959766 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2995716912675921306, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
-  m_PrefabInstance: {fileID: 577177013}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &205272594
 GameObject:
   m_ObjectHideFlags: 0
@@ -1892,7 +1881,6 @@ GameObject:
   - component: {fileID: 451502141}
   - component: {fileID: 451502140}
   - component: {fileID: 451502142}
-  - component: {fileID: 451502143}
   - component: {fileID: 451502144}
   - component: {fileID: 451502145}
   - component: {fileID: 451502146}
@@ -2159,23 +2147,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ecda75c10acf98a408ae33985df0b841, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &451502143
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 451502134}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ee95622742307e74ea05a756b0f1ad0e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  trustBar: {fileID: 163959766}
-  maxTrust: 740
-  heavyThreshhold: 150
-  _audioSource: {fileID: 733244965}
-  _lisaGameOver: {fileID: 8300000, guid: 761b32c6f9157b2409ca24318825c228, type: 3}
 --- !u!114 &451502144
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3434,6 +3405,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 3739761280942419813, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+    - {fileID: 1459567689061460520, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
