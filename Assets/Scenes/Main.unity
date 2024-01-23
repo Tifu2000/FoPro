@@ -2287,8 +2287,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _trustBar: {fileID: 577177014}
-  _maxTrust: 100
-  _heavyThreshhold: 50
+  maxTrust: 740
+  heavyThreshhold: 150
+  _audioSource: {fileID: 733244965}
+  _lisaGameOver: {fileID: 8300000, guid: 761b32c6f9157b2409ca24318825c228, type: 3}
 --- !u!4 &460952837 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -1419207005381504678, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
