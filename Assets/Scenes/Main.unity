@@ -3338,6 +3338,46 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tablet
       objectReference: {fileID: 0}
+    - target: {fileID: 6675134550123509943, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: _adaptiveColor
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675134550123509943, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: _dualGhostBars
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675134550123509943, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: _adaptiveHealScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675134550123509943, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: _barPrimaryColor.b
+      value: 0.8396226
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675134550123509943, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: _barPrimaryColor.g
+      value: 0.04356533
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675134550123509943, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: _barPrimaryColor.r
+      value: 0.23080896
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675134550123509943, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: _barAdaptiveColor.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675134550123509943, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: _barAdaptiveColor.g
+      value: 0.7837882
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675134550123509943, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: _barAdaptiveColor.r
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675134550123509943, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: _adaptiveHealScaleThreshold
+      value: 0.203
+      objectReference: {fileID: 0}
     - target: {fileID: 7664255585881638279, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
       propertyPath: m_Sprite
       value: 
