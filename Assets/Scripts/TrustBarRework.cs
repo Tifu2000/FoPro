@@ -50,7 +50,11 @@ public class TrustBarRework : MonoBehaviour
                 _trustvalue = value;
                 _trustBar.UpdateHealthBar(_trustvalue);
             }
-            if (_trustvalue >= heavyThreshhold && !heavyUnlocked) { unlockHeavy(); Debug.Log("Trust in heavy"); }
+            if (_trustvalue >= heavyThreshhold && !heavyUnlocked) { 
+                unlockHeavy(); 
+                _trustBar.GetComponent<>
+                Debug.Log("Trust in heavy"); 
+            }
         }
     }
 
