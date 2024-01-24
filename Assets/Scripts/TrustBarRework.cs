@@ -10,7 +10,7 @@ public class TrustBarRework : MonoBehaviour
     [SerializeField] private AudioSource _audioSource;
     [SerializeField] private AudioClip _lisaGameOver;
     private bool heavyUnlocked = false;
-    private float _trustvalue;
+    public float _trustvalue;
 
     private void Start()
     {
