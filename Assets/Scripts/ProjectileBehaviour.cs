@@ -5,12 +5,13 @@ using static UnityEngine.GraphicsBuffer;
 
 public class ProjectileBehaviour : MonoBehaviour
 {
-    private Transform _player, _boss;
+    protected Transform _player, _boss;
     private FightManager _fightManager;
     private Vector3 _lastPlayerPos;
-    private int _cloudType;
-    private float _lifeTime, _currentTime;
-    private bool _wasRedirected;
+    protected int _cloudType;
+    protected float _lifeTime, _currentTime;
+    [SerializeField] protected float _flightSpeed;
+    protected bool _wasRedirected;
 
     private void Awake()
     {
@@ -29,14 +30,14 @@ public class ProjectileBehaviour : MonoBehaviour
             GetComponent<MeshRenderer>().material.color = Color.white;
         }
     }
-    private void FixedUpdate()
+    public virtual void FixedUpdate()
     {
         if (!_wasRedirected)
         {
-            transform.position = Vector3.MoveTowards(transform.position, _player.position, 6 * Time.deltaTime);
+            transform.position = Vector3.MoveTowards(transform.position, _player.position, _flightSpeed * Time.deltaTime);
         }
         else {
-            transform.position = Vector3.MoveTowards(transform.position, _boss.transform.position, 6 * Time.deltaTime);
+            transform.position = Vector3.MoveTowards(transform.position, _boss.transform.position, _flightSpeed * Time.deltaTime);
 
         }
         if (_currentTime >= _lifeTime) {

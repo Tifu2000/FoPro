@@ -279,7 +279,10 @@ MonoBehaviour:
   _bossHealth: 1000
   _bossHealthBar: {fileID: 135848844}
   _maxProjectileTimer: 5
-  _projectile: {fileID: 3331312081893486705, guid: 3a28678fed9100d4b9c9e1717bba96c0, type: 3}
+  _projectiles:
+  - {fileID: 3331312081893486705, guid: 3a28678fed9100d4b9c9e1717bba96c0, type: 3}
+  - {fileID: 3834042494152069884, guid: 61e5f0af2805acb40811b74ba3472ae3, type: 3}
+  - {fileID: 8267844059665512911, guid: 86dd5736ad62e034aa3dccdbe3f60cc7, type: 3}
   _spitting: {fileID: 8300000, guid: 24eb31943f6be5848b396e02f798d2a5, type: 3}
 --- !u!4 &762322313 stripped
 Transform:
@@ -1247,7 +1250,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4158631881214898, guid: e2ce315c37e32fd4b9d2fd8f2d56a7d0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.9468651
+      value: 40.9
       objectReference: {fileID: 0}
     - target: {fileID: 4158631881214898, guid: e2ce315c37e32fd4b9d2fd8f2d56a7d0, type: 3}
       propertyPath: m_LocalRotation.w

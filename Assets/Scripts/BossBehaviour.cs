@@ -11,7 +11,7 @@ public class BossBehaviour : MonoBehaviour
     [SerializeField] private MicroBar _bossHealthBar;
     private float _altitude, _currentProjectileTimer;
     [SerializeField] float _maxProjectileTimer;
-    [SerializeField] GameObject _projectile;
+    [SerializeField] GameObject[] _projectiles;
     private Animator _batAnimator;
     [SerializeField] AudioClip _spitting;
     private void Start()
@@ -49,11 +49,11 @@ public class BossBehaviour : MonoBehaviour
     }
 
     private void movement() {
-        transform.position = new Vector3(_altitude * Mathf.Cos(Time.time), 0, 0);
+        transform.position = new Vector3(_altitude * Mathf.Cos(Time.time), transform.position.y, transform.position.z);
     }
 
     private void spawnProjectile() {
-        Instantiate(_projectile, transform.position, Quaternion.identity);
+        Instantiate(_projectiles[Random.Range(0,_projectiles.Length)], transform.position, Quaternion.identity);
         GetComponent<AudioSource>().clip = _spitting;
         GetComponent<AudioSource>().Play();
     }
