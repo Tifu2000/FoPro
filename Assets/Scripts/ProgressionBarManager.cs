@@ -9,9 +9,14 @@ public class ProgressionBarManager : MonoBehaviour
 
   [SerializeField] private Slider progressionBar; 
   [SerializeField] private float maxProgress;
-  [SerializeField] private TrustBarManager _trustBarManager;
- 
-  private float currentProgress { get => progressionBar.value;
+  private TrustBarRework _trustBar;
+
+    private void Awake() { 
+        _trustBar = GetComponent<TrustBarRework>();
+        progressionBar.maxValue = maxProgress;
+    }
+
+    private float currentProgress { get => progressionBar.value;
         set {
             if (progressionBar.value == maxProgress){
                 triggerEnd();
@@ -28,7 +33,7 @@ public class ProgressionBarManager : MonoBehaviour
     }
 
     public void triggerEnd() {
-        PlayerStats._currentTrust = _trustBarManager.currentTrust;
+        PlayerStats._currentTrust = _trustBar._currentTrust;
         Debug.Log("Time for Boss fight >:)");
         if (PlayerStats._bossChoice == true)
         {
@@ -44,9 +49,6 @@ public class ProgressionBarManager : MonoBehaviour
 
       ConversationDecider.OnQuestionAsked += addProgress;
   }
-
-
-  private void Awake() => progressionBar.maxValue = maxProgress;
 
     public void addProgress()
     {

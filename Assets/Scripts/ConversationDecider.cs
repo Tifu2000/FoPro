@@ -32,7 +32,7 @@ public class ConversationDecider : MonoBehaviour
     public Question NextQuestion => _persona.categories[_currentCategory].questions.FirstOrDefault(x => !x.Answered);
 
     private Persona _persona;
-    private TrustBarManager _trustBar;
+    private TrustBarRework _trustBar;
     [SerializeField] private int _currentCategory = 0;
     [SerializeField] private AudioSource _audioSource;
     [SerializeField] private AudioClip _repeatedQuestion1;
@@ -51,7 +51,7 @@ public class ConversationDecider : MonoBehaviour
         _voiceDetection.VoiceEvents.OnResponse.AddListener(OnWitResponse);
         _audioPlayer = GetComponent<AudioPlayer>();
         _audioPlayer.OnAudioEnded.AddListener(OnStoppedTalking);
-        _trustBar = GetComponent<TrustBarManager>();
+        _trustBar = GetComponent<TrustBarRework>();
         _smile.enabled = false;
         _sad.enabled = false;
         _doppelt.enabled = false;
