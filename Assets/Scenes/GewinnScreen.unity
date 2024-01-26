@@ -3227,6 +3227,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _beginAudio: {fileID: 43717242}
   _fortschrittAudio: {fileID: 1787995539}
+  _fortschritt2Audio: {fileID: 0}
   _endAudio: {fileID: 399697257}
 --- !u!114 &1356363730
 MonoBehaviour:
@@ -3245,6 +3246,7 @@ MonoBehaviour:
   _trustBar: {fileID: 1459567691001042023}
   _progressBar: {fileID: 816226705091341403}
   _professorMesh: {fileID: 0}
+  _smileys: {fileID: 0}
 --- !u!4 &1356363732 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1798357138208229184, guid: 4a862ce0be65da848becb80ee80d5648, type: 3}
