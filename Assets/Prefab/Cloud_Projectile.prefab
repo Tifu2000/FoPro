@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 5989512512487965778}
   - component: {fileID: 7451973379293637252}
   - component: {fileID: 5759536310896529081}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Cloud_Projectile
   m_TagString: Untagged
   m_Icon: {fileID: 0}

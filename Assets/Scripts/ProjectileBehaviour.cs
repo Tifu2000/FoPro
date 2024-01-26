@@ -16,7 +16,7 @@ public class ProjectileBehaviour : MonoBehaviour
     private void Awake()
     {
         _wasRedirected = false;
-        _lifeTime = 20f;
+        _lifeTime = 30f;
         _currentTime = 0f;
         _cloudType = Random.Range(0, 2);
         _player = GameObject.FindGameObjectWithTag("Player")?.transform;

@@ -9,7 +9,7 @@ public class CloudColorChange : ProjectileBehaviour
     }
 
     private IEnumerator changeColor() {
-        yield return new WaitForSeconds(0.75f);
+        yield return new WaitForSeconds(1.2f);
         if (_cloudType == 0)
         {
             _cloudType = 1;

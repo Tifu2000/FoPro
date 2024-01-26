@@ -59,6 +59,7 @@ public class BossBehaviour : MonoBehaviour
     }
 
     public void reduceHealth() {
+        _batAnimator.SetTrigger("hit");
         _bossHealth -= _playerDamage;
         _bossHealthBar.UpdateHealthBar(_bossHealth);
         if (_bossHealth <= 0) {
