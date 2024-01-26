@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -7,22 +8,24 @@ using UnityEngine.UI;
 public class ProgressionBarManager : MonoBehaviour
 {
 
-  [SerializeField] private Slider progressionBar; 
   [SerializeField] private float maxProgress;
+  [SerializeField] private TextMeshProUGUI progressCount;
   private TrustBarRework _trustBar;
+   private float _currentProgressInt;
 
     private void Awake() { 
         _trustBar = GetComponent<TrustBarRework>();
-        progressionBar.maxValue = maxProgress;
+        _currentProgressInt = 0;
     }
 
-    private float currentProgress { get => progressionBar.value;
+    private float currentProgress { get => _currentProgressInt;
         set {
-            if (progressionBar.value == maxProgress){
+            if (_currentProgressInt == maxProgress){
                 triggerEnd();
             }
             else{
-                progressionBar.value = value;
+                _currentProgressInt += value;
+                progressCount.text = currentProgress.ToString() + " / 59 Fragen gestellt";
             } 
         }
   }
@@ -44,15 +47,10 @@ public class ProgressionBarManager : MonoBehaviour
             UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/GewinnSzeneNoBoss");
         }
     }
-  //Subscribed to Event OnQuestionAsked if invoked should addProgress
-  void Start() {
-
-      ConversationDecider.OnQuestionAsked += addProgress;
-  }
 
     public void addProgress()
     {
-        currentProgress += 10f;
+        currentProgress = currentProgress + 1;
     }
 
 }

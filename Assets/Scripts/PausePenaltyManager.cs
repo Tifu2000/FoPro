@@ -9,7 +9,7 @@ public class PausePenaltyManager : MonoBehaviour
     [SerializeField] private float pauseTime;
     private float _currentTime;
     private bool _countTime;
-    TrustBarManager trustBarManager;
+    TrustBarRework trustBarManager;
     [SerializeField] private Image _sad;
     [SerializeField] private TextMeshProUGUI _redepause;
     [SerializeField] private AudioClip _pausePenaltyClip;
@@ -19,7 +19,7 @@ public class PausePenaltyManager : MonoBehaviour
     private void Awake()
     {
         _countTime = false;
-        trustBarManager = GetComponent<TrustBarManager>();
+        trustBarManager = GetComponent<TrustBarRework>();
         _sad.enabled = false;
         _redepause.enabled = false;
     }

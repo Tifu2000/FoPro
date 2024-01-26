@@ -40,12 +40,12 @@ public class EyeTrackingPenalty : MonoBehaviour
 
     private void rewardPlayer() {
         StartCoroutine(PopUp(_smile, 4, _eyeContact));
-        GetComponent<TrustBarManager>().addTrust(2.5f);
+        GetComponent<TrustBarRework>().addTrust(2.5f);
     }
 
     private void penalizePlayer() {
         StartCoroutine(PopUp(_sad, 4, _noeyeContact));
-        GetComponent<TrustBarManager>().reduceTrust(2.5f);
+        GetComponent<TrustBarRework>().reduceTrust(2.5f);
     }
 
     IEnumerator PopUp(Image _popUp, float delay, TextMeshProUGUI _text)

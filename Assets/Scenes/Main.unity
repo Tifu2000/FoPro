@@ -2159,9 +2159,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 26cda5499a44c9e42adf6e0c2f26faca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  progressionBar: {fileID: 767212674}
-  maxProgress: 590
-  _trustBarManager: {fileID: 0}
+  maxProgress: 59
+  progressCount: {fileID: 2044418461}
 --- !u!114 &451502145
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3441,6 +3440,10 @@ PrefabInstance:
     - target: {fileID: 7983684695129990763, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -0.000015258789
+      objectReference: {fileID: 0}
+    - target: {fileID: 8573939267371620995, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+      propertyPath: m_text
+      value: 0 / 59 Fragen gestellt
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -4855,17 +4858,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 761986117}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!114 &767212674 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3242638044898034009, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
-  m_PrefabInstance: {fileID: 577177013}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &780977736
 GameObject:
   m_ObjectHideFlags: 0
@@ -12324,6 +12316,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8569137293648227743, guid: 046a82e1e0f07a84a9ded6559bf8fb58, type: 3}
   m_PrefabInstance: {fileID: 1123798444}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2044418461 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8573939267371620995, guid: a5b57df23885c264db0eca62af6ba327, type: 3}
+  m_PrefabInstance: {fileID: 577177013}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!4 &2045731727 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 5258aa3ac4912654893b4ca94483ef61, type: 3}

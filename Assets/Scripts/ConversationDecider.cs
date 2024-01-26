@@ -33,6 +33,7 @@ public class ConversationDecider : MonoBehaviour
 
     private Persona _persona;
     private TrustBarRework _trustBar;
+    private ProgressionBarManager _progressBar;
     [SerializeField] private int _currentCategory = 0;
     [SerializeField] private AudioSource _audioSource;
     [SerializeField] private AudioClip _repeatedQuestion1;
@@ -47,6 +48,7 @@ public class ConversationDecider : MonoBehaviour
 
     void Awake()
     {
+        _progressBar = GetComponent<ProgressionBarManager>();
         _tabletProgress.gameObject.SetActive(false);
         _voiceDetection.VoiceEvents.OnResponse.AddListener(OnWitResponse);
         _audioPlayer = GetComponent<AudioPlayer>();
@@ -135,6 +137,7 @@ public class ConversationDecider : MonoBehaviour
                     else
                     {
                         _trustBar.addTrust(10);
+                        _progressBar.addProgress();
                         StartCoroutine(PopUp(_smile, 4, _richtigeFrage));
                         _tabletProgress.AddQuestionComplete(categroyIndex);
                         OnQuestionAsked?.Invoke();
