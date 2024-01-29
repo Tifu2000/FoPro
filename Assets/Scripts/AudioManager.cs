@@ -23,9 +23,8 @@ public class AudioManager : MonoBehaviour
 
 
     // Start is called before the first frame update
-    void Start()
+    void Awake()
     {
-        //_animator = GetComponent<Animator>();
         AnimationManager.OnIntroStarted += PlayIntroAudio;
         AnimationManager.OnFortschrittStarted += PlayFortschrittAudio;
         AnimationManager.OnFortschritt2Started += PlayFortschritt2Audio;
@@ -64,6 +63,7 @@ public class AudioManager : MonoBehaviour
 
 
     }
+
 
     public void PlayIntroAudio()
     {
