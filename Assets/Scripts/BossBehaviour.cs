@@ -19,15 +19,20 @@ public class BossBehaviour : MonoBehaviour
         _batAnimator = GetComponent<Animator>();
         _isAlive = true;
         _bossHealthBar.Initialize(_bossHealth);
-        _playerDamage = 20 + (PlayerStats._currentTrust / 10);
+        _playerDamage = 30 + (PlayerStats._currentTrust / 10);
         _altitude = 8f;
         _currentProjectileTimer = 0f;
     }
-    private void FixedUpdate()
+
+    private void Update()
     {
-        if (Input.GetKeyDown("space")) {
+        if (Input.GetKeyDown("space"))
+        {
             reduceHealth();
         }
+    }
+    private void FixedUpdate()
+    {
         if (_isAlive)
         {
             movement();
@@ -68,7 +73,9 @@ public class BossBehaviour : MonoBehaviour
     }
     private IEnumerator playerWin() {
         _isAlive = false;
-        _batAnimator.SetTrigger("die");
+        _batAnimator.ResetTrigger("hit");
+        yield return new WaitForSecondsRealtime(1);
+        _batAnimator.SetTrigger("dies");
         yield return new WaitForSeconds(3.5f);
         if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName("Scenes/GewinnSzene").isLoaded)
         {

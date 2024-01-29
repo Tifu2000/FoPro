@@ -10,14 +10,16 @@ public class ProjectileBehaviour : MonoBehaviour
     private Vector3 _lastPlayerPos;
     protected int _cloudType;
     protected float _lifeTime, _currentTime;
-    [SerializeField] protected float _flightSpeed;
+    protected float _flightSpeed;
     protected bool _wasRedirected;
 
     private void Awake()
     {
+        StartCoroutine(turnOnColliderforPlayer());
         _wasRedirected = false;
         _lifeTime = 30f;
         _currentTime = 0f;
+        _flightSpeed = Random.Range(5, 11);
         _cloudType = Random.Range(0, 2);
         _player = GameObject.FindGameObjectWithTag("Player")?.transform;
         _boss = GameObject.FindGameObjectWithTag("Boss")?.transform;
@@ -29,6 +31,11 @@ public class ProjectileBehaviour : MonoBehaviour
         {
             GetComponent<MeshRenderer>().material.color = Color.white;
         }
+    }
+
+    private IEnumerator turnOnColliderforPlayer() {
+        yield return new WaitForSeconds(0.5f);
+        GetComponent<Collider>().enabled = true;
     }
     public virtual void FixedUpdate()
     {

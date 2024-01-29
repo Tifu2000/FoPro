@@ -8,10 +8,11 @@ public class FightManager : MonoBehaviour
     int _playerHealth;
     [SerializeField] private MicroBar _playerHealthBar;
     [SerializeField] private float _timer;
+    private bool _hasBeenHit = false;
 
     private void Start()
     {
-        _playerHealth = 5;
+        _playerHealth = 6;
         _playerHealthBar.Initialize(_playerHealth);
         StartCoroutine(fightTimer());
     }
@@ -22,11 +23,22 @@ public class FightManager : MonoBehaviour
     }
 
     public void reducePlayerHealth() {
-        _playerHealth -= 1;
-        _playerHealthBar.UpdateHealthBar(_playerHealth);
-        if (_playerHealth <= 0) {
-            StartCoroutine(triggerGameOver());
+        if (!_hasBeenHit)
+        {
+            StartCoroutine(playerGracePeriodAfterGettingHit());
+            _playerHealth -= 1;
+            _playerHealthBar.UpdateHealthBar(_playerHealth);
+            if (_playerHealth <= 0)
+            {
+                StartCoroutine(triggerGameOver());
+            }
         }
+    }
+
+    private IEnumerator playerGracePeriodAfterGettingHit() {
+        _hasBeenHit = true;
+        yield return new WaitForSeconds(0.5f);
+        _hasBeenHit = false;
     }
 
     private IEnumerator triggerGameOver() {

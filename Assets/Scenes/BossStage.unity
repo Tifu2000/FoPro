@@ -276,9 +276,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b827e2c722fe73543b5e821d456cf501, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _bossHealth: 1000
+  _bossHealth: 750
   _bossHealthBar: {fileID: 135848844}
-  _maxProjectileTimer: 5
+  _maxProjectileTimer: 3.5
   _projectiles:
   - {fileID: 3331312081893486705, guid: 3a28678fed9100d4b9c9e1717bba96c0, type: 3}
   - {fileID: 3834042494152069884, guid: 61e5f0af2805acb40811b74ba3472ae3, type: 3}
@@ -866,10 +866,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.21751082
+  m_Radius: 0.038257718
   m_Height: 0.93859565
   m_Direction: 1
-  m_Center: {x: 0, y: 0.030702174, z: -0.07143843}
+  m_Center: {x: 0, y: 0.030702174, z: -0.25069153}
 --- !u!64 &1435923231
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -2247,7 +2247,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.25
+  m_Radius: 0.102124035
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!137 &137619227815835026
 SkinnedMeshRenderer:
@@ -2321,7 +2321,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.25
+  m_Radius: 0.102124
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

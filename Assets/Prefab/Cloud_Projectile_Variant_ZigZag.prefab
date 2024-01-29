@@ -56,6 +56,14 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5989512512487965778, guid: 3a28678fed9100d4b9c9e1717bba96c0, type: 3}
+      propertyPath: m_Radius
+      value: 10.073709
+      objectReference: {fileID: 0}
+    - target: {fileID: 5989512512487965778, guid: 3a28678fed9100d4b9c9e1717bba96c0, type: 3}
+      propertyPath: m_Center.y
+      value: -5.005601
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -81,5 +89,3 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f9c548464a7b6c14dbb17df4499d64b6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _flightSpeed: 4
-  zigzagAmount: 10
