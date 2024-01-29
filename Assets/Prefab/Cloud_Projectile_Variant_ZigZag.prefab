@@ -57,12 +57,24 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5989512512487965778, guid: 3a28678fed9100d4b9c9e1717bba96c0, type: 3}
+      propertyPath: m_Height
+      value: 53.953606
+      objectReference: {fileID: 0}
+    - target: {fileID: 5989512512487965778, guid: 3a28678fed9100d4b9c9e1717bba96c0, type: 3}
       propertyPath: m_Radius
-      value: 10.073709
+      value: 8.467971
+      objectReference: {fileID: 0}
+    - target: {fileID: 5989512512487965778, guid: 3a28678fed9100d4b9c9e1717bba96c0, type: 3}
+      propertyPath: m_Center.x
+      value: -0.21812135
       objectReference: {fileID: 0}
     - target: {fileID: 5989512512487965778, guid: 3a28678fed9100d4b9c9e1717bba96c0, type: 3}
       propertyPath: m_Center.y
-      value: -5.005601
+      value: 1.6808027
+      objectReference: {fileID: 0}
+    - target: {fileID: 5989512512487965778, guid: 3a28678fed9100d4b9c9e1717bba96c0, type: 3}
+      propertyPath: m_Center.z
+      value: -0.20804451
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -20,6 +20,7 @@ public class BossBehaviour : MonoBehaviour
         _isAlive = true;
         _bossHealthBar.Initialize(_bossHealth);
         _playerDamage = 30 + (PlayerStats._currentTrust / 10);
+        Debug.Log(_playerDamage);
         _altitude = 8f;
         _currentProjectileTimer = 0f;
     }
