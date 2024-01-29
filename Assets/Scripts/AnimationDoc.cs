@@ -60,7 +60,7 @@ public class AnimationDoc : MonoBehaviour
     private IEnumerator StartRunning() {
         while (_runforthislong >= 0f)
         {
-            transform.position += new Vector3(-0.5f, 0, 0);
+            transform.position += new Vector3(-0.06f, 0, 0);
             _runforthislong -= 0.1f;
             yield return new WaitForSeconds(0.1f);
         }
