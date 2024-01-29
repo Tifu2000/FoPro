@@ -7,9 +7,14 @@ using UnityEngine.UIElements;
 
 public class StartGame : MonoBehaviour
 {
+    private bool _buttonPressed = false;
     public void onButtonpress() {
         //UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Intro");
-        StartCoroutine(LoadAsyncOperation());
+        if (!_buttonPressed)
+        {
+            _buttonPressed = true;
+            StartCoroutine(LoadAsyncOperation());
+        }
 
     }
 
@@ -18,7 +23,7 @@ public class StartGame : MonoBehaviour
         AsyncOperation gameLevel = SceneManager.LoadSceneAsync("Scenes/Intro");
         gameLevel.allowSceneActivation = false; // stop the level from activating
 
-        yield return new WaitForSeconds(1);
+        yield return new WaitForSeconds(2);
 
         gameLevel.allowSceneActivation = true; // this will enter the level now
     }
