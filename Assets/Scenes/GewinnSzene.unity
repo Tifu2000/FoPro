@@ -615,6 +615,18 @@ PrefabInstance:
       propertyPath: _hmd
       value: 
       objectReference: {fileID: 634812721}
+    - target: {fileID: 7192818547691413838, guid: f39a9d103c4129b42a53567f6cd8356a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.287
+      objectReference: {fileID: 0}
+    - target: {fileID: 7192818547691413838, guid: f39a9d103c4129b42a53567f6cd8356a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -25.596
+      objectReference: {fileID: 0}
+    - target: {fileID: 7192818547691413838, guid: f39a9d103c4129b42a53567f6cd8356a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 5.001
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7348,8 +7360,8 @@ Transform:
   m_GameObject: {fileID: 8167457067627235377}
   serializedVersion: 2
   m_LocalRotation: {x: -0.04420253, y: 0.7057239, z: -0.7057239, w: -0.04420253}
-  m_LocalPosition: {x: -29.904, y: 7.557, z: 38.606}
-  m_LocalScale: {x: 1.1524577, y: 1.1524577, z: 1.1524577}
+  m_LocalPosition: {x: -29.792, y: 7.555, z: 38.842}
+  m_LocalScale: {x: 1.0214678, y: 1.0214678, z: 1.0214678}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 478409674710270485}
