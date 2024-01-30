@@ -24,7 +24,7 @@ public class ProgressionBarManager : MonoBehaviour
                 triggerEnd();
             }
             else{
-                _currentProgressInt += value;
+                _currentProgressInt = value;
                 progressCount.text = currentProgress.ToString() + " / 59 Fragen gestellt";
             } 
         }
