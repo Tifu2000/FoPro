@@ -44,7 +44,7 @@ public class ProjectileBehaviour : MonoBehaviour
             transform.position = Vector3.MoveTowards(transform.position, _player.position, _flightSpeed * Time.deltaTime);
         }
         else {
-            transform.position = Vector3.MoveTowards(transform.position, _boss.transform.position, _flightSpeed * Time.deltaTime);
+            transform.position = Vector3.MoveTowards(transform.position, _boss.transform.position, 8 * Time.deltaTime);
 
         }
         if (_currentTime >= _lifeTime) {
